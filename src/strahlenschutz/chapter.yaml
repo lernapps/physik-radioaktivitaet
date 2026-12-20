@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strahlenschutz und Medizin
+summary: Du erfährst, wie Strahlung auf Zellen wirkt, wie du dich schützt und wann Strahlung in der Medizin nützt.
+pages: [biologische-wirkung, medizinische-nutzung]

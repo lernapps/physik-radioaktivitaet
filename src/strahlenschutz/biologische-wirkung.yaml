@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strahlung und Körper
+description: "Beschreiben, wie ionisierende Strahlung auf Zellen wirkt, und die Regeln des Strahlenschutzes anwenden."
+competencies: [biologische-wirkung]
+scope: |
+  Diese Seite lehrt die biologische Wirkung ionisierender Strahlung und die Regeln des Strahlenschutzes. Ionisierende Strahlung reißt Elektronen aus Atomen und Molekülen. In Zellen kann sie die DNA schädigen. Meist repariert die Zelle den Schaden, oder sie stirbt und wird ersetzt. Bleibt ein Fehler und lebt die Zelle weiter, kann nach Jahren Krebs entstehen; je größer die Dosis, desto wahrscheinlicher. Die Dosis hat die Einheit Sievert, im Alltag Millisievert und Mikrosievert, und 1 mSv sind 1000 µSv. Dosiswerte sind gerundete Größenordnungen nach dem Bundesamt für Strahlenschutz. Eine hohe Dosis in kurzer Zeit schädigt Gewebe sofort, typisch ab etwa 500 mSv. Die drei Regeln sind Abstand, Abschirmung und kurze Zeit. Die Dosis ist Dosisleistung mal Zeit. Bei einer kleinen Quelle sinkt die Dosisleistung mit dem Quadrat des Abstands: doppelter Abstand ein Viertel, dreifacher ein Neuntel. Die Seite unterscheidet Bestrahlung von außen, Kontamination (radioaktive Stoffe auf Haut oder Kleidung) und Aufnahme in den Körper. Alphastrahlung ist von außen harmlos, weil schon ein Blatt Papier sie stoppt, und im Körper gefährlich, weil sie ihre ganze Energie auf kleinem Raum an wenig Gewebe abgibt. Nicht auf dieser Seite: Dosisrechnung mit Gewichtungsfaktoren, Grenzwerte im Detail, die Medizin (nächste Seite), die Strahlungsarten und ihre Abschirmung (frühere Seiten).
+blocks:
+  - type: section
+    id: einstieg
+    title: Was Strahlung in Zellen tut
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du beschreiben, wie Strahlung auf den Körper wirkt, und Regeln nennen, die davor schützen. Du kennst die Strahlungsarten und weißt, wie man Strahlung abschirmt.
+
+          Ionisierende Strahlung hat so viel Energie, dass sie Elektronen aus Atomen und Molekülen reißt. In einer Zelle kann dabei die DNA zerbrechen, das Molekül mit der Erbinformation. Meist repariert die Zelle den Schaden. Stirbt sie, ersetzt der Körper sie. Bleibt ein Fehler und lebt die Zelle weiter, kann nach Jahren Krebs entstehen. Je mehr Strahlung, desto wahrscheinlicher ist das.
+      - type: definition
+        term: Dosis
+        explanation: Die Dosis sagt, wie viel Strahlung ein Körper aufgenommen hat. Ihre Einheit ist das **Sievert** (Sv). Im Alltag sind die Werte klein. 1 Millisievert (mSv) ist ein Tausendstel Sievert, 1 Mikrosievert (µSv) ein Tausendstel Millisievert. Also gilt 1 mSv = 1000 µSv.
+  - type: section
+    id: erklaerung
+    title: Dosis, Abstand und Zeit
+    blocks:
+      - type: section
+        id: dosis
+        title: Wie viel ist viel?
+        blocks:
+          - type: table
+            caption: "Dosen, gerundet, nach dem Bundesamt für Strahlenschutz (BfS, Stand 2023 bis 2026). Je nach Person, Gerät und Ort liegen sie höher oder niedriger."
+            header: ["Beispiel", "Dosis (etwa)"]
+            rows:
+              - ["Zahnröntgenaufnahme", "10 µSv"]
+              - ["Flug Frankfurt–New York und zurück", "120 µSv (60 bis 150 µSv)"]
+              - ["Natürliche Strahlung in Deutschland, ein Jahr", "2,1 mSv (je nach Wohnort 1 bis 10 mSv)"]
+              - ["CT des Bauchraums", "10 mSv"]
+          - type: text
+            text: |
+              Eine hohe Dosis in kurzer Zeit schädigt Gewebe sofort, ab etwa 500 mSv. Bei kleinen Dosen gibt es keine sofortigen Schäden. Das Risiko für Spätfolgen ist klein, aber nicht null. Darum gilt: so wenig Strahlung wie vernünftig möglich.
+      - type: section
+        id: regeln
+        title: Drei Regeln gegen die Dosis
+        blocks:
+          - type: text
+            text: |
+              Du senkst die Dosis einer Quelle mit **Abstand**, **Abschirmung** und **kurzer Zeit**. Die **Dosisleistung** $P$ ist die Dosis je Stunde, zum Beispiel in µSv/h. Die Dosis ist Dosisleistung mal Zeit $t$:
+          - type: formula
+            formula: 'D = P \cdot t'
+          - type: text
+            text: |
+              Eine kleine Quelle sendet nach allen Seiten. Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands $r$ wächst. $P_1$ ist die Dosisleistung in 1 m Abstand. Ohne Abschirmung gilt:
+          - type: formula
+            formula: 'P(r) = \frac{P_1}{r^2}'
+          - type: text
+            text: |
+              Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Beispiel mit $P_1 = 40$ µSv/h: In 2 m sind es $\frac{40}{2^2} = 10$ µSv/h, in 4 m nur 2,5 µSv/h.
+      - type: section
+        id: innen-aussen
+        title: Von außen und von innen
+        blocks:
+          - type: text
+            text: |
+              **Bestrahlung**: Die Quelle bleibt draußen, die Strahlung trifft dich von außen. **Kontamination**: Radioaktive Stoffe liegen auf Haut oder Kleidung. Du wäschst sie ab. **Aufnahme in den Körper**: Du atmest oder isst die Stoffe, oder sie dringen durch eine Wunde ein. Dann hilft kein Abstand mehr.
+
+              Ein Blatt Papier stoppt Alphastrahlung, von außen ist sie harmlos. Im Körper gibt sie ihre ganze Energie auf kleinem Raum an wenig Gewebe ab. Dort schädigt sie viele Zellen besonders stark.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: strahlung-art
+        text: Ordne jeder Lage zu, was geschieht.
+        pairs:
+          - left: Eine Gamma-Quelle liegt im Schrank, du stehst davor.
+            right: Bestrahlung von außen
+          - left: Radioaktiver Staub liegt auf deiner Jacke.
+            right: Kontamination
+          - left: Ein Alpha-Strahler ist in deinen Magen gelangt.
+            right: Aufnahme in den Körper
+        distractors:
+          - Abschirmung der Strahlung
+        explanation: Bei der Bestrahlung bleibt die Quelle draußen. Bei der Kontamination liegt sie auf der Oberfläche. Bei der Aufnahme sitzt sie im Körper.
+      - type: single-choice
+        id: alpha-innen-aussen
+        text: Ein Alpha-Strahler liegt 30 cm von dir entfernt auf dem Tisch. Ein zweiter sitzt in deiner Lunge. Warum ist der zweite viel gefährlicher?
+        options:
+          - text: Alphastrahlung reicht im Körper weiter als in der Luft und erreicht viele Organe.
+            correct: false
+            info: Im Gewebe reicht sie noch kürzer als in Luft, nur wenige Zellschichten weit.
+          - text: Alphastrahlung ist außen und innen gleich stark, nur innen sieht man sie nicht.
+            correct: false
+            info: Von außen stoppt schon Papier oder Haut die Alphastrahlung.
+          - text: Alphastrahlung gibt ihre Energie an wenig Gewebe ab und schädigt es dort stark.
+            correct: true
+            info: Die kurze Reichweite wirkt von innen wie ein Treffer auf wenige Zellen.
+          - text: Alphastrahlung wird im Körper stärker, weil Wasser die Teilchen beschleunigt.
+            correct: false
+            info: Wasser bremst Alphateilchen ab, darum bleibt ihre Energie auf kleinem Raum.
+        explanation: Von außen stoppt Papier die Alphastrahlung. Im Körper trifft sie wenig Gewebe mit der ganzen Energie.
+      - type: generated
+        id: dosis-abstand-zeit
+        given:
+          P: { oneOf: [36, 72, 108, 144, 180, 216, 252, 288, 360] }
+          r: { oneOf: [2, 3] }
+          t: { oneOf: [0.5, 1.5, 2, 3, 4] }
+        task:
+          text: "Eine kleine Gamma-Quelle liefert in 1 m Abstand {{P}} µSv/h. Du stehst {{r}} m entfernt und bleibst {{t}} Stunden. Welche Dosis in µSv nimmst du auf? Nichts steht dazwischen."
+        answer:
+          value: "P / (r * r) * t"
+          compare: { number: { format: decimal, decimals: 1, tolerance: 0.05, unit: "µSv" } }
+        mistakes:
+          - value: "P / r * t"
+            message: "Du hast den Abstand nur einfach gerechnet. Die Dosisleistung sinkt mit dem Quadrat des Abstands."
+          - value: "P / (r * r)"
+            message: "Das ist die Dosisleistung, nicht die Dosis. Beachte, wie lange du bleibst."
+          - value: "P * t"
+            message: "Du hast den Abstand vergessen. Weiter weg ist die Dosisleistung kleiner."
+        hint: "Suche zuerst die Dosisleistung in deinem Abstand."
+        steps:
+          - "In {{r}} m Abstand sind es {{P}} µSv/h geteilt durch {{r}} mal {{r}}."
+          - "Dosis gleich Dosisleistung mal {{t}} Stunden gibt {{answer}} µSv."
+      - type: generated
+        id: dosen-ordnen
+        given:
+          es: { pick: 4, distinct: true, from: { data: dosen } }
+        where: ["map(sortBy(es, zahl), anzeige) != map(sortBy(es, msv), anzeige)"]
+        task:
+          text: "Ordne diese Dosen von der kleinsten zur größten."
+        answer:
+          value: "map(sortBy(es, msv), anzeige)"
+          compare: order
+        mistakes:
+          - value: "map(sortBy(es, zahl), anzeige)"
+            message: "Du hast nur die Zahlen verglichen. Achte auf die Einheit: 1 mSv sind 1000 µSv."
+          - value: "reverse(map(sortBy(es, msv), anzeige))"
+            message: "Die Reihenfolge ist umgekehrt."
+        hint: "Rechne alle Dosen in µSv um."
+        steps:
+          - "Rechne um: 1 mSv sind 1000 µSv."
+          - "Von klein nach groß: {{answer}}."
+      - type: single-choice
+        id: auswertung-fehler
+        text: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen und zweifelt an ihrem Gerät. Was ist falsch an ihrem Zweifel?
+        material:
+          - type: table
+            caption: Inas Messung
+            header: ["Abstand", "Dosisleistung"]
+            rows:
+              - ["1 m", "36 µSv/h"]
+              - ["2 m", "9 µSv/h"]
+              - ["3 m", "4 µSv/h"]
+          - type: text
+            text: |
+              Inas Notiz: „Bei doppeltem Abstand erwarte ich die halbe Dosisleistung, bei dreifachem ein Drittel. Das Gerät zeigt zu wenig an.“
+        options:
+          - text: "Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel."
+            correct: true
+            info: "36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel."
+          - text: Bei dreifachem Abstand müssten es 12 µSv/h sein, die Messung ist also zu niedrig.
+            correct: false
+            info: Das wäre die Regel „je Meter gleich viel weniger“. Die Strahlung verteilt sich aber auf eine Kugelfläche.
+          - text: Die Messwerte stimmen nur für Alphastrahlung, denn sie nimmt mit dem Abstand schneller ab.
+            correct: false
+            info: Die Regel gilt für jede kleine Quelle, die nach allen Seiten strahlt.
+          - text: Ina hat die Zeit vergessen, denn ohne Zeit lässt sich keine Dosisleistung messen.
+            correct: false
+            info: Die Zeit steckt schon in der Dosisleistung. Erst die Dosis braucht die Aufenthaltsdauer.
+        explanation: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Das Gerät misst richtig, Inas Erwartung war falsch.

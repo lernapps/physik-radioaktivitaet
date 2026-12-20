@@ -1,0 +1,63 @@
+# Dosen als Größenordnungen, gerundet. Quelle: Bundesamt für Strahlenschutz (BfS), Stand der Seiten 2023 bis 2026.
+# Felder: name, anzeige (Text mit Einheit, wie ihn Lernende lesen), msv (Dosis in mSv, zum Sortieren), zahl (die Zahl in
+# anzeige ohne Einheit, für den naiven Löser), spanne (Unsicherheit), quelle.
+- name: Gepäckkontrolle am Flughafen
+  anzeige: "Gepäckkontrolle am Flughafen: höchstens 0,2 µSv"
+  msv: 0.0002
+  zahl: 0.2
+  spanne: "obere Grenze im ungünstigsten Fall, meist weniger"
+  quelle: "https://www.bfs.de/EN/topics/ion/daily-life/cabin-luggage/hand-baggage_node.html"
+- name: Zahnröntgenaufnahme
+  anzeige: "Zahnröntgenaufnahme: 10 µSv"
+  msv: 0.01
+  zahl: 10
+  spanne: "typischer Wert für eine Person mit etwa 70 kg, im Einzelfall höher oder niedriger"
+  quelle: "https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html"
+- name: Röntgenaufnahme des Brustkorbs
+  anzeige: "Röntgenaufnahme des Brustkorbs: 0,04 mSv"
+  msv: 0.04
+  zahl: 0.04
+  spanne: "typischer Wert für eine Person mit etwa 70 kg, im Einzelfall höher oder niedriger"
+  quelle: "https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html"
+- name: Flug Frankfurt–New York und zurück
+  anzeige: "Flug Frankfurt–New York und zurück: 120 µSv"
+  msv: 0.12
+  zahl: 120
+  spanne: "etwa 60 bis 150 µSv, je nach Sonnenaktivität und Flughöhe"
+  quelle: "https://www.bfs.de/DE/themen/ion/umwelt/luft/flug/flug.html"
+- name: Mammografie
+  anzeige: "Mammografie, beide Brüste: 0,4 mSv"
+  msv: 0.4
+  zahl: 0.4
+  spanne: "typischer Wert für eine Person mit etwa 70 kg, im Einzelfall höher oder niedriger"
+  quelle: "https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html"
+- name: Natürliche Strahlung in einem Jahr
+  anzeige: "natürliche Strahlung in einem Jahr: 2,1 mSv"
+  msv: 2.1
+  zahl: 2.1
+  spanne: "Mittel für Deutschland, je nach Wohnort 1 bis 10 mSv"
+  quelle: "https://www.bfs.de/SharedDocs/FAQs/BfS/DE/ion/ion/strahlenbelastung-deutschland.html"
+- name: CT des Bauchraums
+  anzeige: "CT des Bauchraums: 10 mSv"
+  msv: 10
+  zahl: 10
+  spanne: "typischer Wert für eine Person mit etwa 70 kg, im Einzelfall höher oder niedriger"
+  quelle: "https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html"
+- name: Natürliche Strahlung an einem Tag
+  anzeige: "natürliche Strahlung an einem Tag: 6 µSv"
+  msv: 0.006
+  zahl: 6
+  spanne: "Mittel für Deutschland (2,1 mSv im Jahr geteilt durch 365), je nach Wohnort etwa 3 bis 27 µSv"
+  quelle: "https://www.bfs.de/SharedDocs/FAQs/BfS/DE/ion/ion/strahlenbelastung-deutschland.html"
+- name: Röntgenaufnahme der Halswirbelsäule
+  anzeige: "Röntgenaufnahme der Halswirbelsäule: 0,2 mSv"
+  msv: 0.2
+  zahl: 0.2
+  spanne: "typischer Wert für eine Person mit etwa 70 kg, im Einzelfall höher oder niedriger"
+  quelle: "https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html"
+- name: Grenzwert für Beschäftigte
+  anzeige: "Grenzwert für Beschäftigte, ein Jahr: 20 mSv"
+  msv: 20
+  zahl: 20
+  spanne: "gesetzlicher Grenzwert, kein Messwert"
+  quelle: "https://www.bfs.de/DE/themen/ion/strahlenschutz/grenzwerte/grenzwerte.html"

@@ -7,7 +7,7 @@ intro: |
   misst Strahlung mit einem Zählrohr und siehst am Kernmodell, was im Kern geschieht. Am Ende urteilst du über
   Strahlung in der Medizin und über Kernenergie.
 languages: [de]
-chapters: [atom-kern, messen, zerfall, kernenergie]
+chapters: [atom-kern, messen, zerfall, strahlenschutz, kernenergie]
 scope:
   text: |
     Die App erklärt Radioaktivität und Kernenergie für die Klassen 9 und 10: den Aufbau des Atoms mit Kern aus Protonen und Neutronen, Alpha-, Beta- und Gammastrahlung, ihre Abschirmung, die Messung mit dem Zählrohr, den Kernzerfall als Zufallsprozess mit der Halbwertszeit, die Wirkung der Strahlung auf den Körper, Strahlenschutz und Strahlung in der Medizin, Kernspaltung, Kernfusion und die Lagerung radioaktiver Abfälle. Das Kugelmodell des Kerns zeigt, was bei Zerfall, Spaltung und Fusion im Kern geschieht, und nennt seine Grenzen. Die Seiten zu Medizin, Kernenergie und Endlager enden in einem Urteil: Lernende nennen Kriterien und begründen ihre Entscheidung, und mehr als ein Ergebnis ist möglich. Dosiswerte sind gerundete Größenordnungen nach dem Bundesamt für Strahlenschutz.
