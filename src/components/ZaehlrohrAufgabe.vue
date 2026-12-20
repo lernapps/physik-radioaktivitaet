@@ -3,13 +3,15 @@
 // sie zeigt Versuch oder Zeigerinstrumente und sendet die Antwort mit `answer`; „Prüfen“, die Rückmeldung und „Neue
 // Aufgabe“ kommen vom Explainer. Die Geräte zeigen Zeiger und Skala, keine Zahl; nach „Prüfen“ zeigt die Komponente
 // nichts, was die Lösung verrät.
-import { computed, ref, watch } from "vue";
+import { computed, ref, watch, useId } from "vue";
 import Zaehlrohr from "./Zaehlrohr.vue";
 import Zeiger from "./Zeiger.vue";
 import { generate } from "./ZaehlrohrAufgabe.ts";
 import type { Answer } from "./ZaehlrohrAufgabe.ts";
 import { lesen } from "./Zufall.ts";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Die Art der Aufgabe. */
   art: "quelle" | "messreihe" | "netto" | "abstand";
@@ -109,7 +111,7 @@ const xAufbau = (d: number) => X0 + d * PRO_CM;
     <fieldset v-if="task.eingabe === 'wahl'" class="wahl">
       <legend>Deine Antwort</legend>
       <label v-for="o in task.optionen" :key="o.wert">
-        <input type="radio" name="zaehlrohr-wahl" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
+        <input type="radio" :name="gruppe + '-zaehlrohr-wahl'" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
         <span>{{ o.text }}</span>
       </label>
     </fieldset>

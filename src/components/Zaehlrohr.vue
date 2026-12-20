@@ -5,7 +5,7 @@
 // `prefers-reduced-motion` steht ein Standbild mit dem Mittelwert. Die Rechnung steht in Zaehlen.ts.
 //
 // Beispiel: { name: "Messung", quellen: [gamma], stellbar: [abstand, schirm] }
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch, useId } from "vue";
 import Zeiger from "./Zeiger.vue";
 import {
   BEREICHE,
@@ -21,6 +21,8 @@ import type { Schirm, Strahlung } from "./Zaehlen.ts";
 
 type Stell = "quelle" | "schirm" | "abstand" | "bereich";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Was der Versuch zeigt, für Bildschirmleser. */
   name: string;
@@ -184,14 +186,14 @@ const schirmBreite = (s: Schirm) => ({ ohne: 0, papier: 2, alu: 6, blei1: 10, bl
       <fieldset v-if="st('quelle') && quellen.length > 1">
         <legend>Probe</legend>
         <label v-for="(q, i) in quellen" :key="i">
-          <input v-model.number="probe" type="radio" name="zr-probe" :value="i" />
+          <input v-model.number="probe" type="radio" :name="gruppe + '-zr-probe'" :value="i" />
           <span>{{ probenName(q, i) }}</span>
         </label>
       </fieldset>
       <fieldset v-if="st('schirm')">
         <legend>Schirm zwischen Quelle und Zählrohr</legend>
         <label v-for="s in schirmListe" :key="s">
-          <input v-model="schirm" type="radio" name="zr-schirm" :value="s" />
+          <input v-model="schirm" type="radio" :name="gruppe + '-zr-schirm'" :value="s" />
           <span>{{ SCHIRMNAME[s] }}</span>
         </label>
       </fieldset>
@@ -202,7 +204,7 @@ const schirmBreite = (s: Schirm) => ({ ohne: 0, papier: 2, alu: 6, blei1: 10, bl
       <fieldset v-if="st('bereich')">
         <legend>Messbereich (Endausschlag in Impulsen je Sekunde)</legend>
         <label v-for="b in BEREICHE" :key="b">
-          <input v-model.number="bereich" type="radio" name="zr-bereich" :value="b" />
+          <input v-model.number="bereich" type="radio" :name="gruppe + '-zr-bereich'" :value="b" />
           <span>{{ b }}</span>
         </label>
       </fieldset>

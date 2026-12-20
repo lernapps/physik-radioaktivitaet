@@ -6,10 +6,12 @@
 // Betazerfall nicht, wie das Neutron zum Proton wird. Die Rechnung steht in Kern.ts.
 //
 // Beispiel: { name: "Alphazerfall", art: alpha }, { name: "Kohlenstoff", art: aufbau, atome: [{ protonen: 6, neutronen: 6 }] }
-import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, useId } from "vue";
 import Kugelbild from "./Kugelbild.vue";
 import { DAUER_MS, ELEMENTE, atomBild as atomZeichnung, nuklidKurz, nuklidName, szene } from "./Kern.ts";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Was das Bild zeigt, für Bildschirmleser. */
   name: string;
@@ -73,7 +75,7 @@ const symbol = (p: number) => ELEMENTE[p]?.symbol ?? "?";
       <fieldset v-if="(atome?.length ?? 0) > 1">
         <legend>Atom</legend>
         <label v-for="(a, i) in atome" :key="i">
-          <input v-model.number="wahl" type="radio" name="km-atom" :value="i" />
+          <input v-model.number="wahl" type="radio" :name="gruppe + '-km-atom'" :value="i" />
           <span>{{ nuklidName(a.protonen, a.neutronen) }}</span>
         </label>
       </fieldset>

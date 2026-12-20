@@ -3,7 +3,7 @@
 // sie zeigt die Kurven und sendet die Antwort mit `answer`; „Prüfen“, die Rückmeldung und „Neue Aufgabe“ kommen vom
 // Explainer. Nach einer richtigen Antwort zeigt die Kurve die Lösung: bei der Prognose in Echtzeit den nächsten Wurf
 // (2 s), sonst die Hälfte des Startwerts. Nach einer falschen Antwort bleibt die Kurve, wie sie ist.
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch, useId } from "vue";
 import Kurve from "./Kurve.vue";
 import { VORAUS, check, generate } from "./WuerfelAufgabe.ts";
 import type { Answer } from "./WuerfelAufgabe.ts";
@@ -11,6 +11,8 @@ import { TAKT_MS, versuch } from "./Zerfall.ts";
 import type { Kurve as KurveDaten } from "./Zerfall.ts";
 import { lesen } from "./Zufall.ts";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Die Art der Aufgabe. */
   art: "prognose" | "ablesen" | "vergleich" | "fehler";
@@ -113,7 +115,7 @@ const einheit = computed(() => (task.value.einheit ? task.value.einheit : ""));
     <fieldset v-if="task.eingabe === 'wahl'" class="wahl">
       <legend>Deine Antwort</legend>
       <label v-for="o in task.optionen" :key="o.wert">
-        <input type="radio" name="wuerfel-wahl" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
+        <input type="radio" :name="gruppe + '-wuerfel-wahl'" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
         <span>{{ o.text }}</span>
       </label>
     </fieldset>

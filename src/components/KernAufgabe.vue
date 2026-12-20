@@ -2,13 +2,15 @@
 // Aufgaben am Kernmodell. Die Logik steht in KernAufgabe.ts. Die Komponente ist nur die Eingabe der Aufgabe: sie zeigt
 // Kästen mit Teilchenzahlen oder Atome aus Kugeln und sendet die Antwort mit `answer`; „Prüfen“, die Rückmeldung und
 // „Neue Aufgabe“ kommen vom Explainer. Sie zeigt nach „Prüfen“ nichts, was die Lösung verrät.
-import { computed, ref, watch } from "vue";
+import { computed, ref, watch, useId } from "vue";
 import Kugelbild from "./Kugelbild.vue";
 import { atomBild } from "./Kern.ts";
 import { generate } from "./KernAufgabe.ts";
 import type { Answer, Kasten } from "./KernAufgabe.ts";
 import { lesen } from "./Zufall.ts";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Die Art der Aufgabe. */
   art: "tochter" | "zerfallsart" | "element" | "bilanz";
@@ -92,7 +94,7 @@ const beschreibung = computed(
     <fieldset v-if="task.eingabe === 'wahl'" class="wahl">
       <legend>Deine Antwort</legend>
       <label v-for="o in task.optionen" :key="o.wert">
-        <input type="radio" name="kern-wahl" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
+        <input type="radio" :name="gruppe + '-kern-wahl'" :checked="wahl === o.wert" @change="auswahl(o.wert)" />
         <span>{{ o.text }}</span>
       </label>
     </fieldset>

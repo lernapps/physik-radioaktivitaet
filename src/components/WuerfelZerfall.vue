@@ -5,7 +5,7 @@
 // Die Würfel sind ein Modell des Zufalls, keine Messung. Die Rechnung steht in Zerfall.ts.
 //
 // Beispiel: { name: "100 Würfel zerfallen", n0: 100, seiten: 6, wuerfe: 20, zeigen: [haelfte] }
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch, useId } from "vue";
 import Kurve from "./Kurve.vue";
 import { TAKT_MS, ersteZeitUnter, phaseBei, versuch } from "./Zerfall.ts";
 import type { Kurve as KurveDaten } from "./Zerfall.ts";
@@ -13,6 +13,8 @@ import type { Kurve as KurveDaten } from "./Zerfall.ts";
 type Stell = "n0" | "seiten";
 type Zeige = "haelfte" | "halbwertszeit";
 
+// jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
+const gruppe = useId();
 const props = defineProps<{
   /** Was die Anzeige zeigt, für Bildschirmleser: zum Beispiel „100 Würfel zerfallen Wurf für Wurf“. */
   name: string;
@@ -186,14 +188,14 @@ const wurfText = computed(() =>
       <fieldset v-if="st('n0')">
         <legend>Anzahl der Würfel</legend>
         <label v-for="n in [50, 100]" :key="n">
-          <input v-model.number="anzahl" type="radio" name="wz-anzahl" :value="n" />
+          <input v-model.number="anzahl" type="radio" :name="gruppe + '-wz-anzahl'" :value="n" />
           <span>{{ n }}</span>
         </label>
       </fieldset>
       <fieldset v-if="st('seiten')">
         <legend>Würfelart</legend>
         <label v-for="s in [3, 6, 12]" :key="s">
-          <input v-model.number="seiten" type="radio" name="wz-seiten" :value="s" />
+          <input v-model.number="seiten" type="radio" :name="gruppe + '-wz-seiten'" :value="s" />
           <span>{{ s }} Seiten</span>
         </label>
       </fieldset>
