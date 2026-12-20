@@ -55,7 +55,7 @@ Interaktiv: Vier Atome als Kugelmodell. Helium-4: 2 Protonen, 2 Neutronen, 2 Ele
 
 Im Kern liegen zwei Sorten Teilchen. **Protonen** sind positiv geladen, **Neutronen** haben keine Ladung. Um den Kern liegen die **Elektronen**, negativ geladen. Ein Atom ist nach außen neutral, wenn es gleich viele Protonen und Elektronen hat.
 
-Die **Protonenzahl** legt das Element fest. Alle Atome mit 6 Protonen sind Kohlenstoff, alle mit 7 Stickstoff. Die Zahl der Neutronen kann sich ändern. Atome desselben Elements mit verschieden vielen Neutronen heißen **Isotope**. Die **Massenzahl** ist die Zahl aller Teilchen im Kern: Protonen plus Neutronen. Man nennt ein Atom mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14.
+Die **Protonenzahl** legt das Element fest. Alle Atome mit 6 Protonen sind Kohlenstoff, alle mit 7 Stickstoff. Die Zahl der Neutronen kann sich ändern. Atome desselben Elements mit verschieden vielen Neutronen heißen **Isotope**. Die **Massenzahl** ist die Zahl aller Teilchen im Kern: Protonen plus Neutronen. Eine Atomsorte mit bestimmter Protonen- und Neutronenzahl heißt **Nuklid**. Man nennt sie mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14. Dort ist 14 die Massenzahl.
 
 Protonenzahlen einiger Elemente:
 - Element | Protonen
@@ -76,13 +76,15 @@ Protonenzahlen einiger Elemente:
 - Radium | 88
 - Uran | 92
 
+Kurz schreibt man $Z$ für die Protonenzahl, $A$ für die Massenzahl und $N$ für die Neutronenzahl. Die Neutronen sind die Teilchen im Kern, die keine Protonen sind:
+
 $N = A - Z$
 
 - **Isotop**: Atome mit gleicher Protonenzahl und verschiedener Neutronenzahl. Sie sind dasselbe Element.
 
 **Merke: Merke**
 
-Das Bild ist ein Modell und nicht maßstäblich. In Wirklichkeit ist die Hülle etwa 10 000-mal weiter als der Kern, und die Elektronen laufen nicht auf Kreisen.
+Die Ringe im Bild zeigen nur: Die Elektronen sind in der Hülle. Elektronen laufen nicht auf Kreisen um den Kern.
 
 ### Übung
 
@@ -92,7 +94,7 @@ Das Bild ist ein Modell und nicht maßstäblich. In Wirklichkeit ist die Hülle 
 
 - Aufgabe `ein-neutron-mehr` (unten)
 
-- Aufgabe `neutrales-atom` (unten)
+- Aufgabe `elektronenzahl` (unten)
 
 ### Aufgabe gleiches-element
 
@@ -162,7 +164,7 @@ Nr. | angaben | Lösung | F3
 
 ### Aufgabe neutronenzahl
 
-- Aufgabe: „Ein Atom {e.name}-{e.a} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl findest du in der Tabelle.“
+- Aufgabe: „Ein Atom {e.name}-{e.a} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Die Massenzahl ist die Zahl aller Teilchen im Kern. Welche davon sind keine Neutronen?“
 - Lösungsweg:
@@ -202,23 +204,45 @@ Nr. | e.name | e.a | e.z | Lösung | F1 | F2 | F3
 - Aufgabe: Ein Kern bekommt ein Neutron dazu. Die Zahl der Protonen bleibt. Was ist das Atom jetzt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dasselbe Element, aber ein anderes Isotop mit größerer Massenzahl. – Das Element hängt nur an der Protonenzahl. Ein Neutron mehr gibt ein schwereres Isotop.
   - ✗ Ein anderes Element, weil sich die Masse im Kern ändert. – Die Masse bestimmt das Element nicht. Das tut allein die Protonenzahl.
   - ✗ Dasselbe Element, aber das Atom ist jetzt positiv geladen. – Neutronen haben keine Ladung. Die Ladung des Atoms ändert sich nicht.
+  - ✓ Dasselbe Element, nur ein anderes Isotop mit mehr Masse. – Das Element hängt nur an der Protonenzahl. Ein Neutron mehr gibt ein schwereres Isotop.
   - ✗ Dasselbe Element, aber die Hülle bekommt ein Elektron mehr. – Die Elektronenzahl hängt an der Protonenzahl. Ein Neutron ändert sie nicht.
-- Lösung: Dasselbe Element, aber ein anderes Isotop mit größerer Massenzahl.
+- Lösung: Dasselbe Element, nur ein anderes Isotop mit mehr Masse.
 - Erklärung: Das Element legt die Protonenzahl fest. Verschiedene Neutronenzahlen bei gleicher Protonenzahl sind Isotope.
 - Link: [../?via=tutor#ein-neutron-mehr](../?via=tutor#ein-neutron-mehr)
 
-### Aufgabe neutrales-atom
+### Aufgabe elektronenzahl
 
-- Aufgabe: Warum ist ein Atom nach außen neutral, obwohl es geladene Teilchen enthält?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es hat gleich viele Protonen wie Elektronen, die Ladungen heben sich auf. – Jedes Proton hat dieselbe Ladung wie ein Elektron, nur mit anderem Vorzeichen.
-  - ✗ Die Neutronen im Kern gleichen die Ladung der Protonen aus. – Neutronen haben keine Ladung. Sie können nichts ausgleichen.
-  - ✗ Die Elektronen stecken im Kern und neutralisieren dort die Protonen. – Die Elektronen sind in der Hülle. Sie gleichen die Protonen aus der Ferne aus.
-  - ✗ Die Protonen sind im Inneren des Kerns und wirken nach außen nicht. – Die Ladung eines Protons wirkt auch durch den Kern hindurch. Nur die Summe aller Ladungen zählt.
-- Lösung: Es hat gleich viele Protonen wie Elektronen, die Ladungen heben sich auf.
-- Erklärung: Ein Atom ist neutral, wenn die Zahl der Protonen gleich der Zahl der Elektronen ist.
-- Link: [../?via=tutor#neutrales-atom](../?via=tutor#neutrales-atom)
+- Aufgabe: „Ein neutrales Atom {e.name}-{e.a} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Ein neutrales Atom hat nach außen keine Ladung. Was muss dann für die Zahl der Elektronen gelten?“
+- Lösungsweg:
+  - Die Protonenzahl steht in der Tabelle: {e.z}.
+  - Neutral heißt gleich viele Elektronen wie Protonen: {answer} Elektronen.
+- Typische Fehler und was die App sagt:
+  - F1: „Das ist die Massenzahl, also Protonen und Neutronen zusammen. Die Elektronen sind keine Teilchen des Kerns.“
+  - F2: „Das ist die Zahl der Neutronen. Neutronen haben keine Ladung und gleichen nichts aus.“
+- Link zu Nummer n: `../?elektronenzahl=n&via=tutor#elektronenzahl`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | e.name | e.a | e.z | Lösung | F1 | F2
+1 | Eisen | 56 | 26 | 26 | 56 | 30
+2 | Kalium | 39 | 19 | 19 | 39 | 20
+3 | Wasserstoff | 3 | 1 | 1 | 3 | 2
+4 | Sauerstoff | 18 | 8 | 8 | 18 | 10
+5 | Kohlenstoff | 13 | 6 | 6 | 13 | 7
+6 | Uran | 238 | 92 | 92 | 238 | 146
+7 | Natrium | 23 | 11 | 11 | 23 | 12
+8 | Radium | 226 | 88 | 88 | 226 | 138
+9 | Iod | 131 | 53 | 53 | 131 | 78
+10 | Cäsium | 137 | 55 | 55 | 137 | 82
+11 | Uran | 235 | 92 | 92 | 235 | 143
+12 | Neon | 22 | 10 | 10 | 22 | 12
+13 | Kalium | 40 | 19 | 19 | 40 | 21
+14 | Kohlenstoff | 14 | 6 | 6 | 14 | 8
+15 | Radon | 222 | 86 | 86 | 222 | 136
+16 | Iod | 127 | 53 | 53 | 127 | 74
+17 | Cobalt | 60 | 27 | 27 | 60 | 33
+```

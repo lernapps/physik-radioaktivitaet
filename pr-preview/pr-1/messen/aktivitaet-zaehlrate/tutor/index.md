@@ -47,7 +47,7 @@ Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten
 
 Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt schon, dass radioaktive Strahlung aus instabilen Kernen kommt.
 
-Das Zählrohr misst Strahlung. Der Zeiger zeigt die **Zählrate**: wie viele Impulse das Rohr je Sekunde meldet. Jeder Strich im Streifen darunter ist ein Impuls, die letzten 10 Sekunden sind zu sehen. Starte mit „ohne Quelle“. Wechsle dann zur Strahlungsquelle. Ändere den Abstand mit dem Regler und den Messbereich mit den Knöpfen. Der Zeiger mittelt über etwa 3 Sekunden und braucht darum Zeit, bis er steht.
+Das Zählrohr misst Strahlung. Der Zeiger zeigt die **Zählrate**: wie viele Impulse, also kurze Stromstöße, das Rohr je Sekunde meldet. Jeder Strich im Streifen darunter ist ein Impuls, die letzten 10 Sekunden sind zu sehen. Starte mit „ohne Quelle“. Wechsle dann zur Strahlungsquelle. Ändere den Abstand mit dem Regler und den Messbereich mit den Knöpfen. Der Zeiger mittelt über etwa 5 Sekunden und braucht darum Zeit, bis er steht.
 
 Interaktiv: Ein Zählrohr misst eine Strahlungsquelle im Abstand von 4 cm. Ohne Quelle zeigt der Zeiger etwa 0,4 Impulse je Sekunde, die Nullrate. Mit Quelle im Abstand von 4 cm zeigt er etwa 6,7. Im doppelten Abstand sinkt der Wert der Quelle auf ein Viertel, die Nullrate bleibt.
 
@@ -75,11 +75,9 @@ Die Zählrate ist nicht die Aktivität. Sie hängt vom Abstand und vom Rohr ab, 
 
 - Aufgabe `abstand-vorhersagen` (unten)
 
-- Aufgabe `netto-aus-impulsen` (unten)
-
 - Aufgabe `mias-messung` (unten)
 
-- Aufgabe `ohne-quelle` (unten)
+- Aufgabe `mias-fehler` (unten)
 
 ### Aufgabe netto-ablesen
 
@@ -126,7 +124,7 @@ Nr. | angaben | Lösung | F3
 ### Aufgabe abstand-vorhersagen
 
 - Was zu tun ist: Ein virtueller Versuch mit einer unbekannten Probe: Das Kind stellt Schirm, Abstand und Messbereich ein, liest den Zeiger und wählt die Strahlungsart. Oder: Vier Zeigerinstrumente zeigen die Messung ohne Schirm, mit Papier, Aluminium und Blei. Das Kind wählt die Strahlungsart. Oder: Zwei Zeigerinstrumente: ohne Quelle und mit Quelle. Das Kind gibt die Zählrate der Quelle allein an. Oder: Ohne Quelle und im ersten Abstand zeigt das Zählrohr je einen Wert. Das Kind sagt voraus, was es im größeren Abstand zeigt.
-- Aufgabe: „Das Zählrohr wird von der Quelle weiter weggerückt, vom ersten zum zweiten Abstand der Zeichnung. Was zeigt es dann? Gib die Zählrate in Impulsen je Sekunde an, mit zwei Nachkommastellen. {angaben}“
+- Aufgabe: „Das Zählrohr wird von der Quelle weiter weggerückt, vom ersten zum zweiten Abstand der Zeichnung. Was zeigt es dann? Gib die Zählrate in Impulsen je Sekunde an, ungefähr und auf eine Nachkommastelle. {angaben}“
 - Antwortformat: Eine Auswahl oder eine Zahl in Impulsen je Sekunde; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Rechnung aus Zaehlen.ts ergibt: welche Schirme die Strahlungsart aufhalten, die Zählrate ohne Nullrate, die Abnahme mit dem Quadrat des Abstands.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -159,109 +157,28 @@ Nr. | angaben | Lösung | F4
 18 | Ohne Quelle 0,3, im Abstand 3 cm 2,7 Impulse je Sekunde; gefragt ist der Abstand 6 cm. | 0,9 Impulse je Sekunde | 1,35 Impulse je Sekunde
 ```
 
-### Aufgabe netto-aus-impulsen
-
-- Aufgabe: „Ohne Quelle zählt ein Zählrohr in {t} s genau {n0} Impulse. Mit Quelle zählt es in {t} s genau {n1} Impulse. Wie groß ist die Zählrate der Quelle allein in Impulsen je Sekunde? Gib sie mit bis zu zwei Nachkommastellen an.“
-- Antwortformat: eine Zahl eintippen (Impulse je Sekunde)
-- Tipp der App: „Rechne beide Messungen auf Impulse je Sekunde um. Was gehört der Quelle, was der Umgebung?“
-- Lösungsweg:
-  - Nullrate: {n0} Impulse in {t} s. Mit Quelle: {n1} Impulse in {t} s.
-  - Die Quelle liefert {n1} minus {n0} Impulse in {t} s. Das ergibt $\frac{{n1} - {n0}}{{t}} = {answer}$ Impulse je Sekunde.
-- Typische Fehler und was die App sagt:
-  - F1: „Du hast die Nullrate nicht abgezogen. Das Zählrohr zählt auch ohne Quelle, und diese Impulse stecken in der Messung mit Quelle.“
-  - F2: „Du hast die Zeit vergessen. Die Zählrate ist die Zahl der Impulse je Sekunde.“
-  - F3: „Du hast die Nullrate als Zahl von Impulsen abgezogen, nicht als Rate. Rechne beide Messungen zuerst auf eine Sekunde um.“
-- Link zu Nummer n: `../?netto-aus-impulsen=n&via=tutor#netto-aus-impulsen`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
-
-```
-Nr. | t | n0 | n1 | Lösung | F1 | F2 | F3
-1 | 50 | 24 | 102 | 1,56 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,04 | 78 | −21,96
-2 | 25 | 8 | 87 | 3,16 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,48 | 79 | −4,52
-3 | 50 | 20 | 128 | 2,16 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,56 | 108 | −17,44
-4 | 20 | 9 | 75 | 3,3 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,75 | 66 | −5,25
-5 | 10 | 5 | 62 | 5,7 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 6,2 | 57 | 1,2
-6 | 50 | 26 | 104 | 1,56 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,08 | 78 | −23,92
-7 | 25 | 11 | 110 | 3,96 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,4 | 99 | −6,6
-8 | 20 | 7 | 35 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,75 | 28 | −5,25
-9 | 25 | 12 | 73 | 2,44 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,92 | 61 | −9,08
-10 | 20 | 11 | 114 | 5,15 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,7 | 103 | −5,3
-11 | 20 | 5 | 99 | 4,7 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,95 | 94 | −0,05
-12 | 10 | 5 | 41 | 3,6 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,1 | 36 | −0,9
-13 | 25 | 9 | 123 | 4,56 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,92 | 114 | −4,08
-14 | 10 | 5 | 57 | 5,2 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,7 | 52 | 0,7
-15 | 25 | 8 | 52 | 1,76 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,08 | 44 | −5,92
-16 | 50 | 26 | 114 | 1,76 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,28 | 88 | −23,72
-17 | 50 | 18 | 114 | 1,92 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,28 | 96 | −15,72
-18 | 50 | 26 | 82 | 1,12 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,64 | 56 | −24,36
-19 | 25 | 8 | 121 | 4,52 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,84 | 113 | −3,16
-20 | 20 | 9 | 39 | 1,5 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,95 | 30 | −7,05
-21 | 20 | 7 | 64 | 2,85 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,2 | 57 | −3,8
-22 | 50 | 16 | 99 | 1,66 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,98 | 83 | −14,02
-23 | 20 | 8 | 49 | 2,05 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,45 | 41 | −5,55
-24 | 20 | 10 | 86 | 3,8 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,3 | 76 | −5,7
-25 | 10 | 4 | 82 | 7,8 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 8,2 | 78 | 4,2
-26 | 20 | 8 | 130 | 6,1 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 6,5 | 122 | −1,5
-27 | 20 | 5 | 93 | 4,4 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,65 | 88 | −0,35
-28 | 20 | 10 | 103 | 4,65 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,15 | 93 | −4,85
-29 | 25 | 12 | 56 | 1,76 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,24 | 44 | −9,76
-30 | 50 | 24 | 104 | 1,6 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,08 | 80 | −21,92
-31 | 50 | 23 | 106 | 1,66 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,12 | 83 | −20,88
-32 | 20 | 5 | 130 | 6,25 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 6,5 | 125 | 1,5
-33 | 25 | 7 | 67 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,68 | 60 | −4,32
-34 | 50 | 19 | 104 | 1,7 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,08 | 85 | −16,92
-35 | 50 | 17 | 107 | 1,8 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,14 | 90 | −14,86
-36 | 20 | 5 | 109 | 5,2 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,45 | 104 | 0,45
-37 | 20 | 8 | 67 | 2,95 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,35 | 59 | −4,65
-38 | 50 | 13 | 92 | 1,58 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,84 | 79 | −11,16
-39 | 50 | 25 | 80 | 1,1 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,6 | 55 | −23,4
-40 | 20 | 6 | 66 | 3 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,3 | 60 | −2,7
-41 | 10 | 4 | 87 | 8,3 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 8,7 | 83 | 4,7
-42 | 50 | 15 | 114 | 1,98 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,28 | 99 | −12,72
-43 | 50 | 15 | 110 | 1,9 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,2 | 95 | −12,8
-44 | 50 | 16 | 107 | 1,82 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,14 | 91 | −13,86
-45 | 50 | 17 | 73 | 1,12 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,46 | 56 | −15,54
-46 | 50 | 25 | 110 | 1,7 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,2 | 85 | −22,8
-47 | 25 | 11 | 85 | 2,96 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 3,4 | 74 | −7,6
-48 | 50 | 21 | 115 | 1,88 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,3 | 94 | −18,7
-49 | 50 | 18 | 85 | 1,34 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,7 | 67 | −16,3
-50 | 50 | 15 | 101 | 1,72 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,02 | 86 | −12,98
-51 | 50 | 24 | 93 | 1,38 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,86 | 69 | −22,14
-52 | 50 | 13 | 112 | 1,98 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,24 | 99 | −10,76
-53 | 25 | 11 | 70 | 2,36 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,8 | 59 | −8,2
-54 | 50 | 17 | 127 | 2,2 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,54 | 110 | −14,46
-55 | 20 | 6 | 44 | 1,9 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,2 | 38 | −3,8
-56 | 25 | 11 | 105 | 3,76 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,2 | 94 | −6,8
-57 | 25 | 8 | 120 | 4,48 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,8 | 112 | −3,2
-58 | 50 | 19 | 100 | 1,62 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2 | 81 | −17
-59 | 25 | 11 | 61 | 2 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,44 | 50 | −8,56
-60 | 50 | 16 | 93 | 1,54 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,86 | 77 | −14,14
-61 | 20 | 6 | 99 | 4,65 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 4,95 | 93 | −1,05
-62 | 50 | 22 | 113 | 1,82 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,26 | 91 | −19,74
-63 | 20 | 9 | 56 | 2,35 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 2,8 | 47 | −6,2
-64 | 25 | 11 | 127 | 4,64 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,08 | 116 | −5,92
-65 | 20 | 8 | 37 | 1,45 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 1,85 | 29 | −6,15
-66 | 25 | 7 | 129 | 4,88 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 5,16 | 122 | −1,84
-67 | 20 | 10 | 129 | 5,95 Impulse je Sekunde (erlaubte Abweichung: 0,01 Impulse je Sekunde) | 6,45 | 119 | −3,55
-```
-
 ### Aufgabe mias-messung
 
 - Aufgabe: Mia misst mit dem Zählrohr an ihrer Probe netto 3,8 Impulse je Sekunde. Sie sagt: Die Aktivität der Probe ist 3,8 Bq. Was stimmt nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Rohr trifft nur einen Teil der Strahlung, die Aktivität ist größer. – Die Zählrate sagt nur, was das Rohr erreicht. Die Probe sendet auch in andere Richtungen.
   - ✗ Zählrate und Aktivität sind dasselbe, Mia hat richtig gerechnet. – Die Aktivität zählt alle Zerfälle der Probe, die Zählrate nur die Impulse im Rohr.
   - ✗ Die Nullrate darf bei der Aktivität nicht abgezogen werden. – Die Nullrate gehört nicht zur Probe, sie ist abzuziehen. Aber auch dann bleibt die Zählrate kleiner als die Aktivität.
+  - ✓ Das Rohr trifft nur einen Teil der Strahlung, die Aktivität ist größer. – Die Zählrate sagt nur, was das Rohr erreicht. Die Probe sendet auch in andere Richtungen.
   - ✗ Die Aktivität ist kleiner, weil das Rohr auch Umgebungsstrahlung zählt. – Die Nullrate hat Mia schon abgezogen, es sind netto 3,8. Die Zählrate ist trotzdem nur ein Teil der Aktivität.
 - Lösung: Das Rohr trifft nur einen Teil der Strahlung, die Aktivität ist größer.
 - Erklärung: Die Aktivität zählt alle Zerfälle je Sekunde, die Zählrate nur die Impulse des Rohrs.
 - Link: [../?via=tutor#mias-messung](../?via=tutor#mias-messung)
 
-### Aufgabe ohne-quelle
+### Aufgabe mias-fehler
 
-- Aufgabe: Ohne radioaktive Quelle in der Nähe zeigt ein Zählrohr null Impulse je Sekunde.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Das Zählrohr zeigt auch ohne Quelle die Nullrate, etwa 0,3 bis 0,5 Impulse je Sekunde, aus Umwelt und Höhenstrahlung.
-- Link: [../?via=tutor#ohne-quelle](../?via=tutor#ohne-quelle)
+- Aufgabe: Mia misst mit dem Zählrohr 14 Impulse in 10 s ohne Quelle und 52 Impulse in 10 s mit Quelle. Sie schreibt: Die Aktivität der Quelle ist 5,2 Bq. Welche Fehler hat Mia gemacht? Wähle alle richtigen.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie hat die Impulse durch die Zeit geteilt. – Das ist richtig. Eine Rate ist eine Zahl je Sekunde.
+  - ✓ Sie hat die Nullrate nicht abgezogen. – In den 52 Impulsen stecken die 14 Impulse der Umgebung. Sie gehören nicht zur Quelle.
+  - ✗ Sie hat zu wenige Impulse gezählt, die Messung ist darum wertlos. – Eine Messung von 10 s ist kurz, aber brauchbar. Der Fehler liegt in der Deutung.
+  - ✓ Sie hat Zählrate und Aktivität gleichgesetzt. – Das Rohr zählt nur einen Teil der Zerfälle. Die Aktivität ist größer als die Zählrate.
+- Lösung: Sie hat die Nullrate nicht abgezogen.; Sie hat Zählrate und Aktivität gleichgesetzt.
+- Erklärung: Die Nettozählrate ist 3,8 Impulse je Sekunde. Die Aktivität ist größer als diese Zählrate.
+- Link: [../?via=tutor#mias-fehler](../?via=tutor#mias-fehler)

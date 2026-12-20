@@ -57,7 +57,7 @@ Mit 6 Seiten war die Hälfte nach etwa 4 Würfen übrig, bei 50 und bei 100 Wür
 
 - **Halbwertszeit**: Die Zeit, in der von vielen gleichen Kernen die Hälfte zerfällt, kurz T½. In dieser Zeit sinkt auch die Aktivität der Probe auf die Hälfte.
 
-Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel übrig, nach drei ein Achtel. Null erreicht die Kurve nie, wie beim Würfeln: Ein Rest bleibt.
+Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel übrig, nach drei ein Achtel. Bei sehr vielen Kernen erreicht die Kurve nie ganz null: Ein Rest bleibt.
 
 So liest du die Halbwertszeit ab: Suche auf der senkrechten Achse die Hälfte des **Startwerts**. Das ist nicht immer die Zahl 50. Geh waagerecht zur Kurve und von dort senkrecht nach unten zur Zeitachse.
 
@@ -74,9 +74,9 @@ Halbwertszeiten einiger Nuklide, gerundet (Quellen unter der Tabelle):
 - Plutonium-239 (Reaktor) | etwa 24 000 Jahre
 - Uran-238 (Gestein) | etwa 4,5 Milliarden Jahre
 
-Quellen: BBC Bitesize „Half-lives of isotopes“, Radiation Emergency Medical Management (US-Gesundheitsministerium), Triton College „Half-Lives for Several Radioactive Isotopes“. Die Quellen weichen um etwa ein halbes Prozent ab.
-
 Bei gleich vielen Kernen gilt: Je kürzer die Halbwertszeit, desto mehr Kerne zerfallen je Sekunde. Der Stoff strahlt stark, aber nur kurz.
+
+Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Das „m“ bei Technetium-99m heißt: Der Kern hat zu viel Energie und gibt sie als Gammastrahlung ab. Quellen der Werte: BBC Bitesize, US-Gesundheitsministerium (REMM), Triton College; sie weichen um etwa ein halbes Prozent ab.
 
 **Merke: Merke**
 
@@ -185,7 +185,7 @@ Nr. | angaben | Lösung | F2
 
 ### Aufgabe nach-zwei-halbwertszeiten
 
-- Aufgabe: Von einer Probe ist nach einer Halbwertszeit noch die Hälfte der Kerne da. Wie viel Prozent der Kerne sind nach der zweiten Halbwertszeit noch da?
+- Aufgabe: Eine Probe hat eine bestimmte Halbwertszeit. Wie viel Prozent der Kerne sind nach der zweiten Halbwertszeit noch da?
 - Antwortformat: eine Zahl eintippen (%)
 - Lösung: 25 %
 - Erklärung: Nach jeder Halbwertszeit wird der Rest halbiert. Nach zwei Halbwertszeiten ist ein Viertel übrig.
@@ -286,8 +286,8 @@ Nr. | angaben | Lösung | F3
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die von 100 g ist länger, weil mehr Kerne zerfallen müssen. – Mehr Kerne brauchen für die Hälfte nicht länger.
-  - ✗ Die von 100 g ist kürzer, weil viele Kerne zugleich zerfallen. – Viele Kerne ändern die Zeit bis zur Hälfte nicht. Sie hängt nur vom Stoff ab.
   - ✓ Beide sind gleich, weil nur der Stoff sie bestimmt. – Bei 1 g und bei 100 g ist die Hälfte nach etwa 8 Tagen zerfallen, wie bei 50 und 100 Würfeln.
+  - ✗ Die von 100 g ist kürzer, weil viele Kerne zugleich zerfallen. – Viele Kerne ändern die Zeit bis zur Hälfte nicht. Sie hängt nur vom Stoff ab.
   - ✗ Die von 1 g ist kürzer, weil eine kleine Probe schneller zerfällt. – Eine kleine Probe hat dieselbe Halbwertszeit. Die Hälfte von wenig ist nur weniger.
 - Lösung: Beide sind gleich, weil nur der Stoff sie bestimmt.
 - Erklärung: Die Halbwertszeit hängt vom Stoff ab. Menge und Startwert ändern sie nicht.
@@ -391,10 +391,10 @@ Nr. | angaben | Lösung | F4
 - Aufgabe: Zwei Proben haben gleich viele Kerne, eine aus Technetium-99m und eine aus Cäsium-137. Welche sendet am Anfang mehr Strahlung aus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Cäsium-137, denn es strahlt viele Jahre lang weiter. – Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
-  - ✗ Beide gleich, denn sie haben gleich viele Kerne. – Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.
-  - ✓ Technetium-99m, denn bei kurzer Halbwertszeit zerfallen mehr Kerne je Sekunde. – Die Hälfte ist schon nach Stunden zerfallen. Darum sind es je Sekunde viel mehr Zerfälle.
-  - ✗ Das lässt sich ohne die Zahl der Kerne nicht sagen. – Die Zahl der Kerne ist gleich. Dann entscheidet die Halbwertszeit.
-- Lösung: Technetium-99m, denn bei kurzer Halbwertszeit zerfallen mehr Kerne je Sekunde.
+  - ✗ Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten. – Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
+  - ✗ Beide gleich stark, denn beide Proben haben gleich viele Kerne. – Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.
+  - ✓ Technetium-99m, denn es zerfällt schneller und hat mehr Zerfälle. – Die Hälfte ist schon nach Stunden zerfallen. Darum sind es je Sekunde viel mehr Zerfälle.
+  - ✗ Das hängt davon ab, wie alt die beiden Proben jeweils sind. – Die Zahl der Kerne ist gleich. Dann entscheidet die Halbwertszeit.
+- Lösung: Technetium-99m, denn es zerfällt schneller und hat mehr Zerfälle.
 - Erklärung: Bei gleich vielen Kernen strahlt der Stoff mit der kürzeren Halbwertszeit stärker, aber kürzer.
 - Link: [../?via=tutor#zwei-stoffe](../?via=tutor#zwei-stoffe)

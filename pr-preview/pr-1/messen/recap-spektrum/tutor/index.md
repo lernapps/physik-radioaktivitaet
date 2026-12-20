@@ -46,7 +46,7 @@ Die nächste Seite vergleicht Gammastrahlung mit Röntgenstrahlung. Dafür brauc
 Prüfe dich kurz. Wenn du die Reihenfolge nicht weißt, schau auf [Elektromagnetisches Spektrum](https://lernapps.net/apps/map/physik/c/elektromagnetisches-spektrum/) nach.
 
 Kurztest: Welche dieser Strahlungen hat die kürzeste Wellenlänge?
-- Röntgenstrahlung ✓: Röntgenstrahlung hat von diesen Strahlungen die kürzeste Wellenlänge und die meiste Energie.
 - Sichtbares Licht: Sichtbares Licht hat eine längere Wellenlänge als Röntgenstrahlung.
 - Wärmestrahlung: Wärmestrahlung hat eine noch längere Wellenlänge als sichtbares Licht.
 - Mobilfunk: Mobilfunkwellen haben von diesen Strahlungen die längste Wellenlänge.
+- Röntgenstrahlung ✓: Röntgenstrahlung hat von diesen Strahlungen die kürzeste Wellenlänge und die meiste Energie.

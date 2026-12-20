@@ -67,7 +67,7 @@ Die drei Arten radioaktiver Strahlung:
 - Beta | ein Elektron | ein Neutron weniger, ein Proton mehr
 - Gamma | Strahlung ohne Masse und ohne Ladung | dieselben Teilchen, weniger Energie
 
-Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
+Der Kern, der nach einem Zerfall übrig bleibt, heißt **Tochterkern**. Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
 
 **Merke: Merke**
 
@@ -184,73 +184,73 @@ Nr. | angaben | Lösung | F1
 
 ```
 Nr. | angaben | Lösung | F2
-1 | Vorher: Polonium-218, 84 Protonen, 134 Neutronen → Nachher, 82 Protonen, 132 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-2 | Vorher: Iod-131, 53 Protonen, 78 Neutronen → Nachher, 54 Protonen, 77 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-3 | Vorher: Polonium-210, 84 Protonen, 126 Neutronen → Nachher, 86 Protonen, 126 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-4 | Vorher: Protactinium-234, 91 Protonen, 143 Neutronen → Nachher, 92 Protonen, 142 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-5 | Vorher: Barium-137, 56 Protonen, 81 Neutronen → Nachher, 56 Protonen, 81 Neutronen (Zerfall). | Es war ein Gamma-Zerfall. | –
-6 | Vorher: Thorium-230, 90 Protonen, 140 Neutronen → Nachher, 88 Protonen, 138 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-7 | Vorher: Blei-214, 82 Protonen, 132 Neutronen → Nachher, 81 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-8 | Vorher: Americium-241, 95 Protonen, 146 Neutronen → Nachher, 93 Protonen, 144 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-9 | Vorher: Thorium-230, 90 Protonen, 140 Neutronen → Nachher, 87 Protonen, 139 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-10 | Vorher: Strontium-90, 38 Protonen, 52 Neutronen → Nachher, 39 Protonen, 51 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-11 | Vorher: Nickel-60, 28 Protonen, 32 Neutronen → Nachher, 28 Protonen, 32 Neutronen (Zerfall). | Es war ein Gamma-Zerfall. | –
-12 | Vorher: Radium-226, 88 Protonen, 138 Neutronen → Nachher, 86 Protonen, 136 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-13 | Vorher: Strontium-90, 38 Protonen, 52 Neutronen → Nachher, 35 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-14 | Vorher: Polonium-218, 84 Protonen, 134 Neutronen → Nachher, 86 Protonen, 134 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-15 | Vorher: Polonium-210, 84 Protonen, 126 Neutronen → Nachher, 82 Protonen, 124 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-16 | Vorher: Protactinium-234, 91 Protonen, 143 Neutronen → Nachher, 88 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-17 | Vorher: Thorium-234, 90 Protonen, 144 Neutronen → Nachher, 91 Protonen, 143 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-18 | Vorher: Radium-226, 88 Protonen, 138 Neutronen → Nachher, 90 Protonen, 138 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-19 | Vorher: Cäsium-137, 55 Protonen, 82 Neutronen → Nachher, 56 Protonen, 81 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-20 | Vorher: Plutonium-239, 94 Protonen, 145 Neutronen → Nachher, 92 Protonen, 143 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-21 | Vorher: Uran-234, 92 Protonen, 142 Neutronen → Nachher, 92 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-22 | Vorher: Strontium-90, 38 Protonen, 52 Neutronen → Nachher, 40 Protonen, 52 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-23 | Vorher: Blei-214, 82 Protonen, 132 Neutronen → Nachher, 83 Protonen, 131 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-24 | Vorher: Blei-214, 82 Protonen, 132 Neutronen → Nachher, 84 Protonen, 132 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-25 | Vorher: Cobalt-60, 27 Protonen, 33 Neutronen → Nachher, 28 Protonen, 32 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-26 | Vorher: Radon-222, 86 Protonen, 136 Neutronen → Nachher, 84 Protonen, 134 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-27 | Vorher: Protactinium-234, 91 Protonen, 143 Neutronen → Nachher, 91 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-28 | Vorher: Cäsium-137, 55 Protonen, 82 Neutronen → Nachher, 52 Protonen, 81 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-29 | Vorher: Plutonium-239, 94 Protonen, 145 Neutronen → Nachher, 94 Protonen, 144 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-30 | Vorher: Kohlenstoff-14, 6 Protonen, 8 Neutronen → Nachher, 6 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-31 | Vorher: Kohlenstoff-14, 6 Protonen, 8 Neutronen → Nachher, 5 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-32 | Vorher: Strontium-90, 38 Protonen, 52 Neutronen → Nachher, 37 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-33 | Vorher: Uran-234, 92 Protonen, 142 Neutronen → Nachher, 91 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-34 | Vorher: Iod-131, 53 Protonen, 78 Neutronen → Nachher, 55 Protonen, 78 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-35 | Vorher: Cobalt-60, 27 Protonen, 33 Neutronen → Nachher, 29 Protonen, 33 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-36 | Vorher: Uran-234, 92 Protonen, 142 Neutronen → Nachher, 90 Protonen, 140 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-37 | Vorher: Americium-241, 95 Protonen, 146 Neutronen → Nachher, 94 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-38 | Vorher: Bismut-214, 83 Protonen, 131 Neutronen → Nachher, 84 Protonen, 130 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-39 | Vorher: Radium-226, 88 Protonen, 138 Neutronen → Nachher, 85 Protonen, 137 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-40 | Vorher: Kohlenstoff-14, 6 Protonen, 8 Neutronen → Nachher, 3 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-41 | Vorher: Cäsium-137, 55 Protonen, 82 Neutronen → Nachher, 54 Protonen, 81 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-42 | Vorher: Iod-131, 53 Protonen, 78 Neutronen → Nachher, 52 Protonen, 77 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-43 | Vorher: Kohlenstoff-14, 6 Protonen, 8 Neutronen → Nachher, 7 Protonen, 7 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
-44 | Vorher: Uran-238, 92 Protonen, 146 Neutronen → Nachher, 90 Protonen, 144 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
-45 | Vorher: Thorium-230, 90 Protonen, 140 Neutronen → Nachher, 92 Protonen, 140 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-46 | Vorher: Cobalt-60, 27 Protonen, 33 Neutronen → Nachher, 26 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-47 | Vorher: Radon-222, 86 Protonen, 136 Neutronen → Nachher, 85 Protonen, 135 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-48 | Vorher: Plutonium-239, 94 Protonen, 145 Neutronen → Nachher, 91 Protonen, 144 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-49 | Vorher: Uran-238, 92 Protonen, 146 Neutronen → Nachher, 92 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-50 | Vorher: Americium-241, 95 Protonen, 146 Neutronen → Nachher, 92 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-51 | Vorher: Polonium-210, 84 Protonen, 126 Neutronen → Nachher, 84 Protonen, 125 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-52 | Vorher: Uran-238, 92 Protonen, 146 Neutronen → Nachher, 94 Protonen, 146 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-53 | Vorher: Bismut-214, 83 Protonen, 131 Neutronen → Nachher, 82 Protonen, 130 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-54 | Vorher: Uran-238, 92 Protonen, 146 Neutronen → Nachher, 91 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-55 | Vorher: Cobalt-60, 27 Protonen, 33 Neutronen → Nachher, 24 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-56 | Vorher: Thorium-234, 90 Protonen, 144 Neutronen → Nachher, 89 Protonen, 143 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-57 | Vorher: Strontium-90, 38 Protonen, 52 Neutronen → Nachher, 38 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-58 | Vorher: Uran-238, 92 Protonen, 146 Neutronen → Nachher, 89 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-59 | Vorher: Cobalt-60, 27 Protonen, 33 Neutronen → Nachher, 27 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-60 | Vorher: Polonium-210, 84 Protonen, 126 Neutronen → Nachher, 81 Protonen, 125 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-61 | Vorher: Blei-214, 82 Protonen, 132 Neutronen → Nachher, 82 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-62 | Vorher: Uran-234, 92 Protonen, 142 Neutronen → Nachher, 89 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-63 | Vorher: Thorium-234, 90 Protonen, 144 Neutronen → Nachher, 87 Protonen, 143 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-64 | Vorher: Bismut-214, 83 Protonen, 131 Neutronen → Nachher, 85 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-65 | Vorher: Plutonium-239, 94 Protonen, 145 Neutronen → Nachher, 96 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-66 | Vorher: Uran-234, 92 Protonen, 142 Neutronen → Nachher, 94 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
-67 | Vorher: Americium-241, 95 Protonen, 146 Neutronen → Nachher, 97 Protonen, 146 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+1 | Vorher, 84 Protonen, 134 Neutronen → Nachher, 82 Protonen, 132 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+2 | Vorher, 53 Protonen, 78 Neutronen → Nachher, 54 Protonen, 77 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+3 | Vorher, 84 Protonen, 126 Neutronen → Nachher, 86 Protonen, 126 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+4 | Vorher, 91 Protonen, 143 Neutronen → Nachher, 92 Protonen, 142 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+5 | Vorher, 56 Protonen, 81 Neutronen → Nachher, 56 Protonen, 81 Neutronen (Zerfall). | Es war ein Gamma-Zerfall. | –
+6 | Vorher, 90 Protonen, 140 Neutronen → Nachher, 88 Protonen, 138 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+7 | Vorher, 82 Protonen, 132 Neutronen → Nachher, 81 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+8 | Vorher, 95 Protonen, 146 Neutronen → Nachher, 93 Protonen, 144 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+9 | Vorher, 90 Protonen, 140 Neutronen → Nachher, 87 Protonen, 139 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+10 | Vorher, 38 Protonen, 52 Neutronen → Nachher, 39 Protonen, 51 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+11 | Vorher, 28 Protonen, 32 Neutronen → Nachher, 28 Protonen, 32 Neutronen (Zerfall). | Es war ein Gamma-Zerfall. | –
+12 | Vorher, 88 Protonen, 138 Neutronen → Nachher, 86 Protonen, 136 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+13 | Vorher, 38 Protonen, 52 Neutronen → Nachher, 35 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+14 | Vorher, 84 Protonen, 134 Neutronen → Nachher, 86 Protonen, 134 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+15 | Vorher, 84 Protonen, 126 Neutronen → Nachher, 82 Protonen, 124 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+16 | Vorher, 91 Protonen, 143 Neutronen → Nachher, 88 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+17 | Vorher, 90 Protonen, 144 Neutronen → Nachher, 91 Protonen, 143 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+18 | Vorher, 88 Protonen, 138 Neutronen → Nachher, 90 Protonen, 138 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+19 | Vorher, 55 Protonen, 82 Neutronen → Nachher, 56 Protonen, 81 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+20 | Vorher, 94 Protonen, 145 Neutronen → Nachher, 92 Protonen, 143 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+21 | Vorher, 92 Protonen, 142 Neutronen → Nachher, 92 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+22 | Vorher, 38 Protonen, 52 Neutronen → Nachher, 40 Protonen, 52 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+23 | Vorher, 82 Protonen, 132 Neutronen → Nachher, 83 Protonen, 131 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+24 | Vorher, 82 Protonen, 132 Neutronen → Nachher, 84 Protonen, 132 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+25 | Vorher, 27 Protonen, 33 Neutronen → Nachher, 28 Protonen, 32 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+26 | Vorher, 86 Protonen, 136 Neutronen → Nachher, 84 Protonen, 134 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+27 | Vorher, 91 Protonen, 143 Neutronen → Nachher, 91 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+28 | Vorher, 55 Protonen, 82 Neutronen → Nachher, 52 Protonen, 81 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+29 | Vorher, 94 Protonen, 145 Neutronen → Nachher, 94 Protonen, 144 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+30 | Vorher, 6 Protonen, 8 Neutronen → Nachher, 6 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+31 | Vorher, 6 Protonen, 8 Neutronen → Nachher, 5 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+32 | Vorher, 38 Protonen, 52 Neutronen → Nachher, 37 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+33 | Vorher, 92 Protonen, 142 Neutronen → Nachher, 91 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+34 | Vorher, 53 Protonen, 78 Neutronen → Nachher, 55 Protonen, 78 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+35 | Vorher, 27 Protonen, 33 Neutronen → Nachher, 29 Protonen, 33 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+36 | Vorher, 92 Protonen, 142 Neutronen → Nachher, 90 Protonen, 140 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+37 | Vorher, 95 Protonen, 146 Neutronen → Nachher, 94 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+38 | Vorher, 83 Protonen, 131 Neutronen → Nachher, 84 Protonen, 130 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+39 | Vorher, 88 Protonen, 138 Neutronen → Nachher, 85 Protonen, 137 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+40 | Vorher, 6 Protonen, 8 Neutronen → Nachher, 3 Protonen, 7 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+41 | Vorher, 55 Protonen, 82 Neutronen → Nachher, 54 Protonen, 81 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+42 | Vorher, 53 Protonen, 78 Neutronen → Nachher, 52 Protonen, 77 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+43 | Vorher, 6 Protonen, 8 Neutronen → Nachher, 7 Protonen, 7 Neutronen (Zerfall). | Es war ein Beta-Zerfall. | Es war ein Gamma-Zerfall.
+44 | Vorher, 92 Protonen, 146 Neutronen → Nachher, 90 Protonen, 144 Neutronen (Zerfall). | Es war ein Alpha-Zerfall. | Es war ein Gamma-Zerfall.
+45 | Vorher, 90 Protonen, 140 Neutronen → Nachher, 92 Protonen, 140 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+46 | Vorher, 27 Protonen, 33 Neutronen → Nachher, 26 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+47 | Vorher, 86 Protonen, 136 Neutronen → Nachher, 85 Protonen, 135 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+48 | Vorher, 94 Protonen, 145 Neutronen → Nachher, 91 Protonen, 144 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+49 | Vorher, 92 Protonen, 146 Neutronen → Nachher, 92 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+50 | Vorher, 95 Protonen, 146 Neutronen → Nachher, 92 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+51 | Vorher, 84 Protonen, 126 Neutronen → Nachher, 84 Protonen, 125 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+52 | Vorher, 92 Protonen, 146 Neutronen → Nachher, 94 Protonen, 146 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+53 | Vorher, 83 Protonen, 131 Neutronen → Nachher, 82 Protonen, 130 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+54 | Vorher, 92 Protonen, 146 Neutronen → Nachher, 91 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+55 | Vorher, 27 Protonen, 33 Neutronen → Nachher, 24 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+56 | Vorher, 90 Protonen, 144 Neutronen → Nachher, 89 Protonen, 143 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+57 | Vorher, 38 Protonen, 52 Neutronen → Nachher, 38 Protonen, 51 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+58 | Vorher, 92 Protonen, 146 Neutronen → Nachher, 89 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+59 | Vorher, 27 Protonen, 33 Neutronen → Nachher, 27 Protonen, 32 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+60 | Vorher, 84 Protonen, 126 Neutronen → Nachher, 81 Protonen, 125 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+61 | Vorher, 82 Protonen, 132 Neutronen → Nachher, 82 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+62 | Vorher, 92 Protonen, 142 Neutronen → Nachher, 89 Protonen, 141 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+63 | Vorher, 90 Protonen, 144 Neutronen → Nachher, 87 Protonen, 143 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+64 | Vorher, 83 Protonen, 131 Neutronen → Nachher, 85 Protonen, 131 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+65 | Vorher, 94 Protonen, 145 Neutronen → Nachher, 96 Protonen, 145 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+66 | Vorher, 92 Protonen, 142 Neutronen → Nachher, 94 Protonen, 142 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
+67 | Vorher, 95 Protonen, 146 Neutronen → Nachher, 97 Protonen, 146 Neutronen (Zerfall). | Es war keiner der drei Zerfälle. | Es war ein Gamma-Zerfall.
 ```
 
 ### Aufgabe gamma-ist
@@ -258,9 +258,9 @@ Nr. | angaben | Lösung | F2
 - Aufgabe: Was ist Gammastrahlung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern. – Gammastrahlung ist wie Licht elektromagnetisch, aber energiereicher. Der Kern behält alle Teilchen.
   - ✗ Ein schneller Strom aus Protonen und Neutronen, aus dem Kern. – Das wäre ein Teilchenstrom mit Masse. Gammastrahlung ist keine Materie.
-  - ✗ Ein Strom von Elektronen, die den Kern verlassen. – Elektronen aus dem Kern sind die Betastrahlung. Gamma hat keine Ladung und keine Masse.
+  - ✓ Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern. – Gammastrahlung ist wie Licht elektromagnetisch, aber energiereicher. Der Kern behält alle Teilchen.
+  - ✗ Ein Strom von Elektronen, die den Kern verlassen. – Elektronen, die den Kern verlassen, sind Betastrahlung.
   - ✗ Strahlung, die entsteht, wenn Elektronen der Hülle abgebremst werden. – So entsteht Röntgenstrahlung. Gammastrahlung kommt aus dem Kern.
 - Lösung: Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern.
 - Erklärung: Gammastrahlung ist Strahlung ohne Masse und ohne Ladung, die ein Kern abgibt, um Energie loszuwerden.
@@ -271,10 +271,10 @@ Nr. | angaben | Lösung | F2
 - Aufgabe: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Was zeigt das Modell dabei nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass das Elektron erst bei der Umwandlung entsteht und vorher nicht im Kern war. – Die Kugeln zeigen nur Vorher und Nachher. Dass dazwischen ein Elektron entsteht, sieht man ihnen nicht an.
-  - ✗ Dass der Kern ein Neutron verliert, das als Ganzes herausfliegt. – Das Neutron fliegt nicht heraus. Es wird im Kern zu einem Proton.
-  - ✗ Dass der Kern nach dem Zerfall ein Proton weniger hat. – Das Gegenteil stimmt: Er hat ein Proton mehr.
-  - ✗ Dass die Masse des Kerns dabei um vier Teilchen sinkt. – Das gilt für Alpha. Beim Betazerfall bleibt die Zahl der Kernteilchen gleich.
-- Lösung: Dass das Elektron erst bei der Umwandlung entsteht und vorher nicht im Kern war.
+  - ✗ Dass der Kern ein ganzes Neutron verliert, das als Teilchen herausfliegt. – Das Neutron fliegt nicht heraus. Es wird im Kern zu einem Proton.
+  - ✗ Dass der Kern nach dem Zerfall ein Proton weniger und ein Neutron mehr hat. – Das Gegenteil stimmt: ein Proton mehr, ein Neutron weniger.
+  - ✓ Dass das Elektron erst bei der Umwandlung entsteht, nicht vorher im Kern war. – Die Kugeln zeigen nur Vorher und Nachher. Dass dazwischen ein Elektron entsteht, sieht man ihnen nicht an.
+  - ✗ Dass die Zahl der Teilchen im Kern dabei um vier kleiner wird. – Das gilt für Alpha. Beim Betazerfall bleibt die Zahl der Kernteilchen gleich.
+- Lösung: Dass das Elektron erst bei der Umwandlung entsteht, nicht vorher im Kern war.
 - Erklärung: Das Modell zeigt das Ergebnis des Betazerfalls, nicht den Vorgang.
 - Link: [../?via=tutor#beta-grenze](../?via=tutor#beta-grenze)

@@ -55,7 +55,7 @@ Interaktiv: Hundert Würfel liegen in einem Raster. Bei jedem Wurf zerfällt, we
 
 Du kannst nicht sagen, welcher Würfel im nächsten Wurf zerfällt. Jeder Würfel hat in jedem Wurf dieselbe Chance auf eine 6: eine von sechs. Ein Würfel merkt sich nicht, wie oft er schon überlebt hat. Bei Atomkernen ist es genauso. Ein Kern altert nicht, und keiner ist „dran“. Wann ein einzelner Kern zerfällt, ist Zufall.
 
-Bei vielen Würfeln gibt es eine Regel. Von den übrigen Würfeln zerfällt in jedem Wurf etwa derselbe **Anteil**, hier ein Sechstel. Die **Zahl** der Zerfälle sinkt aber, weil weniger Würfel übrig sind. Darum wird die Kurve flacher. Sie bricht nie ab: Ein Rest bleibt lange übrig.
+Bei vielen Würfeln gibt es eine Regel. Von den übrigen Würfeln zerfällt in jedem Wurf etwa derselbe **Anteil**, hier ein Sechstel. Die **Zahl** der Zerfälle sinkt aber, weil weniger Würfel übrig sind. Darum wird die Kurve immer flacher. Bei wenigen Würfeln ist irgendwann keiner mehr übrig. Bei sehr vielen Kernen bleibt ein Rest sehr lange da.
 
 - **Spontaner Zerfall**: Ein Atomkern wandelt sich ohne äußeren Anlass um. Wann, ist Zufall. Für Kerne derselben Sorte ist die Wahrscheinlichkeit je Sekunde gleich.
 
@@ -78,11 +78,11 @@ Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt
 - Aufgabe: Ein Kern in einer Probe ist seit 2000 Jahren nicht zerfallen. Was gilt für die nächste Stunde?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er zerfällt mit derselben Wahrscheinlichkeit wie ein gerade entstandener Kern. – Ein Kern altert nicht und hat kein Gedächtnis. Jede Stunde hat für ihn dieselbe Chance, wie jeder Wurf für einen Würfel.
   - ✗ Er zerfällt eher bald, weil er schon so lange gewartet hat. – Kein Kern ist „dran“. Auch ein Würfel wird nicht „fällig“, wenn er lange keine 6 geworfen hat.
   - ✗ Er zerfällt eher später, weil er sich als stabil gezeigt hat. – Dass er lange überlebt hat, sagt nichts über die nächste Stunde. Seine Chance bleibt gleich.
-  - ✗ Er zerfällt sicher, denn jeder Kern zerfällt nach einer festen Zeit. – Es gibt keine feste Zeit für einen einzelnen Kern. Nur für viele Kerne gibt es eine Regel.
-- Lösung: Er zerfällt mit derselben Wahrscheinlichkeit wie ein gerade entstandener Kern.
+  - ✗ Er zerfällt sicher, weil jeder Kern nach fester Zeit zerfällt. – Es gibt keine feste Zeit für einen einzelnen Kern. Nur für viele Kerne gibt es eine Regel.
+  - ✓ Er zerfällt mit derselben Wahrscheinlichkeit wie ein neuer Kern. – Ein Kern altert nicht und hat kein Gedächtnis. Jede Stunde hat für ihn dieselbe Chance, wie jeder Wurf für einen Würfel.
+- Lösung: Er zerfällt mit derselben Wahrscheinlichkeit wie ein neuer Kern.
 - Erklärung: Der Zerfall hat kein Gedächtnis. Für einen Kern bleibt die Wahrscheinlichkeit je Zeitspanne immer gleich.
 - Link: [../?via=tutor#kein-gedaechtnis](../?via=tutor#kein-gedaechtnis)
 
@@ -102,73 +102,73 @@ Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt
 
 ```
 Nr. | angaben | Lösung | F1
-1 | 120 Würfel mit 4 Seiten, nach 3 Würfen sind 46 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,41 Würfel | 0 Würfel
-2 | 200 Würfel mit 4 Seiten, nach 3 Würfen sind 87 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 36,7 Würfel | 24 Würfel
-3 | 150 Würfel mit 4 Seiten, nach 2 Würfen sind 83 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 35,02 Würfel | 0 Würfel
-4 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 108 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32 Würfel | 0 Würfel
-5 | 120 Würfel mit 3 Seiten, nach 2 Würfen sind 65 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,26 Würfel | 0 Würfel
-6 | 200 Würfel mit 3 Seiten, nach 2 Würfen sind 81 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24 Würfel | 0 Würfel
-7 | 150 Würfel mit 3 Seiten, nach 2 Würfen sind 68 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 20,15 Würfel | 0 Würfel
-8 | 200 Würfel mit 4 Seiten, nach 3 Würfen sind 68 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,69 Würfel | 0 Würfel
-9 | 200 Würfel mit 4 Seiten, nach 3 Würfen sind 81 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 34,17 Würfel | 0 Würfel
-10 | 120 Würfel mit 5 Seiten, nach 4 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,6 Würfel | 20 Würfel
-11 | 150 Würfel mit 5 Seiten, nach 4 Würfen sind 65 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 33,28 Würfel | 23 Würfel
-12 | 150 Würfel mit 4 Seiten, nach 2 Würfen sind 93 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 39,23 Würfel | 0 Würfel
-13 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 43 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,14 Würfel | 10 Würfel
-14 | 240 Würfel mit 5 Seiten, nach 4 Würfen sind 88 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 45,06 Würfel | 16 Würfel
-15 | 200 Würfel mit 4 Seiten, nach 3 Würfen sind 85 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 35,86 Würfel | 1 Würfel
-16 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 110 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,59 Würfel | 0 Würfel
-17 | 100 Würfel mit 3 Seiten, nach 2 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,81 Würfel | 0 Würfel
-18 | 200 Würfel mit 5 Seiten, nach 4 Würfen sind 69 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 35,33 Würfel | 3 Würfel
-19 | 100 Würfel mit 5 Seiten, nach 3 Würfen sind 52 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,62 Würfel | 22 Würfel
-20 | 240 Würfel mit 4 Seiten, nach 3 Würfen sind 100 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 42,19 Würfel | 0 Würfel
-21 | 240 Würfel mit 5 Seiten, nach 3 Würfen sind 115 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 58,88 Würfel | 22 Würfel
-22 | 150 Würfel mit 5 Seiten, nach 4 Würfen sind 56 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,67 Würfel | 2 Würfel
-23 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 96 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,44 Würfel | 0 Würfel
-24 | 100 Würfel mit 3 Seiten, nach 2 Würfen sind 42 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,44 Würfel | 0 Würfel
-25 | 150 Würfel mit 4 Seiten, nach 3 Würfen sind 63 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,58 Würfel | 6 Würfel
-26 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 101 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,93 Würfel | 0 Würfel
-27 | 240 Würfel mit 4 Seiten, nach 3 Würfen sind 95 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 5 Würfel
-28 | 120 Würfel mit 4 Seiten, nach 2 Würfen sind 64 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 27 Würfel | 0 Würfel
-29 | 200 Würfel mit 3 Seiten, nach 2 Würfen sind 103 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 30,52 Würfel | 0 Würfel
-30 | 240 Würfel mit 4 Seiten, nach 2 Würfen sind 125 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 52,73 Würfel | 0 Würfel
-31 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 90 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,67 Würfel | 0 Würfel
-32 | 100 Würfel mit 3 Seiten, nach 2 Würfen sind 41 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,15 Würfel | 0 Würfel
-33 | 100 Würfel mit 4 Seiten, nach 2 Würfen sind 61 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,73 Würfel | 16 Würfel
-34 | 100 Würfel mit 5 Seiten, nach 3 Würfen sind 52 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,62 Würfel | 22 Würfel
-35 | 150 Würfel mit 3 Seiten, nach 2 Würfen sind 74 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,93 Würfel | 0 Würfel
-36 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 118 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 34,96 Würfel | 0 Würfel
-37 | 120 Würfel mit 3 Seiten, nach 2 Würfen sind 60 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 17,78 Würfel | 6 Würfel
-38 | 240 Würfel mit 5 Seiten, nach 3 Würfen sind 130 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 66,56 Würfel | 58 Würfel
-39 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 39 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16,45 Würfel | 0 Würfel
-40 | 240 Würfel mit 4 Seiten, nach 2 Würfen sind 138 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 58,22 Würfel | 6 Würfel
-41 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 43 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,14 Würfel | 1 Würfel
-42 | 240 Würfel mit 4 Seiten, nach 3 Würfen sind 100 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 42,19 Würfel | 0 Würfel
-43 | 100 Würfel mit 5 Seiten, nach 2 Würfen sind 56 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,67 Würfel | 5 Würfel
-44 | 100 Würfel mit 4 Seiten, nach 2 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,16 Würfel | 14 Würfel
-45 | 200 Würfel mit 5 Seiten, nach 2 Würfen sind 132 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 67,58 Würfel | 51 Würfel
-46 | 120 Würfel mit 5 Seiten, nach 3 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 31,74 Würfel | 14 Würfel
-47 | 150 Würfel mit 4 Seiten, nach 2 Würfen sind 85 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 35,86 Würfel | 10 Würfel
-48 | 240 Würfel mit 4 Seiten, nach 2 Würfen sind 121 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 51,05 Würfel | 0 Würfel
-49 | 150 Würfel mit 5 Seiten, nach 3 Würfen sind 73 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 37,38 Würfel | 0 Würfel
-50 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 35 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,77 Würfel | 0 Würfel
-51 | 150 Würfel mit 5 Seiten, nach 3 Würfen sind 70 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 35,84 Würfel | 0 Würfel
-52 | 200 Würfel mit 5 Seiten, nach 3 Würfen sind 96 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 49,15 Würfel | 3 Würfel
-53 | 100 Würfel mit 5 Seiten, nach 4 Würfen sind 44 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,53 Würfel | 14 Würfel
-54 | 100 Würfel mit 5 Seiten, nach 3 Würfen sind 45 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 23,04 Würfel | 0 Würfel
-55 | 150 Würfel mit 3 Seiten, nach 2 Würfen sind 59 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 17,48 Würfel | 0 Würfel
-56 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 35 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,77 Würfel | 0 Würfel
-57 | 200 Würfel mit 4 Seiten, nach 2 Würfen sind 113 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 47,67 Würfel | 0 Würfel
-58 | 150 Würfel mit 5 Seiten, nach 2 Würfen sind 101 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 51,71 Würfel | 26 Würfel
-59 | 200 Würfel mit 3 Seiten, nach 2 Würfen sind 84 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,89 Würfel | 0 Würfel
-60 | 120 Würfel mit 4 Seiten, nach 3 Würfen sind 41 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 17,3 Würfel | 0 Würfel
-61 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 109 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,3 Würfel | 0 Würfel
-62 | 100 Würfel mit 4 Seiten, nach 3 Würfen sind 45 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,98 Würfel | 12 Würfel
-63 | 240 Würfel mit 3 Seiten, nach 2 Würfen sind 103 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 30,52 Würfel | 0 Würfel
-64 | 200 Würfel mit 4 Seiten, nach 3 Würfen sind 86 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 36,28 Würfel | 0 Würfel
-65 | 150 Würfel mit 5 Seiten, nach 4 Würfen sind 58 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,7 Würfel | 0 Würfel
-66 | 120 Würfel mit 3 Seiten, nach 2 Würfen sind 47 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,93 Würfel | 0 Würfel
-67 | 240 Würfel mit 4 Seiten, nach 2 Würfen sind 123 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 51,89 Würfel | 0 Würfel
+1 | 120 Würfel, nach 4 Würfen sind 32 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,5 Würfel | 0 Würfel
+2 | 200 Würfel, nach 4 Würfen sind 71 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,95 Würfel | 23 Würfel
+3 | 150 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,27 Würfel | 19 Würfel
+4 | 240 Würfel, nach 3 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,81 Würfel | 0 Würfel
+5 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,63 Würfel | 0 Würfel
+6 | 200 Würfel, nach 3 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,52 Würfel | 0 Würfel
+7 | 150 Würfel, nach 3 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,81 Würfel | 0 Würfel
+8 | 200 Würfel, nach 4 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 23,2 Würfel | 16 Würfel
+9 | 200 Würfel, nach 4 Würfen sind 57 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,05 Würfel | 0 Würfel
+10 | 120 Würfel, nach 5 Würfen sind 37 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,94 Würfel | 0 Würfel
+11 | 150 Würfel, nach 5 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 1 Würfel
+12 | 150 Würfel, nach 3 Würfen sind 60 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
+13 | 100 Würfel, nach 4 Würfen sind 36 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,19 Würfel | –
+14 | 240 Würfel, nach 5 Würfen sind 74 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 37,89 Würfel | 32 Würfel
+15 | 200 Würfel, nach 4 Würfen sind 63 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,58 Würfel | 0 Würfel
+16 | 240 Würfel, nach 3 Würfen sind 75 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,22 Würfel | 0 Würfel
+17 | 100 Würfel, nach 3 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 2 Würfel
+18 | 200 Würfel, nach 5 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,16 Würfel | 13 Würfel
+19 | 100 Würfel, nach 4 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | 0 Würfel
+20 | 240 Würfel, nach 4 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 8 Würfel
+21 | 240 Würfel, nach 4 Würfen sind 89 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 45,57 Würfel | 11 Würfel
+22 | 150 Würfel, nach 5 Würfen sind 44 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,53 Würfel | 8 Würfel
+23 | 240 Würfel, nach 3 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,37 Würfel | 0 Würfel
+24 | 100 Würfel, nach 3 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 9,19 Würfel | 0 Würfel
+25 | 150 Würfel, nach 4 Würfen sind 47 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,83 Würfel | 0 Würfel
+26 | 240 Würfel, nach 3 Würfen sind 64 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,96 Würfel | 0 Würfel
+27 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 5 Würfel
+28 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,41 Würfel | 0 Würfel
+29 | 200 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
+30 | 240 Würfel, nach 3 Würfen sind 98 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 41,34 Würfel | 17 Würfel
+31 | 240 Würfel, nach 3 Würfen sind 54 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16 Würfel | 0 Würfel
+32 | 100 Würfel, nach 3 Würfen sind 27 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 8 Würfel | 0 Würfel
+33 | 100 Würfel, nach 3 Würfen sind 40 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16,88 Würfel | 0 Würfel
+34 | 100 Würfel, nach 4 Würfen sind 42 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 12 Würfel
+35 | 150 Würfel, nach 3 Würfen sind 51 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,11 Würfel | 0 Würfel
+36 | 240 Würfel, nach 3 Würfen sind 84 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,89 Würfel | 0 Würfel
+37 | 120 Würfel, nach 3 Würfen sind 41 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,15 Würfel | 0 Würfel
+38 | 240 Würfel, nach 4 Würfen sind 105 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 53,76 Würfel | 30 Würfel
+39 | 100 Würfel, nach 4 Würfen sind 30 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,66 Würfel | 3 Würfel
+40 | 240 Würfel, nach 3 Würfen sind 105 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 44,3 Würfel | 6 Würfel
+41 | 100 Würfel, nach 4 Würfen sind 34 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,34 Würfel | 7 Würfel
+42 | 240 Würfel, nach 4 Würfen sind 72 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 30,38 Würfel | 0 Würfel
+43 | 100 Würfel, nach 3 Würfen sind 42 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 0 Würfel
+44 | 100 Würfel, nach 3 Würfen sind 48 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 20,25 Würfel | 6 Würfel
+45 | 200 Würfel, nach 3 Würfen sind 107 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 54,78 Würfel | 32 Würfel
+46 | 120 Würfel, nach 4 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 10 Würfel
+47 | 150 Würfel, nach 3 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,16 Würfel | 0 Würfel
+48 | 240 Würfel, nach 3 Würfen sind 96 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,5 Würfel | 21 Würfel
+49 | 150 Würfel, nach 5 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,6 Würfel | 5 Würfel
+50 | 100 Würfel, nach 4 Würfen sind 21 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 8,86 Würfel | 0 Würfel
+51 | 150 Würfel, nach 4 Würfen sind 57 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,18 Würfel | 18 Würfel
+52 | 200 Würfel, nach 4 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 39,42 Würfel | 20 Würfel
+53 | 100 Würfel, nach 5 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | –
+54 | 100 Würfel, nach 5 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,87 Würfel | 19 Würfel
+55 | 150 Würfel, nach 3 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 0 Würfel
+56 | 100 Würfel, nach 4 Würfen sind 28 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,81 Würfel | 7 Würfel
+57 | 200 Würfel, nach 3 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 0 Würfel
+58 | 150 Würfel, nach 3 Würfen sind 79 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,45 Würfel | 13 Würfel
+59 | 200 Würfel, nach 3 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16,3 Würfel | 0 Würfel
+60 | 120 Würfel, nach 4 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,08 Würfel | 1 Würfel
+61 | 240 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
+62 | 100 Würfel, nach 4 Würfen sind 37 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,61 Würfel | 13 Würfel
+63 | 240 Würfel, nach 3 Würfen sind 71 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,04 Würfel | 0 Würfel
+64 | 200 Würfel, nach 4 Würfen sind 60 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
+65 | 150 Würfel, nach 5 Würfen sind 48 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,58 Würfel | 18 Würfel
+66 | 120 Würfel, nach 3 Würfen sind 35 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 10,37 Würfel | 0 Würfel
+67 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 11 Würfel
 ```
 
 ### Aufgabe einzelner-kern
@@ -176,10 +176,10 @@ Nr. | angaben | Lösung | F1
 - Aufgabe: Was gilt für einen einzelnen Kern, wenn viele gleiche Kerne in der Probe liegen? Wähle alle richtigen Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man kann nicht vorhersagen, wann er zerfällt. – Der Zeitpunkt ist Zufall. Nur die Regel für viele Kerne lässt sich vorhersagen.
-  - ✓ Seine Chance zu zerfallen ist in jeder Sekunde gleich groß. – Das ist die Eigenschaft der Kerne einer Sorte. Sie gilt unabhängig davon, wie lange der Kern schon da ist.
   - ✗ Er zerfällt eher bald, wenn er lange gewartet hat. – Das wäre ein Gedächtnis. Ein Kern hat keins.
   - ✗ Er zerfällt später, wenn andere Kerne schon zerfallen sind. – Die Kerne beeinflussen sich nicht. Jeder zerfällt für sich.
+  - ✓ Man kann nicht vorhersagen, wann er zerfällt. – Der Zeitpunkt ist Zufall. Nur die Regel für viele Kerne lässt sich vorhersagen.
+  - ✓ Seine Chance zu zerfallen ist in jeder Sekunde gleich groß. – Das ist die Eigenschaft der Kerne einer Sorte. Sie gilt unabhängig davon, wie lange der Kern schon da ist.
 - Lösung: Man kann nicht vorhersagen, wann er zerfällt.; Seine Chance zu zerfallen ist in jeder Sekunde gleich groß.
 - Erklärung: Für den einzelnen Kern gibt es nur eine Wahrscheinlichkeit, keinen Zeitpunkt.
 - Link: [../?via=tutor#einzelner-kern](../?via=tutor#einzelner-kern)
@@ -189,10 +189,10 @@ Nr. | angaben | Lösung | F1
 - Aufgabe: Zwei Proben desselben Stoffs haben 100 und 100 000 000 Kerne. Du zeichnest für beide den Rest nach jeder Sekunde. Welche Kurve sieht glatter aus, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die der großen Probe, weil sich die Zufallsabweichungen im Verhältnis ausgleichen. – Je mehr Kerne, desto kleiner ist der Zufallsanteil im Verhältnis zur Zahl. Die Kurve folgt der Regel genauer.
   - ✗ Die der großen Probe, weil in ihr der Zufall keine Rolle mehr spielt. – Der Zufall bleibt. Jeder einzelne Kern zerfällt zufällig. Er fällt nur im Verhältnis nicht mehr auf.
   - ✗ Die der kleinen Probe, weil weniger Kerne weniger Zufall bedeuten. – Bei wenigen Kernen wirkt der Zufall im Verhältnis stärker. Die Kurve zackt mehr.
+  - ✓ Die der großen Probe, weil sich der Zufall im Verhältnis ausgleicht. – Je mehr Kerne, desto kleiner ist der Zufallsanteil im Verhältnis zur Zahl. Die Kurve folgt der Regel genauer.
   - ✗ Beide sehen gleich aus, weil für beide dieselbe Regel gilt. – Die Regel gilt für beide, aber der Zufall zeigt sich bei wenigen Kernen deutlicher.
-- Lösung: Die der großen Probe, weil sich die Zufallsabweichungen im Verhältnis ausgleichen.
+- Lösung: Die der großen Probe, weil sich der Zufall im Verhältnis ausgleicht.
 - Erklärung: Große Proben folgen der Regel genauer, weil sich der Zufall ausgleicht. Der einzelne Zerfall bleibt Zufall.
 - Link: [../?via=tutor#grosse-probe](../?via=tutor#grosse-probe)

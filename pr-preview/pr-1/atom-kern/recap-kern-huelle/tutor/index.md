@@ -41,11 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/physik/c/kern-huelle-modell/
 
-Dieses Kapitel baut auf dem Baustein „Kern und Hülle“ der Lernlandkarte auf. Dort heißt es: Ich kann ein Atom vereinfacht als positiv geladenen Kern mit negativ geladenen Elektronen in der Hülle beschreiben.
+Dieses Kapitel baut auf dem Baustein „Kern und Hülle“ der Lernlandkarte auf: ein Atom, vereinfacht mit einem Kern und einer Hülle aus Elektronen.
 
 Prüfe dich kurz. Wenn du die Antwort nicht weißt, schau auf [Kern und Hülle](https://lernapps.net/apps/map/physik/c/kern-huelle-modell/) nach.
 
-Kurztest: Wie ist ein Atom in diesem vereinfachten Modell aufgebaut?
-- Ein positiver Kern in der Mitte, negative Elektronen in der Hülle um ihn. ✓: So ist es im Modell. Der Kern ist positiv geladen, die Elektronen der Hülle sind negativ geladen.
-- Ein negativer Kern in der Mitte, positive Elektronen in der Hülle um ihn.: Die Ladungen sind vertauscht. Der Kern ist positiv, die Elektronen sind negativ.
-- Ein ungeladener Kern, in dem alle Elektronen stecken.: Die Elektronen sind in der Hülle, nicht im Kern.
+Kurztest: Ein Körper wird negativ aufgeladen. Was ist im Modell von Kern und Hülle passiert?
+- Er hat Elektronen aufgenommen, die Hüllen haben mehr Elektronen als Protonen im Kern. ✓: Elektronen sind negativ. Mehr Elektronen als positive Ladungen im Kern machen den Körper negativ.
+- Er hat Elektronen abgegeben, die Hüllen haben weniger Elektronen als vorher.: Dann wäre er positiv. Weniger Elektronen heißt weniger negative Ladung.
+- Die Kerne haben Ladung aufgenommen, die Hüllen sind gleich geblieben.: Die Kerne bleiben beim Aufladen, wie sie sind. Es wandern Elektronen der Hülle.

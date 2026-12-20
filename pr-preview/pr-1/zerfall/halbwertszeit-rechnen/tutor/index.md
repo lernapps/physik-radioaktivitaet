@@ -47,7 +47,7 @@ Mit der Halbwertszeit berechnen, wie viel einer Probe nach einer gegebenen Zeit 
 
 Nach dieser Seite kannst du berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist. Du weißt schon: Nach jeder Halbwertszeit halbiert sich der Rest.
 
-Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Halbiere die Zahl der Zeile darüber. Wie weit müsstest du die Tabelle fortsetzen, bis weniger als 10 Bq übrig sind?
+Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
 
 Eine Probe Iod-131, Halbwertszeit 8 Tage:
 - Zeit | Halbierungen | Aktivität
@@ -59,7 +59,7 @@ Eine Probe Iod-131, Halbwertszeit 8 Tage:
 
 ### Wie viele Halbierungen?
 
-Die Rechnung hat zwei Schritte. Erstens: Wie oft passt die Halbwertszeit in die Zeit? Das ist die Zahl $n$ der Halbierungen. Zweitens: Halbiere den Startwert $n$-mal.
+Die Rechnung hat zwei Schritte. Erstens: Wie oft passt die Halbwertszeit in die Zeit? Das ist die Zahl $n$ der Halbierungen. Zweitens: Halbiere den Startwert $n$-mal. Dabei ist $t$ die Zeit, $T_{1/2}$ die Halbwertszeit, $N_0$ der Startwert und $N$ der Rest.
 
 $n = \frac{t}{T_{1/2}}$
 
@@ -67,7 +67,7 @@ $N = \frac{N_0}{2^n}$
 
 **Beispiel: Beispiel**
 
-Eine Probe Technetium-99m hat die Aktivität 640 Bq. Die Halbwertszeit ist 6 Stunden. Nach 18 Stunden sind es $n = 18 : 6 = 3$ Halbierungen. Die Aktivität ist $\frac{640}{2^3} = \frac{640}{8} = 80$ Bq.
+Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
 
 Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn $2^{10} = 1024$. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
 
@@ -104,61 +104,61 @@ Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal diese
 
 ```
 Nr. | r.name | A | r.hwz | r.t | r.n | Lösung | F1 | F2 | F3
-1 | Cäsium-137 | 1280 | 30 Jahren | 120 Jahren | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
-2 | Iod-131 | 1280 | 8 Tagen | 24 Tagen | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
-3 | Iod-131 | 1280 | 8 Tagen | 40 Tagen | 5 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 128 | 640 | −1920
-4 | Cäsium-137 | 1280 | 30 Jahren | 150 Jahren | 5 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 128 | 640 | −1920
-5 | Iod-131 | 1280 | 8 Tagen | 32 Tagen | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
-6 | Cäsium-137 | 1600 | 30 Jahren | 120 Jahren | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
+1 | Cäsium-137 | 1280 | 30 Jahre | 120 Jahren | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
+2 | Iod-131 | 1280 | 8 Tage | 24 Tagen | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
+3 | Iod-131 | 1280 | 8 Tage | 40 Tagen | 5 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 128 | 640 | −1920
+4 | Cäsium-137 | 1280 | 30 Jahre | 150 Jahren | 5 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 128 | 640 | −1920
+5 | Iod-131 | 1280 | 8 Tage | 32 Tagen | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
+6 | Cäsium-137 | 1600 | 30 Jahre | 120 Jahren | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
 7 | Technetium-99m | 1600 | 6 Stunden | 30 Stunden | 5 | 50 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 800 | −2400
-8 | Strontium-90 | 960 | 29 Jahren | 87 Jahren | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
-9 | Iod-131 | 1600 | 8 Tagen | 24 Tagen | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
+8 | Strontium-90 | 960 | 29 Jahre | 87 Jahren | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
+9 | Iod-131 | 1600 | 8 Tage | 24 Tagen | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
 10 | Technetium-99m | 960 | 6 Stunden | 24 Stunden | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
-11 | Iod-131 | 960 | 8 Tagen | 24 Tagen | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
-12 | Strontium-90 | 640 | 29 Jahren | 116 Jahren | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
+11 | Iod-131 | 960 | 8 Tage | 24 Tagen | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
+12 | Strontium-90 | 640 | 29 Jahre | 116 Jahren | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
 13 | Technetium-99m | 1280 | 6 Stunden | 18 Stunden | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
-14 | Iod-131 | 1600 | 8 Tagen | 40 Tagen | 5 | 50 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 800 | −2400
-15 | Cäsium-137 | 1600 | 30 Jahren | 150 Jahren | 5 | 50 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 800 | −2400
-16 | Strontium-90 | 1600 | 29 Jahren | 116 Jahren | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
-17 | Strontium-90 | 640 | 29 Jahren | 87 Jahren | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
+14 | Iod-131 | 1600 | 8 Tage | 40 Tagen | 5 | 50 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 800 | −2400
+15 | Cäsium-137 | 1600 | 30 Jahre | 150 Jahren | 5 | 50 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 800 | −2400
+16 | Strontium-90 | 1600 | 29 Jahre | 116 Jahren | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
+17 | Strontium-90 | 640 | 29 Jahre | 87 Jahren | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
 18 | Technetium-99m | 960 | 6 Stunden | 30 Stunden | 5 | 30 Bq (erlaubte Abweichung: 0,05 Bq) | 96 | 480 | −1440
-19 | Iod-131 | 640 | 8 Tagen | 40 Tagen | 5 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 64 | 320 | −960
+19 | Iod-131 | 640 | 8 Tage | 40 Tagen | 5 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 64 | 320 | −960
 20 | Technetium-99m | 640 | 6 Stunden | 18 Stunden | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
 21 | Technetium-99m | 640 | 6 Stunden | 24 Stunden | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
-22 | Iod-131 | 640 | 8 Tagen | 32 Tagen | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
-23 | Cäsium-137 | 1600 | 30 Jahren | 90 Jahren | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
-24 | Cäsium-137 | 320 | 30 Jahren | 120 Jahren | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
-25 | Cäsium-137 | 320 | 30 Jahren | 150 Jahren | 5 | 10 Bq (erlaubte Abweichung: 0,05 Bq) | 32 | 160 | −480
-26 | Iod-131 | 960 | 8 Tagen | 32 Tagen | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
+22 | Iod-131 | 640 | 8 Tage | 32 Tagen | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
+23 | Cäsium-137 | 1600 | 30 Jahre | 90 Jahren | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
+24 | Cäsium-137 | 320 | 30 Jahre | 120 Jahren | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
+25 | Cäsium-137 | 320 | 30 Jahre | 150 Jahren | 5 | 10 Bq (erlaubte Abweichung: 0,05 Bq) | 32 | 160 | −480
+26 | Iod-131 | 960 | 8 Tage | 32 Tagen | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
 27 | Technetium-99m | 1280 | 6 Stunden | 24 Stunden | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
-28 | Cäsium-137 | 640 | 30 Jahren | 90 Jahren | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
+28 | Cäsium-137 | 640 | 30 Jahre | 90 Jahren | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
 29 | Technetium-99m | 1600 | 6 Stunden | 24 Stunden | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
-30 | Strontium-90 | 320 | 29 Jahren | 116 Jahren | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
+30 | Strontium-90 | 320 | 29 Jahre | 116 Jahren | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
 31 | Technetium-99m | 320 | 6 Stunden | 18 Stunden | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
-32 | Cäsium-137 | 960 | 30 Jahren | 90 Jahren | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
-33 | Cäsium-137 | 640 | 30 Jahren | 150 Jahren | 5 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 64 | 320 | −960
-34 | Iod-131 | 320 | 8 Tagen | 24 Tagen | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
-35 | Iod-131 | 320 | 8 Tagen | 32 Tagen | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
-36 | Strontium-90 | 320 | 29 Jahren | 87 Jahren | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
-37 | Iod-131 | 1600 | 8 Tagen | 32 Tagen | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
-38 | Cäsium-137 | 960 | 30 Jahren | 150 Jahren | 5 | 30 Bq (erlaubte Abweichung: 0,05 Bq) | 96 | 480 | −1440
-39 | Cäsium-137 | 1280 | 30 Jahren | 90 Jahren | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
+32 | Cäsium-137 | 960 | 30 Jahre | 90 Jahren | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
+33 | Cäsium-137 | 640 | 30 Jahre | 150 Jahren | 5 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 64 | 320 | −960
+34 | Iod-131 | 320 | 8 Tage | 24 Tagen | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
+35 | Iod-131 | 320 | 8 Tage | 32 Tagen | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
+36 | Strontium-90 | 320 | 29 Jahre | 87 Jahren | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
+37 | Iod-131 | 1600 | 8 Tage | 32 Tagen | 4 | 100 Bq (erlaubte Abweichung: 0,05 Bq) | 200 | 800 | −1600
+38 | Cäsium-137 | 960 | 30 Jahre | 150 Jahren | 5 | 30 Bq (erlaubte Abweichung: 0,05 Bq) | 96 | 480 | −1440
+39 | Cäsium-137 | 1280 | 30 Jahre | 90 Jahren | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
 40 | Technetium-99m | 1280 | 6 Stunden | 30 Stunden | 5 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 128 | 640 | −1920
-41 | Iod-131 | 960 | 8 Tagen | 40 Tagen | 5 | 30 Bq (erlaubte Abweichung: 0,05 Bq) | 96 | 480 | −1440
+41 | Iod-131 | 960 | 8 Tage | 40 Tagen | 5 | 30 Bq (erlaubte Abweichung: 0,05 Bq) | 96 | 480 | −1440
 42 | Technetium-99m | 640 | 6 Stunden | 30 Stunden | 5 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 64 | 320 | −960
 43 | Technetium-99m | 960 | 6 Stunden | 18 Stunden | 3 | 120 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 480 | −480
-44 | Iod-131 | 640 | 8 Tagen | 24 Tagen | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
-45 | Strontium-90 | 960 | 29 Jahren | 116 Jahren | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
-46 | Iod-131 | 320 | 8 Tagen | 40 Tagen | 5 | 10 Bq (erlaubte Abweichung: 0,05 Bq) | 32 | 160 | −480
-47 | Cäsium-137 | 640 | 30 Jahren | 120 Jahren | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
+44 | Iod-131 | 640 | 8 Tage | 24 Tagen | 3 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 106,666667 | 320 | −320
+45 | Strontium-90 | 960 | 29 Jahre | 116 Jahren | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
+46 | Iod-131 | 320 | 8 Tage | 40 Tagen | 5 | 10 Bq (erlaubte Abweichung: 0,05 Bq) | 32 | 160 | −480
+47 | Cäsium-137 | 640 | 30 Jahre | 120 Jahren | 4 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 80 | 320 | −640
 48 | Technetium-99m | 320 | 6 Stunden | 30 Stunden | 5 | 10 Bq (erlaubte Abweichung: 0,05 Bq) | 32 | 160 | −480
-49 | Cäsium-137 | 960 | 30 Jahren | 120 Jahren | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
-50 | Strontium-90 | 1280 | 29 Jahren | 87 Jahren | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
+49 | Cäsium-137 | 960 | 30 Jahre | 120 Jahren | 4 | 60 Bq (erlaubte Abweichung: 0,05 Bq) | 120 | 480 | −960
+50 | Strontium-90 | 1280 | 29 Jahre | 87 Jahren | 3 | 160 Bq (erlaubte Abweichung: 0,05 Bq) | 213,333333 | 640 | −640
 51 | Technetium-99m | 320 | 6 Stunden | 24 Stunden | 4 | 20 Bq (erlaubte Abweichung: 0,05 Bq) | 40 | 160 | −320
 52 | Technetium-99m | 1600 | 6 Stunden | 18 Stunden | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
-53 | Strontium-90 | 1600 | 29 Jahren | 87 Jahren | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
-54 | Cäsium-137 | 320 | 30 Jahren | 90 Jahren | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
-55 | Strontium-90 | 1280 | 29 Jahren | 116 Jahren | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
+53 | Strontium-90 | 1600 | 29 Jahre | 87 Jahren | 3 | 200 Bq (erlaubte Abweichung: 0,05 Bq) | 266,666667 | 800 | −800
+54 | Cäsium-137 | 320 | 30 Jahre | 90 Jahren | 3 | 40 Bq (erlaubte Abweichung: 0,05 Bq) | 53,333333 | 160 | −160
+55 | Strontium-90 | 1280 | 29 Jahre | 116 Jahren | 4 | 80 Bq (erlaubte Abweichung: 0,05 Bq) | 160 | 640 | −1280
 ```
 
 ### Aufgabe zaehlrate-mit-nullrate
@@ -178,72 +178,72 @@ Nr. | r.name | A | r.hwz | r.t | r.n | Lösung | F1 | F2 | F3
 ```
 Nr. | r.name | Z | nr | r.hwz | r.t | r.n | Lösung | F1 | F2
 1 | Technetium-99m | 160 | 0,4 | 6 Stunden | 30 Stunden | 5 | 5,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
-2 | Iod-131 | 32 | 0,5 | 8 Tagen | 32 Tagen | 4 | 2,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
+2 | Iod-131 | 32 | 0,5 | 8 Tage | 32 Tagen | 4 | 2,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
 3 | Technetium-99m | 32 | 0,4 | 6 Stunden | 30 Stunden | 5 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
-4 | Cäsium-137 | 96 | 0,3 | 30 Jahren | 120 Jahren | 4 | 6,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,02
-5 | Strontium-90 | 96 | 0,4 | 29 Jahren | 87 Jahren | 3 | 12,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,05
-6 | Strontium-90 | 64 | 0,3 | 29 Jahren | 116 Jahren | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
+4 | Cäsium-137 | 96 | 0,3 | 30 Jahre | 120 Jahren | 4 | 6,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,02
+5 | Strontium-90 | 96 | 0,4 | 29 Jahre | 87 Jahren | 3 | 12,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,05
+6 | Strontium-90 | 64 | 0,3 | 29 Jahre | 116 Jahren | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
 7 | Technetium-99m | 32 | 0,3 | 6 Stunden | 30 Stunden | 5 | 1,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
 8 | Technetium-99m | 32 | 0,3 | 6 Stunden | 24 Stunden | 4 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
-9 | Strontium-90 | 64 | 0,5 | 29 Jahren | 116 Jahren | 4 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
-10 | Iod-131 | 96 | 0,4 | 8 Tagen | 32 Tagen | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-11 | Iod-131 | 32 | 0,5 | 8 Tagen | 40 Tagen | 5 | 1,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,02
+9 | Strontium-90 | 64 | 0,5 | 29 Jahre | 116 Jahren | 4 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
+10 | Iod-131 | 96 | 0,4 | 8 Tage | 32 Tagen | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
+11 | Iod-131 | 32 | 0,5 | 8 Tage | 40 Tagen | 5 | 1,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,02
 12 | Technetium-99m | 96 | 0,5 | 6 Stunden | 30 Stunden | 5 | 3,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,02
-13 | Iod-131 | 32 | 0,4 | 8 Tagen | 32 Tagen | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
-14 | Strontium-90 | 160 | 0,4 | 29 Jahren | 87 Jahren | 3 | 20,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,05
-15 | Strontium-90 | 32 | 0,4 | 29 Jahren | 116 Jahren | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
-16 | Cäsium-137 | 160 | 0,5 | 30 Jahren | 120 Jahren | 4 | 10,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
-17 | Iod-131 | 160 | 0,4 | 8 Tagen | 24 Tagen | 3 | 20,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,05
-18 | Iod-131 | 32 | 0,3 | 8 Tagen | 40 Tagen | 5 | 1,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
+13 | Iod-131 | 32 | 0,4 | 8 Tage | 32 Tagen | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
+14 | Strontium-90 | 160 | 0,4 | 29 Jahre | 87 Jahren | 3 | 20,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,05
+15 | Strontium-90 | 32 | 0,4 | 29 Jahre | 116 Jahren | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
+16 | Cäsium-137 | 160 | 0,5 | 30 Jahre | 120 Jahren | 4 | 10,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
+17 | Iod-131 | 160 | 0,4 | 8 Tage | 24 Tagen | 3 | 20,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,05
+18 | Iod-131 | 32 | 0,3 | 8 Tage | 40 Tagen | 5 | 1,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
 19 | Technetium-99m | 160 | 0,3 | 6 Stunden | 24 Stunden | 4 | 10,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,02
-20 | Strontium-90 | 32 | 0,3 | 29 Jahren | 116 Jahren | 4 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
-21 | Iod-131 | 96 | 0,5 | 8 Tagen | 32 Tagen | 4 | 6,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-22 | Cäsium-137 | 32 | 0,4 | 30 Jahren | 120 Jahren | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
-23 | Iod-131 | 96 | 0,3 | 8 Tagen | 40 Tagen | 5 | 3,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,01
+20 | Strontium-90 | 32 | 0,3 | 29 Jahre | 116 Jahren | 4 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
+21 | Iod-131 | 96 | 0,5 | 8 Tage | 32 Tagen | 4 | 6,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
+22 | Cäsium-137 | 32 | 0,4 | 30 Jahre | 120 Jahren | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
+23 | Iod-131 | 96 | 0,3 | 8 Tage | 40 Tagen | 5 | 3,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,01
 24 | Technetium-99m | 64 | 0,3 | 6 Stunden | 24 Stunden | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
-25 | Cäsium-137 | 96 | 0,5 | 30 Jahren | 150 Jahren | 5 | 3,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,02
+25 | Cäsium-137 | 96 | 0,5 | 30 Jahre | 150 Jahren | 5 | 3,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,02
 26 | Technetium-99m | 96 | 0,3 | 6 Stunden | 24 Stunden | 4 | 6,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,02
 27 | Technetium-99m | 64 | 0,5 | 6 Stunden | 24 Stunden | 4 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
-28 | Iod-131 | 32 | 0,5 | 8 Tagen | 24 Tagen | 3 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,06
-29 | Cäsium-137 | 32 | 0,3 | 30 Jahren | 120 Jahren | 4 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
-30 | Cäsium-137 | 160 | 0,4 | 30 Jahren | 120 Jahren | 4 | 10,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
+28 | Iod-131 | 32 | 0,5 | 8 Tage | 24 Tagen | 3 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,06
+29 | Cäsium-137 | 32 | 0,3 | 30 Jahre | 120 Jahren | 4 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
+30 | Cäsium-137 | 160 | 0,4 | 30 Jahre | 120 Jahren | 4 | 10,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
 31 | Technetium-99m | 160 | 0,5 | 6 Stunden | 30 Stunden | 5 | 5,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,02
-32 | Cäsium-137 | 64 | 0,5 | 30 Jahren | 120 Jahren | 4 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
+32 | Cäsium-137 | 64 | 0,5 | 30 Jahre | 120 Jahren | 4 | 4,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
 33 | Technetium-99m | 160 | 0,3 | 6 Stunden | 30 Stunden | 5 | 5,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
 34 | Technetium-99m | 32 | 0,4 | 6 Stunden | 24 Stunden | 4 | 2,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,03
-35 | Cäsium-137 | 96 | 0,4 | 30 Jahren | 150 Jahren | 5 | 3,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,01
-36 | Cäsium-137 | 64 | 0,4 | 30 Jahren | 90 Jahren | 3 | 8,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,05
-37 | Cäsium-137 | 96 | 0,3 | 30 Jahren | 90 Jahren | 3 | 12,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,04
+35 | Cäsium-137 | 96 | 0,4 | 30 Jahre | 150 Jahren | 5 | 3,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,01
+36 | Cäsium-137 | 64 | 0,4 | 30 Jahre | 90 Jahren | 3 | 8,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,05
+37 | Cäsium-137 | 96 | 0,3 | 30 Jahre | 90 Jahren | 3 | 12,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,04
 38 | Technetium-99m | 32 | 0,5 | 6 Stunden | 30 Stunden | 5 | 1,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,02
 39 | Technetium-99m | 96 | 0,5 | 6 Stunden | 24 Stunden | 4 | 6,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-40 | Iod-131 | 160 | 0,5 | 8 Tagen | 32 Tagen | 4 | 10,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
-41 | Strontium-90 | 96 | 0,5 | 29 Jahren | 116 Jahren | 4 | 6,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-42 | Iod-131 | 96 | 0,3 | 8 Tagen | 24 Tagen | 3 | 12,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,04
-43 | Cäsium-137 | 160 | 0,3 | 30 Jahren | 150 Jahren | 5 | 5,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
-44 | Cäsium-137 | 96 | 0,4 | 30 Jahren | 120 Jahren | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-45 | Cäsium-137 | 64 | 0,5 | 30 Jahren | 90 Jahren | 3 | 8,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,06
-46 | Iod-131 | 160 | 0,3 | 8 Tagen | 40 Tagen | 5 | 5,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
-47 | Cäsium-137 | 160 | 0,4 | 30 Jahren | 150 Jahren | 5 | 5,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
-48 | Iod-131 | 160 | 0,3 | 8 Tagen | 32 Tagen | 4 | 10,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,02
-49 | Cäsium-137 | 32 | 0,3 | 30 Jahren | 90 Jahren | 3 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,04
-50 | Iod-131 | 160 | 0,4 | 8 Tagen | 40 Tagen | 5 | 5,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
-51 | Iod-131 | 32 | 0,4 | 8 Tagen | 40 Tagen | 5 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
-52 | Iod-131 | 64 | 0,4 | 8 Tagen | 24 Tagen | 3 | 8,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,05
+40 | Iod-131 | 160 | 0,5 | 8 Tage | 32 Tagen | 4 | 10,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,03
+41 | Strontium-90 | 96 | 0,5 | 29 Jahre | 116 Jahren | 4 | 6,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
+42 | Iod-131 | 96 | 0,3 | 8 Tage | 24 Tagen | 3 | 12,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,04
+43 | Cäsium-137 | 160 | 0,3 | 30 Jahre | 150 Jahren | 5 | 5,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
+44 | Cäsium-137 | 96 | 0,4 | 30 Jahre | 120 Jahren | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
+45 | Cäsium-137 | 64 | 0,5 | 30 Jahre | 90 Jahren | 3 | 8,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,06
+46 | Iod-131 | 160 | 0,3 | 8 Tage | 40 Tagen | 5 | 5,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
+47 | Cäsium-137 | 160 | 0,4 | 30 Jahre | 150 Jahren | 5 | 5,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
+48 | Iod-131 | 160 | 0,3 | 8 Tage | 32 Tagen | 4 | 10,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,02
+49 | Cäsium-137 | 32 | 0,3 | 30 Jahre | 90 Jahren | 3 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,04
+50 | Iod-131 | 160 | 0,4 | 8 Tage | 40 Tagen | 5 | 5,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 5 | 5,01
+51 | Iod-131 | 32 | 0,4 | 8 Tage | 40 Tagen | 5 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
+52 | Iod-131 | 64 | 0,4 | 8 Tage | 24 Tagen | 3 | 8,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,05
 53 | Technetium-99m | 32 | 0,3 | 6 Stunden | 18 Stunden | 3 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,04
-54 | Strontium-90 | 96 | 0,4 | 29 Jahren | 116 Jahren | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
-55 | Cäsium-137 | 160 | 0,3 | 30 Jahren | 120 Jahren | 4 | 10,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,02
-56 | Strontium-90 | 64 | 0,4 | 29 Jahren | 116 Jahren | 4 | 4,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
-57 | Strontium-90 | 160 | 0,3 | 29 Jahren | 87 Jahren | 3 | 20,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,04
-58 | Strontium-90 | 96 | 0,5 | 29 Jahren | 87 Jahren | 3 | 12,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,06
-59 | Iod-131 | 96 | 0,5 | 8 Tagen | 40 Tagen | 5 | 3,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,02
-60 | Iod-131 | 64 | 0,3 | 8 Tagen | 32 Tagen | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
-61 | Cäsium-137 | 32 | 0,4 | 30 Jahren | 150 Jahren | 5 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
-62 | Cäsium-137 | 64 | 0,5 | 30 Jahren | 150 Jahren | 5 | 2,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
-63 | Iod-131 | 64 | 0,3 | 8 Tagen | 40 Tagen | 5 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,01
-64 | Strontium-90 | 96 | 0,3 | 29 Jahren | 116 Jahren | 4 | 6,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,02
-65 | Iod-131 | 64 | 0,3 | 8 Tagen | 24 Tagen | 3 | 8,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,04
-66 | Cäsium-137 | 64 | 0,4 | 30 Jahren | 120 Jahren | 4 | 4,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
-67 | Cäsium-137 | 64 | 0,3 | 30 Jahren | 120 Jahren | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
+54 | Strontium-90 | 96 | 0,4 | 29 Jahre | 116 Jahren | 4 | 6,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,03
+55 | Cäsium-137 | 160 | 0,3 | 30 Jahre | 120 Jahren | 4 | 10,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 10 | 10,02
+56 | Strontium-90 | 64 | 0,4 | 29 Jahre | 116 Jahren | 4 | 4,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
+57 | Strontium-90 | 160 | 0,3 | 29 Jahre | 87 Jahren | 3 | 20,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 20 | 20,04
+58 | Strontium-90 | 96 | 0,5 | 29 Jahre | 87 Jahren | 3 | 12,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 12 | 12,06
+59 | Iod-131 | 96 | 0,5 | 8 Tage | 40 Tagen | 5 | 3,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 3 | 3,02
+60 | Iod-131 | 64 | 0,3 | 8 Tage | 32 Tagen | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
+61 | Cäsium-137 | 32 | 0,4 | 30 Jahre | 150 Jahren | 5 | 1,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 1 | 1,01
+62 | Cäsium-137 | 64 | 0,5 | 30 Jahre | 150 Jahren | 5 | 2,5 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,02
+63 | Iod-131 | 64 | 0,3 | 8 Tage | 40 Tagen | 5 | 2,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 2 | 2,01
+64 | Strontium-90 | 96 | 0,3 | 29 Jahre | 116 Jahren | 4 | 6,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 6 | 6,02
+65 | Iod-131 | 64 | 0,3 | 8 Tage | 24 Tagen | 3 | 8,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 8 | 8,04
+66 | Cäsium-137 | 64 | 0,4 | 30 Jahre | 120 Jahren | 4 | 4,4 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,03
+67 | Cäsium-137 | 64 | 0,3 | 30 Jahre | 120 Jahren | 4 | 4,3 Impulse je Sekunde (erlaubte Abweichung: 0,05 Impulse je Sekunde) | 4 | 4,02
 ```
 
 ### Aufgabe mias-rechnung
@@ -251,11 +251,11 @@ Nr. | r.name | Z | nr | r.hwz | r.t | r.n | Lösung | F1 | F2
 - Aufgabe: Mia rechnet: Die Aktivität einer Probe ist 640 Bq, die Halbwertszeit 8 Tage. Nach 24 Tagen sind es 24 : 8 = 3, also 640 : 3 Bq. Was ist falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Drei Halbwertszeiten heißen dreimal halbieren, nicht durch 3 teilen. – Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
-  - ✗ Sie hätte durch die 24 Tage teilen müssen, nicht durch 3. – Die 24 Tage sind die Zeit, kein Teiler der Aktivität. Gezählt wird, wie oft die 8 Tage hineinpassen.
+  - ✗ Sie hätte die 640 durch die 24 Tage teilen müssen, nicht durch 3. – Die 24 Tage sind die Zeit, kein Teiler der Aktivität. Gezählt wird, wie oft die 8 Tage hineinpassen.
   - ✗ Sie hätte 640 mit 3 malnehmen müssen, weil die Zeit wächst. – Die Aktivität sinkt mit der Zeit. Malnehmen würde sie größer machen.
   - ✗ Die 24 Tage hätte sie zuerst in Stunden umrechnen müssen. – Es genügt, dass die Halbwertszeit und die Zeit in derselben Einheit stehen. Beide sind in Tagen.
-- Lösung: Drei Halbwertszeiten heißen dreimal halbieren, nicht durch 3 teilen.
+  - ✓ Es muss dreimal halbiert werden, statt durch 3 zu teilen. – Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
+- Lösung: Es muss dreimal halbiert werden, statt durch 3 zu teilen.
 - Erklärung: Nach n Halbwertszeiten wird n-mal halbiert, also durch 2 hoch n geteilt.
 - Link: [../?via=tutor#mias-rechnung](../?via=tutor#mias-rechnung)
 

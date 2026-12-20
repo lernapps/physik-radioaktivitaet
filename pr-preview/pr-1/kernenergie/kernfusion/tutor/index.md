@@ -101,9 +101,9 @@ Nr. | r.links | r.frei | r.summe | Lösung | F1
 - Aufgabe: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern. – Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
   - ✗ Die Neutronen schmelzen erst bei sehr hoher Temperatur. – Neutronen schmelzen nicht. Es geht um die Abstoßung der positiven Kerne.
   - ✗ Helium kann nur bei sehr hoher Temperatur entstehen. – Helium ist stabil, aber der Weg dahin braucht erst die Annäherung der Kerne.
+  - ✓ Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern. – Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
   - ✗ Die Hüllen der Atome müssen erst verdampfen, damit Strahlung entweichen kann. – Es geht um die Kerne, nicht um die Hülle. Die Hüllen sind bei diesen Temperaturen längst abgetrennt.
 - Lösung: Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern.
 - Erklärung: Die Kerne sind positiv und stoßen sich ab. Hohe Temperatur gibt ihnen die Wucht, sich trotzdem zu treffen.
@@ -114,10 +114,10 @@ Nr. | r.links | r.frei | r.summe | Lösung | F1
 - Aufgabe: Welche Aussagen gelten für die Kernfusion, nicht für die Kernspaltung? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Leichte Kerne verschmelzen. – Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
-  - ✓ Es gibt keine Kettenreaktion. – Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
   - ✗ Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen. – Das ist die Spaltung.
   - ✗ Es entstehen radioaktive Spaltprodukte mit langen Halbwertszeiten. – Spaltprodukte gehören zur Spaltung.
+  - ✓ Leichte Kerne verschmelzen. – Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
+  - ✓ Es gibt keine Kettenreaktion. – Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
 - Lösung: Leichte Kerne verschmelzen.; Es gibt keine Kettenreaktion.
 - Erklärung: Fusion verschmilzt leichte Kerne und hat keine Kettenreaktion. Spaltung teilt schwere Kerne.
 - Link: [../?via=tutor#spaltung-oder-fusion](../?via=tutor#spaltung-oder-fusion)

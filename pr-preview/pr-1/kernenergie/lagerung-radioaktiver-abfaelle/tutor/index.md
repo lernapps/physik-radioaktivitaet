@@ -127,9 +127,9 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Aufgabe: Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig. – Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
   - ✗ Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt. – Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.
   - ✗ Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben. – Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.
+  - ✓ Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig. – Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
   - ✗ Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen. – Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.
 - Lösung: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
 - Erklärung: Nach zwei Halbwertszeiten ist noch ein Viertel übrig.
@@ -140,8 +140,8 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Aufgabe: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Plutonium-239 – Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
   - ✗ Cäsium-137 – Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
+  - ✓ Plutonium-239 – Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
   - ✗ Strontium-90 – Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
   - ✗ Americium-241 – Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
 - Lösung: Plutonium-239
@@ -153,11 +153,11 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Aufgabe: Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Welcher Standort die beste Sicherheit für eine Million Jahre bietet. – Der Standort ist noch nicht gefunden, die Suche läuft.
   - ✓ Wie sicher sich etwas für eine Million Jahre vorhersagen lässt. – So lange lässt sich nichts sicher vorhersagen.
   - ✗ Ob Cäsium-137 radioaktiv ist. – Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
   - ✗ Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt. – Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.
-- Lösung: Welcher Standort die beste Sicherheit für eine Million Jahre bietet.; Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.
+  - ✓ Welcher Standort die beste Sicherheit für eine Million Jahre bietet. – Der Standort ist noch nicht gefunden, die Suche läuft.
+- Lösung: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.; Welcher Standort die beste Sicherheit für eine Million Jahre bietet.
 - Erklärung: Offen sind der Standort und die Sicherheit auf so lange Zeit.
 - Link: [../?via=tutor#offene-fragen](../?via=tutor#offene-fragen)
 

@@ -149,8 +149,8 @@ Nr. | k | g | Lösung | F1 | F2 | F3
 - Aufgabe: Jonas sagt: Ein Reaktor liefert nur Strom, wenn jede Spaltung mehr als eine weitere auslöst, sonst läuft nichts. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus. – Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
   - ✗ Jonas hat recht, nur dann bleibt die Kettenreaktion am Laufen. – Bei mehr als einer Folgespaltung wächst die Reaktion von Generation zu Generation. Das wäre nicht mehr steuerbar.
+  - ✓ Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus. – Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
   - ✗ Es genügt, wenn jede zweite Spaltung eine weitere auslöst. – Dann sinkt die Zahl der Spaltungen mit jeder Generation, und die Reaktion läuft aus.
   - ✗ Im Reaktor löst keine Spaltung eine weitere aus, die Neutronen kommen von außen. – Ohne Folgespaltungen gäbe es keine Kettenreaktion. Die Neutronen kommen aus den Spaltungen selbst.
 - Lösung: Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus.
@@ -170,9 +170,9 @@ Nr. | k | g | Lösung | F1 | F2 | F3
 - Aufgabe: Im Reaktor wird die Leistung zu hoch. Wie senkt man sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf. – Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
   - ✗ Man zieht die Regelstäbe heraus, dann kühlt es ab. – Ohne Regelstäbe bleiben mehr Neutronen übrig, die Leistung steigt.
   - ✗ Man bremst die Neutronen stärker, damit sie sich nicht mehr treffen. – Langsame Neutronen spalten Uran-235 besser. Das Bremsen erhöht die Spaltungen.
+  - ✓ Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf. – Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
   - ✗ Man wartet, die Kettenreaktion hört von selbst auf. – Eine Kettenreaktion mit Folgespaltungen hört nicht von selbst auf. Man muss die Neutronen aufnehmen.
 - Lösung: Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf.
 - Erklärung: Regelstäbe nehmen Neutronen auf. Je tiefer sie sitzen, desto weniger Spaltungen folgen.

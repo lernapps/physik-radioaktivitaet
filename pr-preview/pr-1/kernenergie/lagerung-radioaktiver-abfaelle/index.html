@@ -91,24 +91,24 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"generated","lang":"de","spec":{"type":"generated","id":"abklingzeit","given":{"s":{"pick":1,"from":{"data":"abfallstoffe"}},"b":{"pick":1,"from":{"data":"bruchteile"}}},"task":{"text":"{{s.name}} hat eine Halbwertszeit von {{s.t}} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {{b.text}} gesunken?"},"answer":{"value":"s.t * b.n","compare":{"number":{"format":"integer","unit":"Jahre"}}},"mistakes":[{"value":"s.t * b.nenner","message":"Du hast die Halbwertszeit mit dem Nenner malgenommen. Jede Halbwertszeit halbiert nur einmal. Zähle, wie oft man halbieren muss."},{"value":"s.t * (b.n + 1)","message":"Du hast einmal zu oft halbiert. Zähle die Halbierungen bis zum gesuchten Bruchteil nach."},{"value":"s.t","message":"Das ist nur eine Halbwertszeit. Es bleibt dann erst die Hälfte übrig."}],"hint":"Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.","steps":["Von 1 auf {{b.text}} sind es {{b.n}} Halbierungen.","Jede dauert {{s.t}} Jahre: {{b.n}} mal {{s.t}} Jahre sind {{answer}} Jahre."]},"templates":{"de":{"task":"⟦s.name⟧ hat eine Halbwertszeit von ⟦s.t⟧ Jahren. Nach wie vielen Jahren ist seine Aktivität auf ⟦b.text⟧ gesunken?","steps":["Von 1 auf ⟦b.text⟧ sind es ⟦b.n⟧ Halbierungen.","Jede dauert ⟦s.t⟧ Jahre: ⟦b.n⟧ mal ⟦s.t⟧ Jahre sind ⟦answer⟧ Jahre."],"hint":"Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.","messages":["Du hast die Halbwertszeit mit dem Nenner malgenommen. Jede Halbwertszeit halbiert nur einmal. Zähle, wie oft man halbieren muss.","Du hast einmal zu oft halbiert. Zähle die Halbierungen bis zum gesuchten Bruchteil nach.","Das ist nur eine Halbwertszeit. Es bleibt dann erst die Hälfte übrig."]}},"data":{"abfallstoffe":[{"name":"Strontium-90","t":29},{"name":"Cäsium-137","t":30},{"name":"Americium-241","t":430},{"name":"Plutonium-239","t":24000},{"name":"Technetium-99","t":210000}],"bruchteile":[{"text":"ein Achtel","n":3,"nenner":8},{"text":"ein Sechzehntel","n":4,"nenner":16},{"text":"ein Zweiunddreißigstel","n":5,"nenner":32},{"text":"ein Vierundsechzigstel","n":6,"nenner":64}]},"seeds":[1,2,3,4,5,6,8,12,14,16,17,20,24,26,32,35,36,37,41,47],"texts":{"newTask":"Neue Aufgabe","practice":"Übe selbst, mit immer neuen Aufgaben:","hint":"Tipp","solution":"Lösung","taskNumber":"Aufgabe Nr. {n}"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="00870437" data-block-type="single-choice" data-block-order="8">
+<div class="explainer-block" data-block="uebung/2" data-block-id="ff1d3f13" data-block-type="single-choice" data-block-order="8">
 <div class="explainer-exercise explainer-question" id="lenas-fehler">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-lenas-fehler" data-id="lenas-fehler" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?</legend>
-<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="0"> <span>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</span></label>
-<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="1"> <span>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</span></label>
-<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="2"> <span>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</span></label>
+<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="0"> <span>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</span></label>
+<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="1"> <span>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</span></label>
+<label class="question-option"><input type="radio" name="frage-lenas-fehler" value="2"> <span>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</span></label>
 <label class="question-option"><input type="radio" name="frage-lenas-fehler" value="3"> <span>Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</strong></p><p>Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</strong></p><p>Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</strong></p><p>Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</strong></p><p>Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.</strong></p><p>Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.</p></li>
 </ul>
 <p class="question-explanation">Nach zwei Halbwertszeiten ist noch ein Viertel übrig.</p>
@@ -118,33 +118,33 @@
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</strong></p><p>Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</strong></p><p>Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.</strong></p><p>Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.</strong></p><p>Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.</strong></p><p>Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.</p></li>
 </ul>
 <p class="question-explanation">Nach zwei Halbwertszeiten ist noch ein Viertel übrig.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"lenas-fehler","text":"Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?","explanation":"Nach zwei Halbwertszeiten ist noch ein Viertel übrig.","links":[],"type":"single-choice","options":[{"text":"Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.","correct":true,"info":"Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel."},{"text":"Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.","correct":false,"info":"Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert."},{"text":"Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.","correct":false,"info":"Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da."},{"text":"Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.","correct":false,"info":"Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"lenas-fehler","text":"Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?","explanation":"Nach zwei Halbwertszeiten ist noch ein Viertel übrig.","links":[],"type":"single-choice","options":[{"text":"Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.","correct":false,"info":"Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert."},{"text":"Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.","correct":false,"info":"Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da."},{"text":"Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.","correct":true,"info":"Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel."},{"text":"Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.","correct":false,"info":"Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="97e31685" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-block" data-block="uebung/3" data-block-id="342fa441" data-block-type="single-choice" data-block-order="9">
 <div class="explainer-exercise explainer-question" id="nach-1000-jahren">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-nach-1000-jahren" data-id="nach-1000-jahren" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?</legend>
-<label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="0"> <span>Plutonium-239</span></label>
-<label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="1"> <span>Cäsium-137</span></label>
+<label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="0"> <span>Cäsium-137</span></label>
+<label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="1"> <span>Plutonium-239</span></label>
 <label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="2"> <span>Strontium-90</span></label>
 <label class="question-option"><input type="radio" name="frage-nach-1000-jahren" value="3"> <span>Americium-241</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Plutonium-239</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Cäsium-137</strong></p><p>Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Cäsium-137</strong></p><p>Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Plutonium-239</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Strontium-90</strong></p><p>Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Americium-241</strong></p><p>Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.</p></li>
 </ul>
@@ -155,35 +155,35 @@
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Plutonium-239</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Cäsium-137</strong></p><p>Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Cäsium-137</strong></p><p>Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Plutonium-239</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.</p></li>
 <li class="question-info" data-option="2"><p class="question-info-head"><strong>Strontium-90</strong></p><p>Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.</p></li>
 <li class="question-info" data-option="3"><p class="question-info-head"><strong>Americium-241</strong></p><p>Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.</p></li>
 </ul>
 <p class="question-explanation">Je länger die Halbwertszeit, desto weniger zerfällt.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"nach-1000-jahren","text":"Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?","explanation":"Je länger die Halbwertszeit, desto weniger zerfällt.","links":[],"type":"single-choice","options":[{"text":"Plutonium-239","correct":true,"info":"Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen."},{"text":"Cäsium-137","correct":false,"info":"Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da."},{"text":"Strontium-90","correct":false,"info":"Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig."},{"text":"Americium-241","correct":false,"info":"Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"nach-1000-jahren","text":"Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?","explanation":"Je länger die Halbwertszeit, desto weniger zerfällt.","links":[],"type":"single-choice","options":[{"text":"Cäsium-137","correct":false,"info":"Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da."},{"text":"Plutonium-239","correct":true,"info":"Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen."},{"text":"Strontium-90","correct":false,"info":"Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig."},{"text":"Americium-241","correct":false,"info":"Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="4ffb6938" data-block-type="multiple-choice" data-block-order="10">
+<div class="explainer-block" data-block="uebung/4" data-block-id="de4e5384" data-block-type="multiple-choice" data-block-order="10">
 <div class="explainer-exercise explainer-question" id="offene-fragen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-offene-fragen" data-id="offene-fragen" data-type="multiple-choice">
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.</legend>
-<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="0"> <span>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="1"> <span>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="2"> <span>Ob Cäsium-137 radioaktiv ist.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="3"> <span>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="0"> <span>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="1"> <span>Ob Cäsium-137 radioaktiv ist.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="2"> <span>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-offene-fragen" value="3"> <span>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Standort ist noch nicht gefunden, die Suche läuft.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>So lange lässt sich nichts sicher vorhersagen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ob Cäsium-137 radioaktiv ist.</strong></p><p>Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</strong></p><p>Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>So lange lässt sich nichts sicher vorhersagen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ob Cäsium-137 radioaktiv ist.</strong></p><p>Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</strong></p><p>Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Standort ist noch nicht gefunden, die Suche läuft.</p></li>
 </ul>
 <p class="question-explanation">Offen sind der Standort und die Sicherheit auf so lange Zeit.</p>
 </div>
@@ -192,14 +192,14 @@
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Standort ist noch nicht gefunden, die Suche läuft.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>So lange lässt sich nichts sicher vorhersagen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ob Cäsium-137 radioaktiv ist.</strong></p><p>Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</strong></p><p>Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>So lange lässt sich nichts sicher vorhersagen.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Ob Cäsium-137 radioaktiv ist.</strong></p><p>Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.</strong></p><p>Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Welcher Standort die beste Sicherheit für eine Million Jahre bietet.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Der Standort ist noch nicht gefunden, die Suche läuft.</p></li>
 </ul>
 <p class="question-explanation">Offen sind der Standort und die Sicherheit auf so lange Zeit.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"offene-fragen","text":"Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.","explanation":"Offen sind der Standort und die Sicherheit auf so lange Zeit.","links":[],"type":"multiple-choice","options":[{"text":"Welcher Standort die beste Sicherheit für eine Million Jahre bietet.","correct":true,"info":"Der Standort ist noch nicht gefunden, die Suche läuft."},{"text":"Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.","correct":true,"info":"So lange lässt sich nichts sicher vorhersagen."},{"text":"Ob Cäsium-137 radioaktiv ist.","correct":false,"info":"Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus."},{"text":"Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.","correct":false,"info":"Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"offene-fragen","text":"Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.","explanation":"Offen sind der Standort und die Sicherheit auf so lange Zeit.","links":[],"type":"multiple-choice","options":[{"text":"Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.","correct":true,"info":"So lange lässt sich nichts sicher vorhersagen."},{"text":"Ob Cäsium-137 radioaktiv ist.","correct":false,"info":"Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus."},{"text":"Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.","correct":false,"info":"Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht."},{"text":"Welcher Standort die beste Sicherheit für eine Million Jahre bietet.","correct":true,"info":"Der Standort ist noch nicht gefunden, die Suche läuft."}]},"rendered":{}}</script>
 </div>
 </div>
 <div class="explainer-block" data-block="uebung/5" data-block-id="96d23e6f" data-block-type="open-task" data-block-order="11">
@@ -259,7 +259,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"physik-radioaktivitaet","app":"Radioaktivität und Kernenergie","root":"../../","repository":"lernapps/physik-radioaktivitaet","revision":"b806789","page":{"title":"Lagerung radioaktiver Abfälle","order":15}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"physik-radioaktivitaet","app":"Radioaktivität und Kernenergie","root":"../../","repository":"lernapps/physik-radioaktivitaet","revision":"57a71a5","page":{"title":"Lagerung radioaktiver Abfälle","order":15}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

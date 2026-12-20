@@ -291,8 +291,8 @@ Nr. | Lösung | F1 | F2
 - Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen und zweifelt an ihrem Gerät. Was ist falsch an ihrem Zweifel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. – 36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel.
   - ✗ Bei dreifachem Abstand müssten es 12 µSv/h sein, die Messung ist also zu niedrig. – Das wäre die Regel „je Meter gleich viel weniger“. Die Strahlung verteilt sich aber auf eine Kugelfläche.
+  - ✓ Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. – 36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel.
   - ✗ Die Messwerte stimmen nur für Alphastrahlung, denn sie nimmt mit dem Abstand schneller ab. – Die Regel gilt für jede kleine Quelle, die nach allen Seiten strahlt.
   - ✗ Ina hat die Zeit vergessen, denn ohne Zeit lässt sich keine Dosisleistung messen. – Die Zeit steckt schon in der Dosisleistung. Erst die Dosis braucht die Aufenthaltsdauer.
 - Lösung: Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel.

@@ -100,9 +100,9 @@ Beispiel: Eine Röntgenaufnahme des Brustkorbs hat etwa 0,04 mSv, das sind 40 µ
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Beide, denn die Strahlung bleibt nach jeder Untersuchung im Körper zurück. – Röntgenstrahlung gibt es nur, solange die Röhre läuft.
-  - ✓ Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn. – 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
   - ✗ Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen. – Technetium-99m braucht etwa 6 Stunden, um auf die Hälfte zu sinken.
   - ✗ Nur Anna, denn Röntgenstrahlen wirken im Körper noch lange nach der Aufnahme nach. – Nach dem Ausschalten der Röhre bleibt nichts im Körper zurück.
+  - ✓ Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn. – 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
 - Lösung: Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn.
 - Erklärung: Röntgenstrahlung gibt es nur bei laufender Röhre. Ein radioaktiver Stoff strahlt, bis er zerfallen ist.
 - Link: [../?via=tutor#strahlt-danach](../?via=tutor#strahlt-danach)

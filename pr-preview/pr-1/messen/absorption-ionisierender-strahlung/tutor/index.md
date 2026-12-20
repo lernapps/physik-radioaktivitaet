@@ -152,10 +152,10 @@ Nr. | angaben | Lösung | F2
 - Aufgabe: Tom misst hinter einer dicken Bleiplatte noch 3 Impulse je Sekunde, die Nullrate ist 0,4. Er sagt: Die Probe sendet kein Gamma aus, sonst wäre hinter dem Blei nichts mehr da. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Blei schwächt Gamma nur, ein Rest bleibt auch hinter dicken Platten. – Gammastrahlung wird nie ganz aufgehalten. Der Rest wird mit jeder Schicht kleiner.
-  - ✗ Tom hat recht, Blei hält jede Strahlung vollständig auf. – Blei schwächt Gamma, hält es aber nicht vollständig auf.
+  - ✗ Tom hat recht, denn eine dicke Bleiplatte hält jede Strahlung auf. – Auch dicke Platten lassen noch einen Rest durch.
   - ✗ Der Rest ist die Nullrate, die Probe sendet also kein Gamma aus. – Die Nullrate ist 0,4. Der gemessene Wert ist viel größer, der Rest kommt von der Probe.
-  - ✗ Der Rest ist Alpha-Strahlung, die durch Blei hindurchgeht. – Alpha ist die Strahlung, die am leichtesten aufzuhalten ist, nicht die durchdringendste.
+  - ✗ Der Rest ist Alpha-Strahlung, die als schnellste Art durch Blei kommt. – Alpha ist die Strahlung, die am leichtesten aufzuhalten ist, nicht die durchdringendste.
+  - ✓ Blei schwächt Gamma nur, ein Rest bleibt auch hinter dicken Platten. – Gammastrahlung wird nie ganz aufgehalten. Der Rest wird mit jeder Schicht kleiner.
 - Lösung: Blei schwächt Gamma nur, ein Rest bleibt auch hinter dicken Platten.
 - Erklärung: Gamma wird von Blei geschwächt, nicht ganz aufgehalten.
 - Link: [../?via=tutor#toms-messung](../?via=tutor#toms-messung)
@@ -165,8 +165,8 @@ Nr. | angaben | Lösung | F2
 - Aufgabe: Du misst mit dem Messbereich 3 Impulse je Sekunde, und der Zeiger steht am Anschlag. Du willst die Zählrate wissen. Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich stelle einen größeren Messbereich ein, zum Beispiel 30. – Im größeren Bereich ist die Skala weiter, und der Zeiger steht nicht mehr am Anschlag.
   - ✗ Ich stelle einen kleineren Messbereich ein. – Einen kleineren Bereich gibt es hier nicht, und er würde den Anschlag früher erreichen.
+  - ✓ Ich stelle einen größeren Messbereich ein, zum Beispiel 30. – Im größeren Bereich ist die Skala weiter, und der Zeiger steht nicht mehr am Anschlag.
   - ✗ Ich lese 3 Impulse je Sekunde ab, denn der Zeiger zeigt auf das Ende der Skala. – Am Anschlag ist der wahre Wert größer als das Skalenende. Man kann ihn nicht ablesen.
   - ✗ Ich rücke die Quelle näher ans Zählrohr. – Näher heißt mehr Impulse. Der Zeiger bliebe am Anschlag.
 - Lösung: Ich stelle einen größeren Messbereich ein, zum Beispiel 30.

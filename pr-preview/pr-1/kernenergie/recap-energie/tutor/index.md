@@ -46,6 +46,6 @@ Im Kernkraftwerk wandelt sich Energie in mehreren Schritten um. Dafür brauchst 
 Prüfe dich kurz. Wenn du unsicher bist, schau auf [Energieumwandlung](https://lernapps.net/apps/map/physik/c/energieumwandlung/) nach.
 
 Kurztest: Ein Dynamo am Fahrrad lässt eine Lampe leuchten. Welche Kette von Energieformen beschreibt das?
-- Bewegungsenergie, elektrische Energie, Strahlungsenergie (Licht) ✓: Das Rad dreht den Dynamo, der erzeugt Strom, und die Lampe macht daraus Licht.
 - Elektrische Energie, Bewegungsenergie, Strahlungsenergie (Licht): Die Reihenfolge ist falsch. Am Anfang steht die Bewegung des Rades.
 - Strahlungsenergie, Bewegungsenergie, elektrische Energie: Das Licht steht am Ende der Kette, nicht am Anfang.
+- Bewegungsenergie, elektrische Energie, Strahlungsenergie (Licht) ✓: Das Rad dreht den Dynamo, der erzeugt Strom, und die Lampe macht daraus Licht.
