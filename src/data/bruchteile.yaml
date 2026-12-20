@@ -1,0 +1,5 @@
+# Bruchteile für die Abklingzeit: text für den Aufgabentext, n = wie oft man halbiert, nenner = Nenner des Bruchs.
+- { text: ein Achtel, n: 3, nenner: 8 }
+- { text: ein Sechzehntel, n: 4, nenner: 16 }
+- { text: ein Zweiunddreißigstel, n: 5, nenner: 32 }
+- { text: ein Vierundsechzigstel, n: 6, nenner: 64 }

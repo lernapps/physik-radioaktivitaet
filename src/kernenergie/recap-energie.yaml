@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: physik/energieumwandlung
+scope: |
+  Diese Seite wiederholt den Baustein Energieumwandlung: Man beschreibt, wie Energie in Geräten und Vorgängen von einer Form in eine andere übergeht, zum Beispiel mit einem Energieflussdiagramm. Die Seite bringt nichts Neues und ist die Grundlage für die Energiekette im Kernkraftwerk auf der nächsten Seite.
+blocks:
+  - type: text
+    text: |
+      Im Kernkraftwerk wandelt sich Energie in mehreren Schritten um. Dafür brauchst du den Baustein „Energieumwandlung“: Ich kann Energieumwandlungen in Geräten und Vorgängen mit einem Energieflussdiagramm beschreiben.
+
+      Prüfe dich kurz. Wenn du unsicher bist, schau auf [Energieumwandlung](https://lernapps.net/apps/map/physik/c/energieumwandlung/) nach.
+  - type: self-test
+    question: Ein Dynamo am Fahrrad lässt eine Lampe leuchten. Welche Kette von Energieformen beschreibt das?
+    options:
+      - text: Bewegungsenergie, elektrische Energie, Strahlungsenergie (Licht)
+        correct: true
+        info: Das Rad dreht den Dynamo, der erzeugt Strom, und die Lampe macht daraus Licht.
+      - text: Elektrische Energie, Bewegungsenergie, Strahlungsenergie (Licht)
+        correct: false
+        info: Die Reihenfolge ist falsch. Am Anfang steht die Bewegung des Rades.
+      - text: Strahlungsenergie, Bewegungsenergie, elektrische Energie
+        correct: false
+        info: Das Licht steht am Ende der Kette, nicht am Anfang.
+    right: Richtig. Im Kernkraftwerk ist die Kette länger, aber sie funktioniert genauso.
+    wrong: Lies die Energieumwandlung noch einmal nach. Sie ist wichtig für diese Seiten.

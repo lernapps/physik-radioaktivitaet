@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lagerung radioaktiver Abfälle
+description: "Erklären, warum radioaktive Abfälle sicher gelagert werden müssen, und ein Urteil zur Kernenergie begründen."
+competencies: [lagerung-radioaktiver-abfaelle]
+scope: |
+  Diese Seite lehrt, warum radioaktive Abfälle aus der Kernspaltung sehr lange sicher gelagert werden müssen, und endet mit einem eigenen Urteil. Die Abfälle enthalten Spaltprodukte und andere Stoffe mit verschiedenen Halbwertszeiten, von etwa 30 Jahren bei Cäsium-137 bis zu Hunderttausenden Jahren bei Technetium-99. Nach zehn Halbwertszeiten ist weniger als ein Tausendstel der Aktivität übrig. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen, Plutonium-239 braucht Hunderttausende Jahre. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man lagern muss. In Deutschland müssen nach Angaben des Bundesamts für die Sicherheit der nuklearen Entsorgung etwa 27 000 Kubikmeter hochradioaktive Abfälle in rund 1 750 Behältern langfristig sicher entsorgt werden, derzeit stehen sie in Zwischenlagern. Ein Endlager soll nach dem Standortauswahlgesetz die bestmögliche Sicherheit für eine Million Jahre gewährleisten, tief unter der Erde. Die Suche ist noch nicht abgeschlossen. Der Zeitplan ist unsicher, die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Offene Fragen sind, wie sicher man etwas für eine Million Jahre vorhersagen kann, wie man es kennzeichnet und wer entscheidet. Am Ende stehen zwei Urteile zur Kernenergie, die verschiedene Kriterien gewichten dürfen. Nicht auf dieser Seite: der Vergleich aller Kraftwerksarten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wie lange strahlt Abfall?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du erklären, warum radioaktive Abfälle sehr lange sicher gelagert werden müssen und welche Fragen dabei offen sind. Du kennst die Spaltung und die Halbwertszeit.
+
+          Bei der Spaltung entstehen viele neue Kerne, viele davon radioaktiv. Die Tabelle zeigt Stoffe aus radioaktiven Abfällen mit ihrer Halbwertszeit. Beachte die Zeiten: Sie reichen von Jahrzehnten bis zu Hunderttausenden Jahren.
+      - type: table
+        caption: Stoffe in radioaktiven Abfällen, Halbwertszeit in Jahren (gerundet)
+        header: ["Stoff", "Halbwertszeit"]
+        rows:
+          - ["Strontium-90", "29 Jahre"]
+          - ["Cäsium-137", "30 Jahre"]
+          - ["Americium-241", "430 Jahre"]
+          - ["Plutonium-239", "24 000 Jahre"]
+          - ["Technetium-99", "210 000 Jahre"]
+  - type: section
+    id: erklaerung
+    title: Warum so lange?
+    blocks:
+      - type: text
+        text: |
+          Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
+
+          In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
+      - type: note
+        title: Offene Fragen
+        blocks:
+          - type: text
+            text: |
+              Wie sicher kann man etwas für eine Million Jahre vorhersagen? Wie warnt man spätere Menschen? Wer entscheidet, und wer trägt die Last einer Entscheidung?
+  - type: section
+    id: kriterien
+    title: Kriterien für ein Urteil
+    blocks:
+      - type: text
+        text: |
+          Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kriterien und musst sie gewichten. Mögliche Kriterien sind: der Ausstoß von Kohlendioxid über die ganze Kette (etwa 12 Gramm je Kilowattstunde laut Weltklimarat, 2014), das Risiko schwerer Unfälle wie Tschernobyl 1986 und Fukushima 2011, der Abfall und seine Lagerung, die Kosten, die Versorgungssicherheit und die Frage, wer die Lasten trägt. Zwei Menschen können mit denselben Fakten zu verschiedenen Urteilen kommen, weil sie die Kriterien verschieden gewichten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: abklingzeit
+        given:
+          s: { pick: 1, from: { data: abfallstoffe } }
+          b: { pick: 1, from: { data: bruchteile } }
+        task:
+          text: "{{s.name}} hat eine Halbwertszeit von {{s.t}} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {{b.text}} gesunken?"
+        answer:
+          value: "s.t * b.n"
+          compare: { number: { format: integer, unit: "Jahre" } }
+        mistakes:
+          - value: "s.t * b.nenner"
+            message: Du hast die Halbwertszeit mit dem Nenner malgenommen. Jede Halbwertszeit halbiert nur einmal. Zähle, wie oft man halbieren muss.
+          - value: "s.t * (b.n + 1)"
+            message: Du hast einmal zu oft halbiert. Zähle die Halbierungen bis zum gesuchten Bruchteil nach.
+          - value: "s.t"
+            message: Das ist nur eine Halbwertszeit. Es bleibt dann erst die Hälfte übrig.
+        hint: Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.
+        steps:
+          - "Von 1 auf {{b.text}} sind es {{b.n}} Halbierungen."
+          - "Jede dauert {{s.t}} Jahre: {{b.n}} mal {{s.t}} Jahre sind {{answer}} Jahre."
+      - type: single-choice
+        id: lenas-fehler
+        text: "Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?"
+        options:
+          - text: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
+            correct: true
+            info: Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
+          - text: Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.
+            correct: false
+            info: Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.
+          - text: Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.
+            correct: false
+            info: Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.
+          - text: Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.
+            correct: false
+            info: Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.
+        explanation: Nach zwei Halbwertszeiten ist noch ein Viertel übrig.
+      - type: single-choice
+        id: nach-1000-jahren
+        text: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
+        options:
+          - text: Plutonium-239
+            correct: true
+            info: Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
+          - text: Cäsium-137
+            correct: false
+            info: Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
+          - text: Strontium-90
+            correct: false
+            info: Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
+          - text: Americium-241
+            correct: false
+            info: Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
+        explanation: Je länger die Halbwertszeit, desto weniger zerfällt.
+      - type: multiple-choice
+        id: offene-fragen
+        text: Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.
+        options:
+          - text: Welcher Standort die beste Sicherheit für eine Million Jahre bietet.
+            correct: true
+            info: Der Standort ist noch nicht gefunden, die Suche läuft.
+          - text: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.
+            correct: true
+            info: So lange lässt sich nichts sicher vorhersagen.
+          - text: Ob Cäsium-137 radioaktiv ist.
+            correct: false
+            info: Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
+          - text: Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.
+            correct: false
+            info: Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.
+        explanation: Offen sind der Standort und die Sicherheit auf so lange Zeit.
+      - type: open-task
+        id: urteil-kernenergie
+        task: |
+          Beurteile: Soll ein Land seinen Strom auch mit Kernkraftwerken erzeugen? Nenne mindestens drei Kriterien aus dem Abschnitt „Kriterien für ein Urteil“, wäge sie ab und entscheide dich. Schreibe vier bis acht Sätze.
+        points:
+          - text: "Mindestens drei Kriterien sind genannt, zum Beispiel Kohlendioxid, Unfallrisiko, Abfall, Kosten, Versorgung."
+            source: /kernenergie/lagerung-radioaktiver-abfaelle/#kriterien
+          - text: "Zum Abfall steht ein Zeitraum oder eine Halbwertszeit, nicht nur „gefährlich“."
+            source: /kernenergie/lagerung-radioaktiver-abfaelle/#erklaerung
+          - text: "Das Urteil sagt, welches Kriterium dir am wichtigsten ist, und begründet damit die Entscheidung."
+            kind: form
+          - text: "Es wird gesagt, dass eine andere Gewichtung zu einem anderen Urteil führen kann."
+            kind: form
+        solution: |
+          Zwei Urteile sind begründbar. Wer Klimaschutz und Versorgung am höchsten gewichtet, sagt: wenig Kohlendioxid und gleichmäßiger Strom, also weiterbetreiben, solange ein Endlager geplant wird. Wer Abfall und Unfallrisiko am höchsten gewichtet, sagt: Abfall für eine Million Jahre und seltene, aber folgenreiche Unfälle, also verzichten. Beide nutzen dieselben Fakten.
