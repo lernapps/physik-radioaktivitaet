@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strahlung messen und abschirmen
+summary: Du misst Strahlung mit einem Zählrohr, unterscheidest Alpha, Beta und Gamma und schirmst sie ab.
+pages: [aktivitaet-zaehlrate, recap-spektrum, strahlungsarten, absorption-ionisierender-strahlung]

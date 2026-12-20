@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: physik/kern-huelle-modell
+scope: |
+  Diese Seite wiederholt, was Lernende vor diesem Kapitel können sollen: Ein Atom lässt sich vereinfacht als positiv geladener Kern mit negativ geladenen Elektronen in der Hülle beschreiben. Die Seite bringt nichts Neues. Wer unsicher ist, prüft sich mit der Frage am Ende und liest bei Bedarf die Seite zur Elektrizität nach, die dieses Modell einführt.
+blocks:
+  - type: text
+    text: |
+      Dieses Kapitel baut auf dem Baustein „Kern und Hülle“ der Lernlandkarte auf. Dort heißt es: Ich kann ein Atom vereinfacht als positiv geladenen Kern mit negativ geladenen Elektronen in der Hülle beschreiben.
+
+      Prüfe dich kurz. Wenn du die Antwort nicht weißt, schau auf [Kern und Hülle](https://lernapps.net/apps/map/physik/c/kern-huelle-modell/) nach.
+  - type: self-test
+    question: Wie ist ein Atom in diesem vereinfachten Modell aufgebaut?
+    options:
+      - text: Ein positiver Kern in der Mitte, negative Elektronen in der Hülle um ihn.
+        correct: true
+        info: So ist es im Modell. Der Kern ist positiv geladen, die Elektronen der Hülle sind negativ geladen.
+      - text: Ein negativer Kern in der Mitte, positive Elektronen in der Hülle um ihn.
+        correct: false
+        info: Die Ladungen sind vertauscht. Der Kern ist positiv, die Elektronen sind negativ.
+      - text: Ein ungeladener Kern, in dem alle Elektronen stecken.
+        correct: false
+        info: Die Elektronen sind in der Hülle, nicht im Kern.
+    right: Richtig. Auf dieser Grundlage geht es weiter.
+    wrong: Lies das Modell noch einmal nach. Es ist wichtig für alles Weitere.

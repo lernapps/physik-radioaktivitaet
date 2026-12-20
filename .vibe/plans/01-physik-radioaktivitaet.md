@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { accessible: 1, checks-pass: 1 }
 ---
 
 # Plan: physik-radioaktivitaet, first version
@@ -193,12 +193,13 @@ Muster nach lernapps/physik-bewegung-kraft. Jede Seite: Abschnitte `einstieg` (e
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Pattern page: chapter 3, page spontanzerfall with WuerfelZerfall and WuerfelAufgabe (prognose), tests with naive solver, real-time test
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Components Zaehlrohr and ZaehlrohrAufgabe with chapter 2 pages (aktivitaet-zaehlrate, strahlungsarten, absorption) and recap
-- [ ] Components Kernmodell and KernAufgabe with chapter 1 pages and recap
+      Creator: Auftrag des Owners (work item #373): selbständig; das Muster der Musterseite gilt als bestätigt; Laientest der ersten Seiten folgt in der Runde über die ganze App
+- [x] Components Zaehlrohr and ZaehlrohrAufgabe with chapter 2 pages (aktivitaet-zaehlrate, strahlungsarten, absorption) and recap
+- [x] Components Kernmodell and KernAufgabe with chapter 1 pages and recap
 - [ ] Chapter 3 pages halbwertszeit and halbwertszeit-rechnen
 - [ ] Chapters 4 and 5 pages with verdicts (open-task) and recap energieumwandlung
 - [ ] Learner check, subject check, fixes, report .vibe/laientest.md

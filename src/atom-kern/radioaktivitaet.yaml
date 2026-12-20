@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Radioaktivität
+description: "Erklären, was radioaktive Strahlung ist und wo sie vorkommt: im Kernmodell und in der Umwelt."
+competencies: [radioaktivitaet]
+scope: |
+  Diese Seite lehrt, was radioaktive Strahlung ist und wo sie vorkommt. Manche Atomkerne sind instabil: Sie wandeln sich von selbst um und senden dabei Strahlung aus. Diese Strahlung ist energiereich genug, um aus Atomen Elektronen zu schlagen, sie ist ionisierend. Das Kugelmodell zeigt einen Kern, der ein Teilchenpaket aussendet. Radioaktivität kommt in der Natur überall vor: in Gestein wie Granit, im Edelgas Radon, das aus Uran im Boden entsteht und sich in Kellern sammeln kann, in Kalium-40, das in Nahrung und im Körper steckt, und in der Höhenstrahlung aus dem Weltraum. Die natürliche Strahlenbelastung beträgt in Deutschland im Mittel etwa 2,1 Millisievert im Jahr, mit Werten von 1 bis 10 Millisievert je nach Wohnort und Lebensweise (Bundesamt für Strahlenschutz). Wer bestrahlt wird, strahlt danach nicht selbst. Nicht auf dieser Seite: die Strahlungsarten, das Zählrohr und die Wirkung auf den Körper.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Kern sendet etwas aus
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du erklären, was radioaktive Strahlung ist und wo sie vorkommt. Du kennst den Kern aus Protonen und Neutronen.
+
+          Das Bild zeigt einen großen Kern mit 24 Kugeln. Starte den Ablauf und beobachte, was am Rand des Kerns geschieht. Ein echter Kern dieser Art hat viel mehr Kugeln, das Bild ist vereinfacht.
+      - type: vue-component
+        id: kern-sendet
+        component: Kernmodell
+        props:
+          name: Ein Kern sendet ein Teilchenpaket aus
+          art: alpha
+        nojs: |
+          Ein Kern mit 10 Protonen und 14 Neutronen. Zwei Protonen und zwei Neutronen am Rand lösen sich als ein Paket und fliegen weg. Zurück bleibt ein Kern mit 8 Protonen und 12 Neutronen.
+  - type: section
+    id: erklaerung
+    title: Instabile Kerne und ihre Strahlung
+    blocks:
+      - type: text
+        text: |
+          Manche Kerne sind **instabil**: Sie halten nicht für immer zusammen. Sie wandeln sich irgendwann von selbst um und senden dabei Strahlung aus. Das nennt man **Radioaktivität**. Die Strahlung ist so energiereich, dass sie aus Atomen Elektronen herausschlagen kann. Darum heißt sie ionisierende Strahlung.
+
+          Radioaktivität kommt überall in der Natur vor.
+      - type: table
+        caption: Natürliche radioaktive Quellen
+        header: ["Quelle", "Woher sie kommt"]
+        rows:
+          - ["Radon", "Edelgas, entsteht aus Uran im Boden und sammelt sich in Kellern."]
+          - ["Gestein", "Zum Beispiel Granit enthält Uran und Thorium."]
+          - ["Kalium-40", "Etwa eines von 10 000 Kaliumatomen, in Nahrung und im Körper."]
+          - ["Höhenstrahlung", "Teilchen aus dem Weltraum, in großer Höhe stärker."]
+      - type: text
+        text: |
+          Im Mittel sind wir in Deutschland natürlicher Strahlung von etwa 2,1 Millisievert im Jahr ausgesetzt. Je nach Wohnort und Lebensweise liegt der Wert zwischen 1 und 10 Millisievert (Quelle: Bundesamt für Strahlenschutz, bfs.de). Wer bestrahlt wurde, strahlt danach nicht selbst: Ein Koffer, der durch ein Röntgengerät läuft, wird nicht radioaktiv.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Bestrahlt zu werden macht einen Stoff nicht radioaktiv.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: was-im-kern
+        text: Eine Probe sendet radioaktive Strahlung aus. Was geschieht dabei in der Probe?
+        options:
+          - text: Instabile Kerne wandeln sich um und senden dabei Strahlung aus.
+            correct: true
+            info: So entsteht radioaktive Strahlung. Sie kommt aus dem Kern.
+          - text: Die Elektronen der Hülle verlieren Energie und leuchten.
+            correct: false
+            info: Das wäre Licht aus der Hülle. Radioaktive Strahlung kommt aus dem Kern.
+          - text: Der Stoff verbrennt langsam und gibt Wärme und Rauch ab.
+            correct: false
+            info: Verbrennen ist eine chemische Reaktion der Hüllen. Radioaktivität ändert den Kern.
+          - text: Die Atome stoßen sich ab und fliegen auseinander.
+            correct: false
+            info: Das Zerfallen der Probe in Stücke ist kein Zerfall der Kerne. Die Strahlung kommt aus einzelnen Kernen.
+        explanation: Radioaktive Strahlung entsteht, wenn sich ein instabiler Kern umwandelt.
+      - type: multiple-choice
+        id: natuerliche-quellen
+        text: Welche Dinge senden natürlich radioaktive Strahlung aus? Wähle alle richtigen.
+        options:
+          - text: Eine Banane
+            correct: true
+            info: Sie enthält Kalium-40, ein radioaktives Isotop. Die Menge ist sehr klein.
+          - text: Granit im Gebirge
+            correct: true
+            info: Er enthält Uran und Thorium, deren Kerne zerfallen.
+          - text: Die Luft in einem Keller
+            correct: true
+            info: Dort kann Radon sein, das aus Uran im Boden entsteht.
+          - text: Ein Handy
+            correct: false
+            info: Es sendet Funkwellen. Sie gehören nicht zur radioaktiven Strahlung.
+          - text: Eine Taschenlampe
+            correct: false
+            info: Sie sendet Licht aus der Hülle der Atome. Das ist keine radioaktive Strahlung.
+        explanation: Radioaktive Strahlung kommt aus instabilen Kernen. Das gibt es in Nahrung, Gestein und Luft.
+      - type: matching
+        id: quelle-ursache
+        text: Ordne jeder Quelle ihre Ursache zu.
+        pairs:
+          - { left: Radon im Keller, right: Zerfall von Uran im Boden }
+          - { left: Radioaktivität einer Banane, right: Kalium-40 im Stoff }
+          - { left: Höhenstrahlung, right: Teilchen aus dem Weltraum }
+          - { left: Strahlung von Granit, right: Uran und Thorium im Gestein }
+        explanation: Jede natürliche Quelle hat ihre Ursache in instabilen Kernen oder im Weltraum.
+      - type: single-choice
+        id: bestrahlt
+        text: Ein Reisekoffer läuft am Flughafen durch ein Röntgengerät. Was gilt danach?
+        options:
+          - text: Der Koffer strahlt nicht selbst, er wurde nur bestrahlt.
+            correct: true
+            info: Bestrahlt zu werden macht nicht radioaktiv. Nur instabile Kerne strahlen von selbst.
+          - text: Der Koffer ist radioaktiv, solange die Strahlung in ihm steckt.
+            correct: false
+            info: Strahlung steckt nicht im Stoff wie Wasser in einem Schwamm. Sie geht durch ihn hindurch.
+          - text: Der Koffer ist einen Tag lang schwach radioaktiv.
+            correct: false
+            info: Seine Kerne haben sich nicht verändert. Es gibt nichts, was strahlen könnte.
+          - text: Der Koffer ist radioaktiv, wenn er Metall enthält.
+            correct: false
+            info: Metall wird beim Bestrahlen nicht radioaktiv. Die Kerne bleiben, wie sie waren.
+        explanation: Radioaktiv ist ein Stoff mit instabilen Kernen. Bestrahlen ändert die Kerne nicht.

@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aktivität und Zählrate
+description: "Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten."
+competencies: [aktivitaet-zaehlrate]
+scope: |
+  Diese Seite lehrt, wie man radioaktive Strahlung mit einem Zählrohr misst und die Messwerte deutet. Das Zählrohr gibt für jedes Teilchen oder jeden Strahlungsquant, der im Rohr Gas ionisiert, einen Impuls. Die Zählrate ist die Zahl der Impulse je Sekunde. Die Aktivität einer Probe ist die Zahl ihrer Kernzerfälle je Sekunde, Einheit Becquerel (1 Bq = 1 Zerfall je Sekunde). Die Zählrate ist kleiner als die Aktivität, weil das Rohr nur einen Teil der Strahlung trifft, und sie sinkt mit dem Quadrat des Abstands von der Quelle. Das Zählrohr zählt auch ohne Quelle Impulse, die Nullrate von etwa 0,3 bis 0,5 Impulsen je Sekunde aus Umwelt und Höhenstrahlung. Die Nettozählrate ist die Zählrate mit Quelle minus die Nullrate. Die Impulse kommen unregelmäßig, deshalb mittelt der Zeiger über einige Sekunden. Das Modell ist vereinfacht. Nicht auf dieser Seite: Strahlungsarten, Abschirmung und die Halbwertszeit.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zählrohr ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt schon, dass radioaktive Strahlung aus instabilen Kernen kommt.
+
+          Das Zählrohr misst Strahlung. Der Zeiger zeigt die **Zählrate**: wie viele Impulse das Rohr je Sekunde meldet. Jeder Strich im Streifen darunter ist ein Impuls, die letzten 10 Sekunden sind zu sehen. Starte mit „ohne Quelle“. Wechsle dann zur Strahlungsquelle. Ändere den Abstand mit dem Regler und den Messbereich mit den Knöpfen. Der Zeiger mittelt über etwa 3 Sekunden und braucht darum Zeit, bis er steht.
+      - type: vue-component
+        id: zaehlrohr-ausprobieren
+        component: Zaehlrohr
+        props:
+          name: Eine Messung mit dem Zählrohr
+          quellen: [keine, gamma]
+          beschriftung: ["ohne Quelle", "Strahlungsquelle"]
+          stellbar: [quelle, abstand, bereich]
+          abstand: 4
+          bereich: 3
+        nojs: |
+          Ein Zählrohr misst eine Strahlungsquelle im Abstand von 4 cm. Ohne Quelle zeigt der Zeiger etwa 0,4 Impulse je Sekunde, die Nullrate. Mit Quelle im Abstand von 4 cm zeigt er etwa 6,7. Im doppelten Abstand sinkt der Wert der Quelle auf ein Viertel, die Nullrate bleibt.
+  - type: section
+    id: erklaerung
+    title: Zählrate, Aktivität und Nullrate
+    blocks:
+      - type: text
+        text: |
+          Im Zählrohr schlägt Strahlung Elektronen aus den Gasatomen. Das gibt einen kurzen Stromstoß, einen **Impuls**. Die **Zählrate** ist die Zahl der Impulse je Sekunde.
+
+          Die **Aktivität** einer Probe ist etwas anderes: die Zahl ihrer Kernzerfälle je Sekunde, gemessen in Becquerel (Bq). 1 Bq heißt ein Zerfall je Sekunde. Eine Probe sendet Strahlung in alle Richtungen. Das Rohr trifft nur einen Teil davon, darum ist die Zählrate kleiner als die Aktivität. Im größeren Abstand trifft es noch weniger: Im doppelten Abstand ist es ein Viertel, im dreifachen ein Neuntel.
+
+          Auch ohne Quelle zählt das Rohr, etwa 0,3 bis 0,5 Impulse je Sekunde. Das ist die **Nullrate**, sie kommt aus der Umgebung und aus der Höhenstrahlung. Sie steckt in jeder Messung mit Quelle.
+      - type: formula
+        formula: 'Z_{\text{netto}} = Z_{\text{mit}} - Z_0'
+      - type: text
+        text: |
+          Dabei ist $Z_{\text{mit}}$ die Zählrate mit Quelle und $Z_0$ die Nullrate. $Z_{\text{netto}}$ ist die Nettozählrate: die Zählrate der Quelle allein.
+      - type: definition
+        term: Nullrate
+        explanation: Die Zählrate des Zählrohrs ohne Quelle. Man misst sie getrennt und zieht sie von der Zählrate mit Quelle ab.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Zählrate ist nicht die Aktivität. Sie hängt vom Abstand und vom Rohr ab, und sie enthält die Nullrate.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: netto-ablesen
+        component: ZaehlrohrAufgabe
+        props:
+          art: netto
+          frage: Zwei Zeigerinstrumente zeigen die Messung ohne Quelle und mit Quelle. Wie groß ist die Zählrate der Quelle allein? Gib sie in Impulsen je Sekunde an, mit einer Nachkommastelle.
+        examples:
+          accepted:
+            - { answer: 1.6, seed: 1 }
+          rejected:
+            - { answer: 3, seed: 1 }
+      - type: vue-component
+        id: abstand-vorhersagen
+        component: ZaehlrohrAufgabe
+        props:
+          art: abstand
+          frage: Das Zählrohr wird von der Quelle weiter weggerückt, vom ersten zum zweiten Abstand der Zeichnung. Was zeigt es dann? Gib die Zählrate in Impulsen je Sekunde an, mit zwei Nachkommastellen.
+        examples:
+          accepted:
+            - { answer: 1.1, seed: 1 }
+          rejected:
+            - { answer: 3, seed: 1 }
+      - type: generated
+        id: netto-aus-impulsen
+        given:
+          t: { oneOf: [10, 20, 25, 50] }
+          n0: { int: [3, 28], step: 1 }
+          n1: { int: [20, 130], step: 1 }
+        where:
+          - "n0 / t >= 0.25"
+          - "n0 / t <= 0.55"
+          - "n1 > n0 + t"
+          - "decimals((n1 - n0) / t) <= 2"
+        task:
+          text: "Ohne Quelle zählt ein Zählrohr in {{t}} s genau {{n0}} Impulse. Mit Quelle zählt es in {{t}} s genau {{n1}} Impulse. Wie groß ist die Zählrate der Quelle allein in Impulsen je Sekunde? Gib sie mit bis zu zwei Nachkommastellen an."
+        answer:
+          value: "(n1 - n0) / t"
+          compare: { number: { format: decimal, decimals: 2, tolerance: 0.01, unit: "Impulse je Sekunde" } }
+        mistakes:
+          - value: "round(n1 / t, 2)"
+            message: Du hast die Nullrate nicht abgezogen. Das Zählrohr zählt auch ohne Quelle, und diese Impulse stecken in der Messung mit Quelle.
+          - value: "n1 - n0"
+            message: Du hast die Zeit vergessen. Die Zählrate ist die Zahl der Impulse je Sekunde.
+          - value: "round(n1 / t - n0, 2)"
+            message: Du hast die Nullrate als Zahl von Impulsen abgezogen, nicht als Rate. Rechne beide Messungen zuerst auf eine Sekunde um.
+        hint: Rechne beide Messungen auf Impulse je Sekunde um. Was gehört der Quelle, was der Umgebung?
+        steps:
+          - "Nullrate: {{n0}} Impulse in {{t}} s. Mit Quelle: {{n1}} Impulse in {{t}} s."
+          - 'Die Quelle liefert {{n1}} minus {{n0}} Impulse in {{t}} s. Das ergibt $\frac{{{n1}} - {{n0}}}{{{t}}} = {{answer}}$ Impulse je Sekunde.'
+      - type: single-choice
+        id: mias-messung
+        text: "Mia misst mit dem Zählrohr an ihrer Probe netto 3,8 Impulse je Sekunde. Sie sagt: Die Aktivität der Probe ist 3,8 Bq. Was stimmt nicht?"
+        options:
+          - text: Das Rohr trifft nur einen Teil der Strahlung, die Aktivität ist größer.
+            correct: true
+            info: Die Zählrate sagt nur, was das Rohr erreicht. Die Probe sendet auch in andere Richtungen.
+          - text: Zählrate und Aktivität sind dasselbe, Mia hat richtig gerechnet.
+            correct: false
+            info: Die Aktivität zählt alle Zerfälle der Probe, die Zählrate nur die Impulse im Rohr.
+          - text: Die Nullrate darf bei der Aktivität nicht abgezogen werden.
+            correct: false
+            info: Die Nullrate gehört nicht zur Probe, sie ist abzuziehen. Aber auch dann bleibt die Zählrate kleiner als die Aktivität.
+          - text: Die Aktivität ist kleiner, weil das Rohr auch Umgebungsstrahlung zählt.
+            correct: false
+            info: Die Nullrate hat Mia schon abgezogen, es sind netto 3,8. Die Zählrate ist trotzdem nur ein Teil der Aktivität.
+        explanation: Die Aktivität zählt alle Zerfälle je Sekunde, die Zählrate nur die Impulse des Rohrs.
+      - type: true-false
+        id: ohne-quelle
+        text: Ohne radioaktive Quelle in der Nähe zeigt ein Zählrohr null Impulse je Sekunde.
+        answer: false
+        explanation: Das Zählrohr zeigt auch ohne Quelle die Nullrate, etwa 0,3 bis 0,5 Impulse je Sekunde, aus Umwelt und Höhenstrahlung.
