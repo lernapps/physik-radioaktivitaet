@@ -19,8 +19,8 @@ Eine Seite je Baustein, Ordner = Kapitel, Seiten-ID = Baustein-ID. Reihenfolge i
 1. `atom-kern` (Atom und Kern): recap `kern-huelle-modell` (Seite `recap-kern-huelle`), `atomaufbau`, `radioaktivitaet`
 2. `messen` (Strahlung messen und abschirmen): `aktivitaet-zaehlrate`, recap `elektromagnetisches-spektrum` (`recap-spektrum`), `strahlungsarten`, `absorption-ionisierender-strahlung`
 3. `zerfall` (Zerfall ist Zufall): `spontanzerfall`, `halbwertszeit`, `halbwertszeit-rechnen`
-4. `strahlenschutz` (Strahlenschutz und Medizin): `biologische-wirkung`, `medizinische-nutzung`
-5. `kernenergie` (Kernspaltung, Kernfusion und Endlager): recap `energieumwandlung` (`recap-energie`), `kernspaltung`, `kernfusion`, `lagerung-radioaktiver-abfaelle`
+4. `strahlenschutz` (Strahlenschutz und Medizin): `biologische-wirkung`, `medizinische-nutzung` (Urteil zur Röntgenaufnahme)
+5. `kernenergie` (Kernspaltung, Kernfusion und Endlager): recap `energieumwandlung` (`recap-energie`), `kernspaltung`, `kernfusion`, `lagerung-radioaktiver-abfaelle` (Urteil zur Kernenergie)
 
 Die Karte verlangt `aktivitaet-zaehlrate` nur nach `radioaktivitaet`; sie steht vor den Strahlungsarten, weil Strahlungsarten und Abschirmung am Zählrohr erfahren werden. Die Kerne zählt das Zählrohr unregelmäßig; das führt in Kapitel 3 zu „Zerfall ist Zufall“.
 
@@ -47,21 +47,38 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 
 | Muster | Form | Fest | Variabel |
 |---|---|---|---|
-| Prognose Würfel | `WuerfelAufgabe` art `prognose` | Würfelkurve, Regel „gleicher Anteil“ | Zahl der Würfel, Seiten, Würfe |
-| Halbwertszeit ablesen | `WuerfelAufgabe` art `ablesen` | glatte Kurve, Start nicht 100 | Start, Halbwertszeit, Zeiteinheit |
+| Prognose Würfel | `WuerfelAufgabe` art `prognose` | Würfelkurve, Regel „gleicher Anteil“, drei Würfe weiter | Zahl der Würfel, Seiten, Würfe |
+| Halbwertszeit ablesen | `WuerfelAufgabe` art `ablesen` | glatte Kurve, Start nie 100 | Start, Halbwertszeit, Zeiteinheit |
 | Proben vergleichen | `WuerfelAufgabe` art `vergleich` | zwei Kurven, eigener Startwert | Start, Halbwertszeit |
 | Ablesung prüfen | `WuerfelAufgabe` art `fehler` | Kreuz auf der Kurve | Lage des Kreuzes |
-| Fehlvorstellung | `single-choice`, `multiple-choice`, `true-false` | Frage der Stufe | Optionen mit `info` |
+| Quelle bestimmen | `ZaehlrohrAufgabe` art `quelle` | Versuch mit Schirm, Abstand, Messbereich | verborgene Strahlungsart, Stärke |
+| Messreihe deuten | `ZaehlrohrAufgabe` art `messreihe` | vier Zeiger: ohne, Papier, Aluminium, Blei | Strahlungsart, Stärke |
+| Nettozählrate | `ZaehlrohrAufgabe` art `netto` | Zeiger ohne und mit Quelle, Bereich 0 bis 3 | Nullrate, Nettowert |
+| Abstand vorhersagen | `ZaehlrohrAufgabe` art `abstand` | Zeiger, Lineal mit zwei Abständen | Abstände, Nullrate, Nettowert |
+| Tochterkern | `KernAufgabe` art `tochter` | Kasten mit Protonen und Neutronen, Zerfallsart auf dem Pfeil | echter Zerfall aus `Kern.ts` |
+| Zerfallsart erkennen | `KernAufgabe` art `zerfallsart` | Kerne vorher und nachher | Alpha, Beta, Gamma oder keiner |
+| Dasselbe Element | `KernAufgabe` art `element` | drei Atome als Kugelbild, eines mit gleicher Massenzahl | Familie von Isotopen |
+| Teilchenbilanz | `KernAufgabe` art `bilanz` | Uran-235 mit Neutron, zwei Bruchstücke | fehlende Zahl, echte Spaltung |
+| Neutronenzahl | `generated` `neutronenzahl` | N = A − Z aus `src/data/isotope.yaml` | Nuklid |
+| Nettozählrate aus Impulsen | `generated` `netto-aus-impulsen` | Impulse ohne und mit Quelle in t | t, n0, n1 |
+| Kettenreaktion | `generated` `kettenreaktion` | k Folgespaltungen je Spaltung | k, Generation |
+| Fusionsbilanz | `generated` `fusion-bilanz` | Neutronen im Heliumkern, `src/data/fusionen.yaml` | Reaktion |
+| Abklingzeit | `generated` `abklingzeit` | Zeit bis zu einem Bruchteil, `abfallstoffe.yaml`, `bruchteile.yaml` | Stoff, Bruchteil |
+| Urteil | `open-task` | Kriterien offen, mehr als ein Ergebnis | Fall |
+| Fehlvorstellung | `single-choice`, `multiple-choice`, `true-false`, `matching`, `ordering` | Frage der Stufe | Optionen mit `info` |
 
-(Die Muster der übrigen Komponenten stehen unter „Figures“, sobald sie gebaut sind.)
+Die Seiten zu Halbwertszeit (Kapitel 3) und zu Strahlenschutz und Medizin (Kapitel 4) haben weitere `generated`-Blöcke; ihre Löser stehen in `test/naiv/zerfall.ts` und `test/naiv/strahlenschutz.ts`, die Daten in `src/data/nuklide.yaml`, `dosen.yaml` und `untersuchungen.yaml`.
 
 ## Figures
 
-- Alle Figuren sind Komponenten aus `src/components/` (SVG mit den Farbvariablen des Explainers, keine eigenen Farben; Bedeutung durch Form, Strich und Beschriftung). Ohne JavaScript stehen `nojs` und `describe`.
-- `Kurve.vue` (Hilfskomponente): Kurve mit Achsen, Skala, Hilfslinie, Kreuz; Schrift 12 im Bild.
-- `WuerfelZerfall` (Anzeige): 100 Würfel im Raster zu 10 Spalten, Wurf für Wurf, ein Wurf dauert 2 s (1 s rollen, 1 s markieren), bleibt stehen; `prefers-reduced-motion`: sofort fertig. Zerfallen = höchste Zahl: gestrichelter dicker Rahmen mit Kreuz, danach leerer Platz.
-- Echtzeit: Animationen laufen mit der Uhr (`performance.now()`), nie schneller als die Wirklichkeit. Test: `Zerfall.test.ts` (`phaseBei`) und `WuerfelZerfall.test.ts`.
-- Rechenkern `Zerfall.ts` (Würfel, Kurve), `Zufall.ts` (Zufall je Seed). Anzeige und Prüfung rechnen mit demselben Code.
+- Alle Figuren sind Komponenten aus `src/components/` (SVG mit den Farbvariablen des Explainers, keine eigenen Farben; Bedeutung durch Form, Strich und Beschriftung). Ohne JavaScript stehen `nojs` und `describe`. Schrift im Bild mindestens 12 (Zeigerinstrument 16), bei 360 px mindestens 11 px.
+- Kugeln (`Kugelbild.vue`): Proton = gefüllte Kugel mit Pluszeichen, Neutron = offene Kugel, Elektron = kleiner Ring mit Minus; Halo gestrichelt = „um diese Kugel geht es“; dicker gestrichelter Ring um den Kern = angeregt (Gamma); Welle = Gamma-Strahlung.
+- `Kernmodell` (Anzeige): `art` aufbau (Atom mit Hülle, `atome` zur Wahl), alpha, beta, gamma, spaltung, fusion. Ein Vorgang dauert 3 s in Echtzeit (`performance.now()`), das Ergebnis bleibt stehen; Knöpfe „Ablauf zeigen“, „Zurück zum Anfang“. Der Kern im Bild hat 24 Kugeln und ist vereinfacht. Beim Betazerfall sagt der Text, dass das Modell nur das Ergebnis zeigt. Test `Kern.test.ts` (Teilchenzahlen, echte Zerfälle, echte Spaltungen).
+- `Zaehlrohr` (Anzeige): Aufbau mit Lineal, Zeigerinstrument (`Zeiger.vue`, Messbereich 3, 30, 300 Impulse je Sekunde), Streifen der Impulse der letzten 10 s. Zeiger mittelt 3 s und braucht Zeit. Props `quellen`, `beschriftung`, `verdeckt`, `stellbar`, `schirme`. Modell in `Zaehlen.ts`: Quadratgesetz, Alpha-Reichweite 4 cm, Durchlass je Schirm, Nullrate 0,4 je s; Werte vereinfacht.
+- `WuerfelZerfall` (Anzeige): 100 Würfel (oder 50) im Raster zu 10 Spalten, ein Wurf dauert 2 s (1 s rollen, 1 s markieren), bleibt stehen; Kurve „Übrige Würfel“ (`Kurve.vue`) wächst mit. Zerfallen = höchste Zahl: gestrichelter dicker Rahmen mit Kreuz, danach leerer Platz.
+- Echtzeit: Animationen laufen mit der Uhr (`performance.now()`), nie schneller als die Wirklichkeit. `prefers-reduced-motion`: Standbild. Tests: `Zerfall.test.ts` (`phaseBei`), `WuerfelZerfall.test.ts`, `Zaehlrohr.test.ts`, `Kernmodell.test.ts`.
+- Rechenkerne: `Zerfall.ts` (Würfel, Kurve), `Zaehlen.ts` (Zählrate), `Kern.ts` (Kugeln, Zerfälle, Szenen), `Zufall.ts` (Zufall je Seed, mischt den Seed). Anzeige und Prüfung rechnen mit demselben Code.
+- Jede Auswahlgruppe hat einen Namen je Komponente (`useId`), sonst stören sich mehrere Aufgaben auf einer Seite.
 - Jede Komponente bleibt unter 20 kB gzip.
 
 ## Sources
