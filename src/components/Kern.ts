@@ -264,8 +264,8 @@ export function szene(vorgang: Vorgang, t: number): Szene {
           ]
         : ganz.map((k, i) => {
             if (freie.includes(i)) {
-              const richtung = (freie.indexOf(i) / freie.length) * Math.PI * 2 + 0.6;
-              const weg = auseinander * 110;
+              const richtung = [Math.PI + 0.25, -0.1, 0.55][freie.indexOf(i) % 3] as number;
+              const weg = auseinander * 100;
               return {
                 x: m.x + wackeln + k.x + Math.cos(richtung) * weg,
                 y: m.y + k.y + Math.sin(richtung) * weg,

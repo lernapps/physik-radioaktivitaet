@@ -42,7 +42,7 @@ const spitze = computed(() => punkt(zeigerWinkel(props.wert, props.bereich), R -
 
 <template>
   <figure class="zeiger">
-    <svg viewBox="0 0 200 128" role="img" :aria-label="beschreibung">
+    <svg viewBox="0 0 200 144" role="img" :aria-label="beschreibung">
       <path :d="`M ${CX - R} ${CY} A ${R} ${R} 0 0 1 ${CX + R} ${CY}`" class="bogen" />
       <g v-for="m in marken" :key="m.grad">
         <line :x1="m.aussen.x" :y1="m.aussen.y" :x2="m.innen.x" :y2="m.innen.y" :class="m.gross ? 'gross' : 'klein'" />
@@ -50,7 +50,7 @@ const spitze = computed(() => punkt(zeigerWinkel(props.wert, props.bereich), R -
       </g>
       <line :x1="CX" :y1="CY" :x2="spitze.x" :y2="spitze.y" class="nadel" />
       <circle :cx="CX" :cy="CY" r="5" class="nabe" />
-      <text :x="CX" :y="CY + 20" text-anchor="middle" class="titel">{{ titel }}</text>
+      <text :x="CX" :y="CY + 36" text-anchor="middle" class="titel">{{ titel }}</text>
     </svg>
   </figure>
 </template>

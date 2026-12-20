@@ -77,8 +77,8 @@ const zeit = (v: number) => String(Math.round(v * 10) / 10).replace(".", ",");
       <text
         v-if="kurve.letzterWert && letzter"
         class="skala fett"
-        :x="px(letzter.x) + 6"
-        :y="py(letzter.y) - 7"
+        :x="px(letzter.x) + 9"
+        :y="py(letzter.y) + 5"
         text-anchor="start"
       >
         {{ wert(letzter.y) }}
