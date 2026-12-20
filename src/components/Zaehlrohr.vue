@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Zählrohr: ein virtueller Versuch mit Quelle, Abschirmung und Abstand. Ein Zeigerinstrument zeigt die Zählrate in
-// Impulsen je Sekunde (gemittelt über etwa 3 s, der Zeiger braucht Zeit), ein Streifen zeigt jeden Impuls der letzten
+// Impulsen je Sekunde (gemittelt über etwa 5 s, der Zeiger braucht Zeit), ein Streifen zeigt jeden Impuls der letzten
 // 10 s an der Stelle, an der er kam. Die Impulse kommen zufällig, in Echtzeit nach der Uhr. Unter
 // `prefers-reduced-motion` steht ein Standbild mit dem Mittelwert. Die Rechnung steht in Zaehlen.ts.
 //
@@ -167,7 +167,7 @@ const schirmBreite = (s: Schirm) => ({ ohne: 0, papier: 2, alu: 6, blei1: 10, bl
       titel="Impulse je Sekunde"
       :beschreibung="`Zählratenmesser, Endausschlag ${bereich} Impulse je Sekunde. ${anschlag ? 'Der Zeiger steht am Anschlag.' : ''}`"
     />
-    <p v-if="anschlag" class="hinweis" aria-live="polite">Der Zeiger steht am Anschlag: Der Bereich ist zu klein.</p>
+    <p v-if="anschlag" class="hinweis" aria-live="polite">Der Zeiger steht am Anschlag.</p>
 
     <svg
       :viewBox="`0 0 ${BREITE} 44`"
@@ -180,7 +180,7 @@ const schirmBreite = (s: Schirm) => ({ ohne: 0, papier: 2, alu: 6, blei1: 10, bl
       <text x="2" y="42" class="skala">vor 10 s</text>
       <text :x="BREITE - 2" y="42" text-anchor="end" class="skala">jetzt</text>
     </svg>
-    <p class="hinweis">Jeder Strich ist ein Impuls. Der Zeiger mittelt über etwa 3 Sekunden und braucht darum Zeit.</p>
+    <p class="hinweis">Jeder Strich ist ein Impuls. Der Zeiger mittelt über etwa 5 Sekunden und braucht darum Zeit.</p>
 
     <div class="stell">
       <fieldset v-if="st('quelle') && quellen.length > 1">

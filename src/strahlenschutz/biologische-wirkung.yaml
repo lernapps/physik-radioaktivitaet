@@ -152,12 +152,12 @@ blocks:
             text: |
               Inas Notiz: „Bei doppeltem Abstand erwarte ich die halbe Dosisleistung, bei dreifachem ein Drittel. Das Gerät zeigt zu wenig an.“
         options:
-          - text: "Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel."
-            correct: true
-            info: "36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel."
           - text: Bei dreifachem Abstand müssten es 12 µSv/h sein, die Messung ist also zu niedrig.
             correct: false
             info: Das wäre die Regel „je Meter gleich viel weniger“. Die Strahlung verteilt sich aber auf eine Kugelfläche.
+          - text: "Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel."
+            correct: true
+            info: "36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel."
           - text: Die Messwerte stimmen nur für Alphastrahlung, denn sie nimmt mit dem Abstand schneller ab.
             correct: false
             info: Die Regel gilt für jede kleine Quelle, die nach allen Seiten strahlt.

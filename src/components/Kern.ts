@@ -195,8 +195,8 @@ export function szene(vorgang: Vorgang, t: number): Szene {
         t < 0.25
           ? `Vorher: Der Kern hat ${GROSS.p} Protonen und ${GROSS.n} Neutronen. Zwei Protonen und zwei Neutronen am Rand halten nicht mehr zusammen.`
           : t < 1
-            ? "Das Alpha-Teilchen, zwei Protonen und zwei Neutronen zusammen, verlässt den Kern."
-            : `Nachher: Der Kern hat ${GROSS.p - 2} Protonen und ${GROSS.n - 2} Neutronen. Das Alpha-Teilchen fliegt weg.`,
+            ? "Ein Paket aus zwei Protonen und zwei Neutronen verlässt den Kern. Es heißt Alpha-Teilchen."
+            : `Nachher: Der Kern hat ${GROSS.p - 2} Protonen und ${GROSS.n - 2} Neutronen. Das Alpha-Teilchen, ein Paket aus zwei Protonen und zwei Neutronen, fliegt weg.`,
     };
   }
   if (vorgang === "beta") {

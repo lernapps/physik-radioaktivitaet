@@ -158,10 +158,12 @@ const kurve = computed<KurveDaten>(() => {
 const haelfteZeit = computed(() => ersteZeitUnter(v.value.uebrig.slice(0, k.value + 1), anzahl.value / 2));
 
 const status = computed(() => {
-  if (k.value === 0 && !laeuft.value) return `${anzahl.value} Würfel liegen bereit. Es ist noch nicht geworfen.`;
-  const zerfallen = k.value === 0 ? 0 : (v.value.uebrig[k.value - 1] as number) - (v.value.uebrig[k.value] as number);
-  const satz = `Nach ${k.value} Würfen sind ${uebrigJetzt.value} Würfel übrig. Im letzten Wurf sind ${zerfallen} zerfallen.`;
-  return satz;
+  if (laeuft.value) return `Wurf ${k.value + 1} läuft.`;
+  if (k.value === 0) return `${anzahl.value} Würfel liegen bereit. Es ist noch nicht geworfen.`;
+  const zerfallen = (v.value.uebrig[k.value - 1] as number) - (v.value.uebrig[k.value] as number);
+  const wurf = k.value === 1 ? "1 Wurf" : `${k.value} Würfen`;
+  const zerfall = zerfallen === 1 ? "ist 1 Würfel" : `sind ${zerfallen} Würfel`;
+  return `Nach ${wurf} sind ${uebrigJetzt.value} Würfel übrig. Im letzten Wurf ${zerfall} zerfallen.`;
 });
 const haelfteText = computed(() => {
   if (!zg("halbwertszeit")) return "";
@@ -217,6 +219,7 @@ const wurfText = computed(() =>
     </svg>
 
     <p class="status" aria-live="polite">{{ status }}</p>
+    <p v-if="haelfteText" class="halb">{{ haelfteText }}</p>
 
     <div class="knoepfe">
       <button type="button" :disabled="laeuft || fertigGanz" @click="werfen">{{ wurfText }}</button>
@@ -227,7 +230,6 @@ const wurfText = computed(() =>
     </div>
 
     <Kurve :kurve="kurve" :beschreibung="`Übrige Würfel nach ${k} Würfen: ${uebrigJetzt}`" />
-    <p v-if="haelfteText" class="halb">{{ haelfteText }}</p>
   </div>
 </template>
 

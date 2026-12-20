@@ -200,8 +200,8 @@ Muster nach lernapps/physik-bewegung-kraft. Jede Seite: Abschnitte `einstieg` (e
       Creator: Auftrag des Owners (work item #373): selbständig; das Muster der Musterseite gilt als bestätigt; Laientest der ersten Seiten folgt in der Runde über die ganze App
 - [x] Components Zaehlrohr and ZaehlrohrAufgabe with chapter 2 pages (aktivitaet-zaehlrate, strahlungsarten, absorption) and recap
 - [x] Components Kernmodell and KernAufgabe with chapter 1 pages and recap
-- [ ] Chapter 3 pages halbwertszeit and halbwertszeit-rechnen
-- [ ] Chapters 4 and 5 pages with verdicts (open-task) and recap energieumwandlung
+- [x] Chapter 3 pages halbwertszeit and halbwertszeit-rechnen
+- [x] Chapters 4 and 5 pages with verdicts (open-task) and recap energieumwandlung
 - [ ] Learner check, subject check, fixes, report .vibe/laientest.md
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

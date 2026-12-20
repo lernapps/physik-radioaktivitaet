@@ -67,6 +67,6 @@ test("Impulse sind je Seed fest und folgen im Mittel der Rate", () => {
   expect(poisson(zufall(1), 0)).toBe(0);
 });
 
-test("Echtzeit: der Zeiger mittelt 3 s, ein Fenster dauert 0,1 s", () => {
-  expect(FENSTER * MITTEL_FENSTER).toBeCloseTo(3, 9);
+test("Echtzeit: der Zeiger mittelt 5 s, ein Fenster dauert 0,1 s", () => {
+  expect(FENSTER * MITTEL_FENSTER).toBeCloseTo(5, 9);
 });

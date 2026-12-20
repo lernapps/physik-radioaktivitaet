@@ -92,8 +92,8 @@ export function poisson(next: () => number, mittel: number): number {
 
 /** Ein Zeitfenster der Messung: so lang ist es in s. */
 export const FENSTER = 0.1;
-/** Wie viele Fenster der Zählratenmesser mittelt: 3 s. */
-export const MITTEL_FENSTER = 30;
+/** Wie viele Fenster der Zählratenmesser mittelt: 5 s. */
+export const MITTEL_FENSTER = 50;
 
 /** Die Impulse im Fenster `nr` bei der Rate `rate`: je Seed und Nummer fest. */
 export function impulse(seed: number, nr: number, rate: number): number {

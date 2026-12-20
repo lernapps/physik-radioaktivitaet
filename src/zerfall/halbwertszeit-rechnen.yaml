@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist. Du weißt schon: Nach jeder Halbwertszeit halbiert sich der Rest.
 
-          Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Halbiere die Zahl der Zeile darüber. Wie weit müsstest du die Tabelle fortsetzen, bis weniger als 10 Bq übrig sind?
+          Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
       - type: table
         caption: Eine Probe Iod-131, Halbwertszeit 8 Tage
         header: ["Zeit", "Halbierungen", "Aktivität"]
@@ -29,7 +29,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die Rechnung hat zwei Schritte. Erstens: Wie oft passt die Halbwertszeit in die Zeit? Das ist die Zahl $n$ der Halbierungen. Zweitens: Halbiere den Startwert $n$-mal.
+          Die Rechnung hat zwei Schritte. Erstens: Wie oft passt die Halbwertszeit in die Zeit? Das ist die Zahl $n$ der Halbierungen. Zweitens: Halbiere den Startwert $n$-mal. Dabei ist $t$ die Zeit, $T_{1/2}$ die Halbwertszeit, $N_0$ der Startwert und $N$ der Rest.
       - type: formula
         formula: 'n = \frac{t}{T_{1/2}}'
       - type: formula
@@ -39,7 +39,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Eine Probe Technetium-99m hat die Aktivität 640 Bq. Die Halbwertszeit ist 6 Stunden. Nach 18 Stunden sind es $n = 18 : 6 = 3$ Halbierungen. Die Aktivität ist $\frac{640}{2^3} = \frac{640}{8} = 80$ Bq.
+              Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
       - type: text
         text: |
           Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn $2^{10} = 1024$. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
@@ -98,10 +98,7 @@ blocks:
         id: mias-rechnung
         text: "Mia rechnet: Die Aktivität einer Probe ist 640 Bq, die Halbwertszeit 8 Tage. Nach 24 Tagen sind es 24 : 8 = 3, also 640 : 3 Bq. Was ist falsch?"
         options:
-          - text: Drei Halbwertszeiten heißen dreimal halbieren, nicht durch 3 teilen.
-            correct: true
-            info: Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
-          - text: Sie hätte durch die 24 Tage teilen müssen, nicht durch 3.
+          - text: Sie hätte die 640 durch die 24 Tage teilen müssen, nicht durch 3.
             correct: false
             info: Die 24 Tage sind die Zeit, kein Teiler der Aktivität. Gezählt wird, wie oft die 8 Tage hineinpassen.
           - text: Sie hätte 640 mit 3 malnehmen müssen, weil die Zeit wächst.
@@ -110,6 +107,9 @@ blocks:
           - text: Die 24 Tage hätte sie zuerst in Stunden umrechnen müssen.
             correct: false
             info: Es genügt, dass die Halbwertszeit und die Zeit in derselben Einheit stehen. Beide sind in Tagen.
+          - text: Es muss dreimal halbiert werden, statt durch 3 zu teilen.
+            correct: true
+            info: Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
         explanation: Nach n Halbwertszeiten wird n-mal halbiert, also durch 2 hoch n geteilt.
       - type: number
         id: unter-ein-prozent

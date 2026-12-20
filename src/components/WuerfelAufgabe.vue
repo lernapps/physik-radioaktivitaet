@@ -120,7 +120,7 @@ const einheit = computed(() => (task.value.einheit ? task.value.einheit : ""));
       </label>
     </fieldset>
     <label v-else class="zahl">
-      <span>Deine Antwort{{ einheit ? ` in ${einheit}` : "" }}</span>
+      <span>Deine Antwort{{ einheit ? ` (Einheit: ${einheit})` : "" }}</span>
       <input type="text" inputmode="decimal" autocomplete="off" :value="text" @input="eingabe" />
     </label>
   </div>

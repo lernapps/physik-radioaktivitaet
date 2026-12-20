@@ -16,8 +16,8 @@ const props = defineProps<{
 }>();
 
 const CX = 100;
-const CY = 104;
-const R = 86;
+const CY = 102;
+const R = 70;
 const punkt = (grad: number, radius: number) => {
   const w = (grad * Math.PI) / 180;
   return { x: CX - radius * Math.cos(w), y: CY - radius * Math.sin(w) };
@@ -31,26 +31,34 @@ const marken = computed(() => {
     const gross = i % proGross === 0;
     const mittel = !gross && proGross % 2 === 0 && i % (proGross / 2) === 0;
     const aussen = punkt(grad, R);
-    const innen = punkt(grad, R - (gross ? 14 : mittel ? 10 : 6));
-    const text = gross ? punkt(grad, R - 28) : undefined;
+    const innen = punkt(grad, R - (gross ? 12 : mittel ? 9 : 6));
+    const text = gross ? punkt(grad, R + 16) : undefined;
     const zahl = String(Math.round(i * s.klein * 100) / 100).replace(".", ",");
     return { grad, gross, aussen, innen, text, zahl };
   });
 });
-const spitze = computed(() => punkt(zeigerWinkel(props.wert, props.bereich), R - 8));
+const spitze = computed(() => punkt(zeigerWinkel(props.wert, props.bereich), R - 3));
 </script>
 
 <template>
   <figure class="zeiger">
-    <svg viewBox="0 0 200 144" role="img" :aria-label="beschreibung">
+    <svg viewBox="0 0 200 146" role="img" :aria-label="beschreibung">
       <path :d="`M ${CX - R} ${CY} A ${R} ${R} 0 0 1 ${CX + R} ${CY}`" class="bogen" />
       <g v-for="m in marken" :key="m.grad">
         <line :x1="m.aussen.x" :y1="m.aussen.y" :x2="m.innen.x" :y2="m.innen.y" :class="m.gross ? 'gross' : 'klein'" />
-        <text v-if="m.text" :x="m.text.x" :y="m.text.y + 5" text-anchor="middle" class="zahl">{{ m.zahl }}</text>
+        <text
+          v-if="m.text"
+          :x="m.grad === 0 ? 3 : m.grad === 180 ? 197 : m.text.x"
+          :y="m.text.y + 5"
+          :text-anchor="m.grad === 0 ? 'start' : m.grad === 180 ? 'end' : 'middle'"
+          class="zahl"
+        >
+          {{ m.zahl }}
+        </text>
       </g>
       <line :x1="CX" :y1="CY" :x2="spitze.x" :y2="spitze.y" class="nadel" />
       <circle :cx="CX" :cy="CY" r="5" class="nabe" />
-      <text :x="CX" :y="CY + 36" text-anchor="middle" class="titel">{{ titel }}</text>
+      <text :x="CX" :y="CY + 38" text-anchor="middle" class="titel">{{ titel }}</text>
     </svg>
   </figure>
 </template>

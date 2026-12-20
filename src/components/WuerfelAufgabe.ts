@@ -53,7 +53,7 @@ function prognose(seed: number): Task {
   const n0 = wahl(next, [100, 120, 150, 200, 240]);
   const seiten = wahl(next, [3, 4, 5]);
   const t = halbwertszeit(seiten);
-  const k = Math.max(2, Math.round(t * (0.6 + 0.8 * next())));
+  const k = Math.max(3, Math.round(t * (0.9 + 0.9 * next())));
   const v = versuch(seed * 7919 + 13, n0, seiten, k);
   const rest = v.uebrig[k] as number;
   const davor = v.uebrig[k - 1] as number;
@@ -61,7 +61,7 @@ function prognose(seed: number): Task {
     art: "prognose",
     kurven: [
       kurve({
-        name: `${n0} Würfel mit ${seiten} Seiten; zerfallen ist, wer die ${seiten} würfelt`,
+        name: `${n0} Würfel zerfallen Wurf für Wurf, die Zahl ihrer Seiten ist unbekannt`,
         punkte: v.uebrig.map((y, x) => ({ x, y })),
         gezaehlt: true,
         xMax: k + VORAUS,
@@ -243,7 +243,7 @@ export function check(task: Task, answer: Answer): boolean {
   if (typeof task.richtig === "string") return answer === task.richtig;
   if (typeof answer !== "number" || !Number.isFinite(answer)) return false;
   if (task.art === "ablesen") return Math.abs(answer - task.richtig) <= 0.35;
-  return nahe(answer, task.richtig, 0.08, 1.5);
+  return nahe(answer, task.richtig, 0.12, 2);
 }
 
 export const solution = (task: Task): Answer => task.richtig;
@@ -289,7 +289,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         : "Such zuerst den Startwert an der senkrechten Achse und halbiere ihn. Lies dann an der Kurve ab, nach welcher Zeit dieser halbe Wert erreicht ist.";
     case "vergleich":
       if (answer === "gleich")
-        return "Die Halbwertszeiten sind nicht gleich. Halbiere für jede Probe ihren eigenen Startwert und lies ab, wie lange das dauert.";
+        return "Prüfe es für jede Probe einzeln: Halbiere ihren eigenen Startwert und lies ab, wie lange das dauert.";
       return falsch
         ? "Du hast nach der Steilheit der Kurve entschieden. Eine größere Probe fällt am Anfang steiler, auch bei gleicher Halbwertszeit. Entscheidend ist, wie lange die Halbierung dauert."
         : "Halbiere für jede Probe ihren eigenen Startwert und lies ab, wie lange das dauert. Dann vergleiche die beiden Zeiten.";
@@ -302,7 +302,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 
 const KURZ: Record<Art, (d: Task["daten"]) => string> = {
   prognose: (d) =>
-    `${String(d["n0"])} Würfel mit ${String(d["seiten"])} Seiten, nach ${String(d["k"])} Würfen sind ${String(d["rest"])} übrig. Gesucht: die Zahl nach ${VORAUS} weiteren Würfen.`,
+    `${String(d["n0"])} Würfel, nach ${String(d["k"])} Würfen sind ${String(d["rest"])} übrig. Gesucht: die Zahl nach ${VORAUS} weiteren Würfen.`,
   ablesen: (d) => `Eine Probe mit dem Startwert ${String(d["n0"])} Kernen; die Zeit steht in ${String(d["einheit"])}.`,
   vergleich: (d) =>
     `Probe A startet bei ${String(d["nA"])} Kernen, Probe B bei ${String(d["nB"])}; die Zeit steht in ${String(d["einheit"])}.`,

@@ -26,7 +26,7 @@ const basis: Kurve = {
 test("die Kurve zeigt Skala, Achsentexte und Beschreibung", async () => {
   const html = await render(basis);
   expect(html).toContain("<svg");
-  expect(html).toContain("Zeit in Tage");
+  expect(html).toContain("Zeit (Tage)");
   expect(html).toContain("Kerne");
   expect(html).toContain('aria-label="Eine Kurve"');
   expect(html).not.toContain('class="hilfe"');

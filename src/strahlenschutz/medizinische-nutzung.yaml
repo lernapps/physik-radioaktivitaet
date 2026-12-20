@@ -81,15 +81,15 @@ blocks:
           - text: Beide, denn die Strahlung bleibt nach jeder Untersuchung im Körper zurück.
             correct: false
             info: Röntgenstrahlung gibt es nur, solange die Röhre läuft.
-          - text: Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn.
-            correct: true
-            info: 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
           - text: Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen.
             correct: false
             info: Technetium-99m braucht etwa 6 Stunden, um auf die Hälfte zu sinken.
           - text: Nur Anna, denn Röntgenstrahlen wirken im Körper noch lange nach der Aufnahme nach.
             correct: false
             info: Nach dem Ausschalten der Röhre bleibt nichts im Körper zurück.
+          - text: Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn.
+            correct: true
+            info: 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
         explanation: Röntgenstrahlung gibt es nur bei laufender Röhre. Ein radioaktiver Stoff strahlt, bis er zerfallen ist.
       - type: single-choice
         id: nuklid-waehlen

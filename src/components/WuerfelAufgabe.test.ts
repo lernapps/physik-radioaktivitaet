@@ -89,7 +89,7 @@ test("prognose: in jedem Wurf bleibt derselbe Anteil, drei Würfe weiter", () =>
   const t = generate(4, props("prognose"));
   const s = Number(t.daten["seiten"]);
   expect(t.richtig).toBeCloseTo(Number(t.daten["rest"]) * ((s - 1) / s) ** 3, 9);
-  expect(check(t, (t.richtig as number) + 1.4)).toBe(true);
+  expect(check(t, (t.richtig as number) + 1.8)).toBe(true);
   // der Löser „jedes Mal so viele wie zuletzt“ liegt bei kleinen Würfeln deutlich daneben
   expect(check(t, naiv(t))).toBe(false);
 });

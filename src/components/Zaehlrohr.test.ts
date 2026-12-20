@@ -40,7 +40,7 @@ test("der Zeiger zeigt am Anfang den Mittelwert: Zählrate der Probe und Nullrat
   const html = await render({ name: "Messung", quellen: ["keine"], bereich: 3 });
   // ohne Quelle liegt der Mittelwert bei der Nullrate und der Zeiger nicht am Anschlag
   expect(zaehlrate("keine", "ohne", 4)).toBeLessThan(1);
-  expect(html).not.toContain("Anschlag: Der Bereich");
+  expect(html).not.toContain("Der Zeiger steht am Anschlag");
 });
 
 test("Echtzeit: das Fenster kommt von der Uhr, 0,1 s je Fenster", async () => {

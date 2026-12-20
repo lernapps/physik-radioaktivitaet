@@ -67,15 +67,15 @@ blocks:
         id: warum-heiss
         text: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?
         options:
-          - text: Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern.
-            correct: true
-            info: Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
           - text: Die Neutronen schmelzen erst bei sehr hoher Temperatur.
             correct: false
             info: Neutronen schmelzen nicht. Es geht um die Abstoßung der positiven Kerne.
           - text: Helium kann nur bei sehr hoher Temperatur entstehen.
             correct: false
             info: Helium ist stabil, aber der Weg dahin braucht erst die Annäherung der Kerne.
+          - text: Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern.
+            correct: true
+            info: Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
           - text: Die Hüllen der Atome müssen erst verdampfen, damit Strahlung entweichen kann.
             correct: false
             info: Es geht um die Kerne, nicht um die Hülle. Die Hüllen sind bei diesen Temperaturen längst abgetrennt.
@@ -84,18 +84,18 @@ blocks:
         id: spaltung-oder-fusion
         text: Welche Aussagen gelten für die Kernfusion, nicht für die Kernspaltung? Wähle alle richtigen.
         options:
-          - text: Leichte Kerne verschmelzen.
-            correct: true
-            info: Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
-          - text: Es gibt keine Kettenreaktion.
-            correct: true
-            info: Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
           - text: Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen.
             correct: false
             info: Das ist die Spaltung.
           - text: Es entstehen radioaktive Spaltprodukte mit langen Halbwertszeiten.
             correct: false
             info: Spaltprodukte gehören zur Spaltung.
+          - text: Leichte Kerne verschmelzen.
+            correct: true
+            info: Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
+          - text: Es gibt keine Kettenreaktion.
+            correct: true
+            info: Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
         explanation: Fusion verschmilzt leichte Kerne und hat keine Kettenreaktion. Spaltung teilt schwere Kerne.
       - type: true-false
         id: fusion-strom

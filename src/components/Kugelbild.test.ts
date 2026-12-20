@@ -19,11 +19,17 @@ test("Protonen sind gefüllt mit Pluszeichen, Neutronen offen, Elektronen kleine
   expect(html).toContain('aria-label="Atom"');
 });
 
-test("die Legende steht nur auf Verlangen", async () => {
-  const mit = await render({ kugeln: [], breite: 100, hoehe: 100, beschreibung: "x", legende: true });
-  expect(mit).toContain("Elektron");
-  const ohne = await render({ kugeln: [], breite: 100, hoehe: 100, beschreibung: "x" });
-  expect(ohne).not.toContain("Elektron");
+test("die Legende steht nur auf Verlangen und nennt nur, was im Bild vorkommt", async () => {
+  const kugeln = [
+    { x: 5, y: 5, art: "p" as const },
+    { x: 20, y: 5, art: "n" as const },
+  ];
+  const mit = await render({ kugeln, breite: 100, hoehe: 100, beschreibung: "x", legende: true });
+  expect(mit).toContain("Proton");
+  expect(mit).toContain("Neutron");
+  expect(mit).not.toContain("Elektron");
+  const ohne = await render({ kugeln, breite: 100, hoehe: 100, beschreibung: "x" });
+  expect(ohne).not.toContain("Neutron<");
 });
 
 test("ein angeregter Kern hat einen gestrichelten dicken Rahmen, eine Welle erscheint als Linie", async () => {

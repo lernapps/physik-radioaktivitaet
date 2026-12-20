@@ -99,7 +99,7 @@ const beschreibung = computed(
       </label>
     </fieldset>
     <label v-else class="zahl">
-      <span>Deine Antwort in {{ task.einheit }}</span>
+      <span>Deine Antwort (Einheit: {{ task.einheit }})</span>
       <input type="text" inputmode="numeric" autocomplete="off" :value="text" @input="eingabe" />
     </label>
   </div>

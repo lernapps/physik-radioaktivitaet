@@ -39,7 +39,7 @@ blocks:
         explanation: Die Zeit, in der von vielen gleichen Kernen die Hälfte zerfällt, kurz T½. In dieser Zeit sinkt auch die Aktivität der Probe auf die Hälfte.
       - type: text
         text: |
-          Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel übrig, nach drei ein Achtel. Null erreicht die Kurve nie, wie beim Würfeln: Ein Rest bleibt.
+          Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel übrig, nach drei ein Achtel. Bei sehr vielen Kernen erreicht die Kurve nie ganz null: Ein Rest bleibt.
 
           So liest du die Halbwertszeit ab: Suche auf der senkrechten Achse die Hälfte des **Startwerts**. Das ist nicht immer die Zahl 50. Geh waagerecht zur Kurve und von dort senkrecht nach unten zur Zeitachse.
       - type: table
@@ -59,9 +59,9 @@ blocks:
           - ["Uran-238 (Gestein)", "etwa 4,5 Milliarden Jahre"]
       - type: text
         text: |
-          Quellen: BBC Bitesize „Half-lives of isotopes“, Radiation Emergency Medical Management (US-Gesundheitsministerium), Triton College „Half-Lives for Several Radioactive Isotopes“. Die Quellen weichen um etwa ein halbes Prozent ab.
-
           Bei gleich vielen Kernen gilt: Je kürzer die Halbwertszeit, desto mehr Kerne zerfallen je Sekunde. Der Stoff strahlt stark, aber nur kurz.
+
+          Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Das „m“ bei Technetium-99m heißt: Der Kern hat zu viel Energie und gibt sie als Gammastrahlung ab. Quellen der Werte: BBC Bitesize, US-Gesundheitsministerium (REMM), Triton College; sie weichen um etwa ein halbes Prozent ab.
       - type: note
         title: Merke
         blocks:
@@ -87,7 +87,7 @@ blocks:
             - { answer: 9.5, seed: 4 }
       - type: number
         id: nach-zwei-halbwertszeiten
-        text: Von einer Probe ist nach einer Halbwertszeit noch die Hälfte der Kerne da. Wie viel Prozent der Kerne sind nach der zweiten Halbwertszeit noch da?
+        text: Eine Probe hat eine bestimmte Halbwertszeit. Wie viel Prozent der Kerne sind nach der zweiten Halbwertszeit noch da?
         answer: 25
         tolerance: 0
         unit: "%"
@@ -119,12 +119,12 @@ blocks:
           - text: Die von 100 g ist länger, weil mehr Kerne zerfallen müssen.
             correct: false
             info: Mehr Kerne brauchen für die Hälfte nicht länger.
-          - text: Die von 100 g ist kürzer, weil viele Kerne zugleich zerfallen.
-            correct: false
-            info: Viele Kerne ändern die Zeit bis zur Hälfte nicht. Sie hängt nur vom Stoff ab.
           - text: Beide sind gleich, weil nur der Stoff sie bestimmt.
             correct: true
             info: Bei 1 g und bei 100 g ist die Hälfte nach etwa 8 Tagen zerfallen, wie bei 50 und 100 Würfeln.
+          - text: Die von 100 g ist kürzer, weil viele Kerne zugleich zerfallen.
+            correct: false
+            info: Viele Kerne ändern die Zeit bis zur Hälfte nicht. Sie hängt nur vom Stoff ab.
           - text: Die von 1 g ist kürzer, weil eine kleine Probe schneller zerfällt.
             correct: false
             info: Eine kleine Probe hat dieselbe Halbwertszeit. Die Hälfte von wenig ist nur weniger.
@@ -159,16 +159,16 @@ blocks:
               - ["Technetium-99m", "etwa 6 Stunden"]
               - ["Cäsium-137", "etwa 30 Jahre"]
         options:
-          - text: Cäsium-137, denn es strahlt viele Jahre lang weiter.
+          - text: Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten.
             correct: false
             info: Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
-          - text: Beide gleich, denn sie haben gleich viele Kerne.
+          - text: Beide gleich stark, denn beide Proben haben gleich viele Kerne.
             correct: false
             info: Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.
-          - text: Technetium-99m, denn bei kurzer Halbwertszeit zerfallen mehr Kerne je Sekunde.
+          - text: Technetium-99m, denn es zerfällt schneller und hat mehr Zerfälle.
             correct: true
             info: Die Hälfte ist schon nach Stunden zerfallen. Darum sind es je Sekunde viel mehr Zerfälle.
-          - text: Das lässt sich ohne die Zahl der Kerne nicht sagen.
+          - text: Das hängt davon ab, wie alt die beiden Proben jeweils sind.
             correct: false
             info: Die Zahl der Kerne ist gleich. Dann entscheidet die Halbwertszeit.
         explanation: Bei gleich vielen Kernen strahlt der Stoff mit der kürzeren Halbwertszeit stärker, aber kürzer.

@@ -12,9 +12,6 @@ blocks:
   - type: self-test
     question: Welche dieser Strahlungen hat die kürzeste Wellenlänge?
     options:
-      - text: Röntgenstrahlung
-        correct: true
-        info: Röntgenstrahlung hat von diesen Strahlungen die kürzeste Wellenlänge und die meiste Energie.
       - text: Sichtbares Licht
         correct: false
         info: Sichtbares Licht hat eine längere Wellenlänge als Röntgenstrahlung.
@@ -24,5 +21,8 @@ blocks:
       - text: Mobilfunk
         correct: false
         info: Mobilfunkwellen haben von diesen Strahlungen die längste Wellenlänge.
+      - text: Röntgenstrahlung
+        correct: true
+        info: Röntgenstrahlung hat von diesen Strahlungen die kürzeste Wellenlänge und die meiste Energie.
     right: Richtig. Kurze Wellenlänge heißt viel Energie. Das ist der Schlüssel zur ionisierenden Strahlung.
     wrong: Lies das Spektrum noch einmal nach, die Ordnung nach der Wellenlänge ist wichtig.

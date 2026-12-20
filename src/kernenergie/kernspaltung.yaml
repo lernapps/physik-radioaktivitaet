@@ -82,12 +82,12 @@ blocks:
         id: dauerbetrieb
         text: "Jonas sagt: Ein Reaktor liefert nur Strom, wenn jede Spaltung mehr als eine weitere auslöst, sonst läuft nichts. Was stimmt?"
         options:
-          - text: Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus.
-            correct: true
-            info: Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
           - text: Jonas hat recht, nur dann bleibt die Kettenreaktion am Laufen.
             correct: false
             info: Bei mehr als einer Folgespaltung wächst die Reaktion von Generation zu Generation. Das wäre nicht mehr steuerbar.
+          - text: Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus.
+            correct: true
+            info: Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
           - text: Es genügt, wenn jede zweite Spaltung eine weitere auslöst.
             correct: false
             info: Dann sinkt die Zahl der Spaltungen mit jeder Generation, und die Reaktion läuft aus.
@@ -108,15 +108,15 @@ blocks:
         id: regelstaebe
         text: Im Reaktor wird die Leistung zu hoch. Wie senkt man sie?
         options:
-          - text: Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf.
-            correct: true
-            info: Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
           - text: Man zieht die Regelstäbe heraus, dann kühlt es ab.
             correct: false
             info: Ohne Regelstäbe bleiben mehr Neutronen übrig, die Leistung steigt.
           - text: Man bremst die Neutronen stärker, damit sie sich nicht mehr treffen.
             correct: false
             info: Langsame Neutronen spalten Uran-235 besser. Das Bremsen erhöht die Spaltungen.
+          - text: Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf.
+            correct: true
+            info: Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
           - text: Man wartet, die Kettenreaktion hört von selbst auf.
             correct: false
             info: Eine Kettenreaktion mit Folgespaltungen hört nicht von selbst auf. Man muss die Neutronen aufnehmen.

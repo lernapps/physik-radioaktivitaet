@@ -61,7 +61,7 @@ const zeit = (v: number) => String(Math.round(v * 10) / 10).replace(".", ",");
         {{ zeit(x) }}
       </text>
       <text class="achsentext" :x="L" :y="14" text-anchor="start">{{ kurve.yEinheit }}</text>
-      <text class="achsentext" :x="B - R" :y="H - 8" text-anchor="end">Zeit in {{ kurve.xEinheit }}</text>
+      <text class="achsentext" :x="B - R" :y="H - 8" text-anchor="end">Zeit ({{ kurve.xEinheit }})</text>
 
       <!-- Hilfslinie, zum Beispiel die Hälfte -->
       <g v-if="kurve.linieY !== undefined">
@@ -77,9 +77,9 @@ const zeit = (v: number) => String(Math.round(v * 10) / 10).replace(".", ",");
       <text
         v-if="kurve.letzterWert && letzter"
         class="skala fett"
-        :x="px(letzter.x) + 9"
-        :y="py(letzter.y) + 5"
-        text-anchor="start"
+        :x="px(letzter.x) + (px(letzter.x) > B - 50 ? -9 : 9)"
+        :y="py(letzter.y) + (px(letzter.x) > B - 50 ? -9 : 5)"
+        :text-anchor="px(letzter.x) > B - 50 ? 'end' : 'start'"
       >
         {{ wert(letzter.y) }}
       </text>
@@ -98,7 +98,12 @@ const zeit = (v: number) => String(Math.round(v * 10) / 10).replace(".", ",");
           :y1="py(kurve.kreuz.y) + 6"
           :y2="py(kurve.kreuz.y) - 6"
         />
-        <text class="skala fett" :x="px(kurve.kreuz.x) + 10" :y="py(kurve.kreuz.y) - 8" text-anchor="start">
+        <text
+          class="skala fett"
+          :x="px(kurve.kreuz.x) + (px(kurve.kreuz.x) > B - 60 ? -10 : 10)"
+          :y="py(kurve.kreuz.y) - 8"
+          :text-anchor="px(kurve.kreuz.x) > B - 60 ? 'end' : 'start'"
+        >
           {{ kurve.kreuz.name ?? "Lara" }}
         </text>
       </g>

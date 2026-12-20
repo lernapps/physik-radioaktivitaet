@@ -1,11 +1,12 @@
 <script setup lang="ts">
 // Ein Bild aus Kugeln: Proton (gefüllt, mit +), Neutron (offen), Elektron (kleiner Ring mit −). Es ist nur eine
-// Anzeige für Kernmodell und KernAufgabe. Form, Strich und Beschriftung, keine eigenen Farben. Die Rechnung steht in
-// Kern.ts.
+// Anzeige für Kernmodell und KernAufgabe. Form, Strich und Beschriftung, keine eigenen Farben. Die Legende nennt nur,
+// was im Bild vorkommt. Die Rechnung steht in Kern.ts.
+import { computed } from "vue";
 import { KUGEL } from "./Kern.ts";
 import type { Kugel } from "./Kern.ts";
 
-defineProps<{
+const props = defineProps<{
   /** Die Kugeln mit ihrer Lage im Bild. */
   kugeln: Kugel[];
   /** Breite und Höhe des Bildes. */
@@ -22,6 +23,9 @@ defineProps<{
   /** Eine Legende unter dem Bild. */
   legende?: boolean;
 }>();
+
+const legendeArten = computed(() => (["p", "n", "e"] as const).filter((a) => props.kugeln.some((k) => k.art === a)));
+const NAMEN = { p: "Proton", n: "Neutron", e: "Elektron" } as const;
 
 const wellenPfad = (x: number, y: number, laenge: number): string => {
   const teile = Math.max(2, Math.round(laenge / 10));
@@ -56,14 +60,18 @@ const wellenPfad = (x: number, y: number, laenge: number): string => {
       </template>
     </g>
     <g v-if="legende" :transform="`translate(0 ${hoehe + 14})`">
-      <circle cx="14" cy="0" :r="KUGEL" class="proton" />
-      <path d="M 10.4 0 H 17.6 M 14 -3.6 V 3.6" class="plus" />
-      <text x="26" y="4" class="text">Proton</text>
-      <circle cx="104" cy="0" :r="KUGEL" class="neutron" />
-      <text x="116" y="4" class="text">Neutron</text>
-      <circle cx="200" cy="0" r="5.5" class="elektron" />
-      <path d="M 197.4 0 H 202.6" class="minus" />
-      <text x="210" y="4" class="text">Elektron</text>
+      <g v-for="(art, i) in legendeArten" :key="art" :transform="`translate(${14 + i * 96} 0)`">
+        <template v-if="art === 'p'">
+          <circle :r="KUGEL" class="proton" />
+          <path d="M -3.6 0 H 3.6 M 0 -3.6 V 3.6" class="plus" />
+        </template>
+        <circle v-else-if="art === 'n'" :r="KUGEL" class="neutron" />
+        <template v-else>
+          <circle r="5.5" class="elektron" />
+          <path d="M -2.6 0 H 2.6" class="minus" />
+        </template>
+        <text x="14" y="4" class="text">{{ NAMEN[art] }}</text>
+      </g>
     </g>
   </svg>
 </template>

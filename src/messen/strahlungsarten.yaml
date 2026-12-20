@@ -61,7 +61,7 @@ blocks:
           - ["Gamma", "Strahlung ohne Masse und ohne Ladung", "dieselben Teilchen, weniger Energie"]
       - type: text
         text: |
-          Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
+          Der Kern, der nach einem Zerfall übrig bleibt, heißt **Tochterkern**. Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
       - type: note
         title: Merke
         blocks:
@@ -98,15 +98,15 @@ blocks:
         id: gamma-ist
         text: Was ist Gammastrahlung?
         options:
-          - text: Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern.
-            correct: true
-            info: Gammastrahlung ist wie Licht elektromagnetisch, aber energiereicher. Der Kern behält alle Teilchen.
           - text: Ein schneller Strom aus Protonen und Neutronen, aus dem Kern.
             correct: false
             info: Das wäre ein Teilchenstrom mit Masse. Gammastrahlung ist keine Materie.
+          - text: Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern.
+            correct: true
+            info: Gammastrahlung ist wie Licht elektromagnetisch, aber energiereicher. Der Kern behält alle Teilchen.
           - text: Ein Strom von Elektronen, die den Kern verlassen.
             correct: false
-            info: Elektronen aus dem Kern sind die Betastrahlung. Gamma hat keine Ladung und keine Masse.
+            info: Elektronen, die den Kern verlassen, sind Betastrahlung.
           - text: Strahlung, die entsteht, wenn Elektronen der Hülle abgebremst werden.
             correct: false
             info: So entsteht Röntgenstrahlung. Gammastrahlung kommt aus dem Kern.
@@ -115,16 +115,16 @@ blocks:
         id: beta-grenze
         text: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Was zeigt das Modell dabei nicht?
         options:
-          - text: Dass das Elektron erst bei der Umwandlung entsteht und vorher nicht im Kern war.
-            correct: true
-            info: Die Kugeln zeigen nur Vorher und Nachher. Dass dazwischen ein Elektron entsteht, sieht man ihnen nicht an.
-          - text: Dass der Kern ein Neutron verliert, das als Ganzes herausfliegt.
+          - text: Dass der Kern ein ganzes Neutron verliert, das als Teilchen herausfliegt.
             correct: false
             info: Das Neutron fliegt nicht heraus. Es wird im Kern zu einem Proton.
-          - text: Dass der Kern nach dem Zerfall ein Proton weniger hat.
+          - text: Dass der Kern nach dem Zerfall ein Proton weniger und ein Neutron mehr hat.
             correct: false
-            info: "Das Gegenteil stimmt: Er hat ein Proton mehr."
-          - text: Dass die Masse des Kerns dabei um vier Teilchen sinkt.
+            info: "Das Gegenteil stimmt: ein Proton mehr, ein Neutron weniger."
+          - text: Dass das Elektron erst bei der Umwandlung entsteht, nicht vorher im Kern war.
+            correct: true
+            info: Die Kugeln zeigen nur Vorher und Nachher. Dass dazwischen ein Elektron entsteht, sieht man ihnen nicht an.
+          - text: Dass die Zahl der Teilchen im Kern dabei um vier kleiner wird.
             correct: false
             info: Das gilt für Alpha. Beim Betazerfall bleibt die Zahl der Kernteilchen gleich.
         explanation: Das Modell zeigt das Ergebnis des Betazerfalls, nicht den Vorgang.

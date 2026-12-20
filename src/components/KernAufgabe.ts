@@ -131,7 +131,7 @@ function zerfallsartAufgabe(seed: number): Task {
     einheit: "",
     daten: { p: z.p, n: z.n, tp, tn },
     kaesten: [
-      { titel: "Vorher: " + nuklidName(z.p, z.n), p: z.p, n: z.n },
+      { titel: "Vorher", p: z.p, n: z.n },
       { titel: "Nachher", p: tp, n: tn },
     ],
     pfeil: "Zerfall",
@@ -340,8 +340,8 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
       return "Beim Gamma-Zerfall gibt der Kern nur Energie ab. Er verliert keine Teilchen und wandelt keine um.";
     case "zerfallsart":
       return falsch
-        ? "Gamma-Zerfall ändert die Zahlen der Protonen und Neutronen nicht. Vergleiche vorher und nachher: Hat sich etwas geändert?"
-        : "Vergleiche die Protonen und die Neutronen vorher und nachher. Welche Zerfallsart verändert die Zahlen so? Eine Änderung, die keiner Art passt, ist auch möglich.";
+        ? "Dabei ändern sich die Zahlen der Protonen und Neutronen nicht. Vergleiche vorher und nachher: Hat sich etwas geändert?"
+        : "Vergleiche die Protonen und die Neutronen vorher und nachher. Welche Zerfallsart verändert die Zahlen genau so?";
     case "element":
       return answer === task.daten["aehnlich"]
         ? "Du hast Atome mit gleich vielen Kugeln im Kern genommen. Das Element bestimmt aber nur die Zahl der Protonen."
