@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zerfall ist Zufall
+description: "Den Kernzerfall als Zufallsprozess beschreiben: mit Würfeln, die zerfallen."
+competencies: [spontanzerfall]
+scope: |
+  Diese Seite lehrt, dass der Zerfall eines Atomkerns ein Zufallsprozess ist. Die Lernenden würfeln mit 100 Würfeln, die für 100 gleiche Kerne stehen: Wer die höchste Zahl würfelt, zerfällt und wird aussortiert. Sie sehen, dass sich nicht vorhersagen lässt, welcher Würfel zerfällt, dass aber von den übrigen Würfeln in jedem Wurf derselbe Anteil zerfällt, bei einem Sechserwürfel ein Sechstel. Darum wird die Kurve der übrigen Würfel flacher, ohne je abzubrechen. Die Seite nennt, dass ein Kern nicht altert und keine Erinnerung hat: Für einen Kern, der lange nicht zerfallen ist, gilt dieselbe Wahrscheinlichkeit wie für einen neuen. Sie sagt auch, dass die Würfel ein Modell des Zufalls sind, keine Messung, und dass sehr große Proben glattere Kurven haben. Nicht auf dieser Seite: die Halbwertszeit (nächste Seite) und die Strahlungsarten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Würfeln
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du erklären, warum man den Zerfall eines einzelnen Kerns nicht vorhersagen kann, den Zerfall vieler Kerne aber schon. Du weißt schon: In einer radioaktiven Probe wandeln sich instabile Kerne um und senden dabei Strahlung aus.
+
+          Hundert Würfel stehen für hundert gleiche Kerne. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
+      - type: vue-component
+        id: wuerfeln
+        component: WuerfelZerfall
+        props:
+          name: 100 Würfel zerfallen Wurf für Wurf
+          n0: 100
+          seiten: 6
+          wuerfe: 20
+          seed: 7
+        nojs: |
+          Hundert Würfel liegen in einem Raster. Bei jedem Wurf zerfällt, wer eine 6 würfelt, und wird aussortiert. Nach dem ersten Wurf sind etwa 83 Würfel übrig, nach dem zweiten etwa 69, nach dem dritten etwa 58. Die Kurve der übrigen Würfel fällt immer flacher.
+  - type: section
+    id: erklaerung
+    title: Einzeln Zufall, zusammen Regel
+    blocks:
+      - type: text
+        text: |
+          Du kannst nicht sagen, welcher Würfel im nächsten Wurf zerfällt. Jeder Würfel hat in jedem Wurf dieselbe Chance auf eine 6: eine von sechs. Ein Würfel merkt sich nicht, wie oft er schon überlebt hat. Bei Atomkernen ist es genauso. Ein Kern altert nicht, und keiner ist „dran“. Wann ein einzelner Kern zerfällt, ist Zufall.
+
+          Bei vielen Würfeln gibt es eine Regel. Von den übrigen Würfeln zerfällt in jedem Wurf etwa derselbe **Anteil**, hier ein Sechstel. Die **Zahl** der Zerfälle sinkt aber, weil weniger Würfel übrig sind. Darum wird die Kurve flacher. Sie bricht nie ab: Ein Rest bleibt lange übrig.
+      - type: definition
+        term: Spontaner Zerfall
+        explanation: Ein Atomkern wandelt sich ohne äußeren Anlass um. Wann, ist Zufall. Für Kerne derselben Sorte ist die Wahrscheinlichkeit je Sekunde gleich.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt nicht. Echte Proben haben sehr viele Kerne, ein Gramm Stoff etwa 10²¹. Darum sind echte Kurven glatter als die der Würfel.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: kein-gedaechtnis
+        text: Ein Kern in einer Probe ist seit 2000 Jahren nicht zerfallen. Was gilt für die nächste Stunde?
+        options:
+          - text: Er zerfällt mit derselben Wahrscheinlichkeit wie ein gerade entstandener Kern.
+            correct: true
+            info: Ein Kern altert nicht und hat kein Gedächtnis. Jede Stunde hat für ihn dieselbe Chance, wie jeder Wurf für einen Würfel.
+          - text: Er zerfällt eher bald, weil er schon so lange gewartet hat.
+            correct: false
+            info: Kein Kern ist „dran“. Auch ein Würfel wird nicht „fällig“, wenn er lange keine 6 geworfen hat.
+          - text: Er zerfällt eher später, weil er sich als stabil gezeigt hat.
+            correct: false
+            info: Dass er lange überlebt hat, sagt nichts über die nächste Stunde. Seine Chance bleibt gleich.
+          - text: Er zerfällt sicher, denn jeder Kern zerfällt nach einer festen Zeit.
+            correct: false
+            info: Es gibt keine feste Zeit für einen einzelnen Kern. Nur für viele Kerne gibt es eine Regel.
+        explanation: Der Zerfall hat kein Gedächtnis. Für einen Kern bleibt die Wahrscheinlichkeit je Zeitspanne immer gleich.
+      - type: vue-component
+        id: drei-wuerfe
+        component: WuerfelAufgabe
+        props:
+          art: prognose
+          frage: Die Kurve zeigt, wie viele Würfel nach jedem Wurf übrig sind. Wie viele Würfel sind nach drei weiteren Würfen noch übrig? Gib eine ganze Zahl an.
+        examples:
+          accepted:
+            - { answer: 19, seed: 1 }
+            - { answer: 37, seed: 2 }
+          rejected:
+            - { answer: 0, seed: 1 }
+            - { answer: 60, seed: 2 }
+      - type: multiple-choice
+        id: einzelner-kern
+        text: Was gilt für einen einzelnen Kern, wenn viele gleiche Kerne in der Probe liegen? Wähle alle richtigen Aussagen.
+        options:
+          - text: Man kann nicht vorhersagen, wann er zerfällt.
+            correct: true
+            info: Der Zeitpunkt ist Zufall. Nur die Regel für viele Kerne lässt sich vorhersagen.
+          - text: Seine Chance zu zerfallen ist in jeder Sekunde gleich groß.
+            correct: true
+            info: Das ist die Eigenschaft der Kerne einer Sorte. Sie gilt unabhängig davon, wie lange der Kern schon da ist.
+          - text: Er zerfällt eher bald, wenn er lange gewartet hat.
+            correct: false
+            info: Das wäre ein Gedächtnis. Ein Kern hat keins.
+          - text: Er zerfällt später, wenn andere Kerne schon zerfallen sind.
+            correct: false
+            info: Die Kerne beeinflussen sich nicht. Jeder zerfällt für sich.
+        explanation: Für den einzelnen Kern gibt es nur eine Wahrscheinlichkeit, keinen Zeitpunkt.
+      - type: single-choice
+        id: grosse-probe
+        text: Zwei Proben desselben Stoffs haben 100 und 100 000 000 Kerne. Du zeichnest für beide den Rest nach jeder Sekunde. Welche Kurve sieht glatter aus, und warum?
+        options:
+          - text: Die der großen Probe, weil sich die Zufallsabweichungen im Verhältnis ausgleichen.
+            correct: true
+            info: Je mehr Kerne, desto kleiner ist der Zufallsanteil im Verhältnis zur Zahl. Die Kurve folgt der Regel genauer.
+          - text: Die der großen Probe, weil in ihr der Zufall keine Rolle mehr spielt.
+            correct: false
+            info: Der Zufall bleibt. Jeder einzelne Kern zerfällt zufällig. Er fällt nur im Verhältnis nicht mehr auf.
+          - text: Die der kleinen Probe, weil weniger Kerne weniger Zufall bedeuten.
+            correct: false
+            info: Bei wenigen Kernen wirkt der Zufall im Verhältnis stärker. Die Kurve zackt mehr.
+          - text: Beide sehen gleich aus, weil für beide dieselbe Regel gilt.
+            correct: false
+            info: Die Regel gilt für beide, aber der Zufall zeigt sich bei wenigen Kernen deutlicher.
+        explanation: Große Proben folgen der Regel genauer, weil sich der Zufall ausgleicht. Der einzelne Zerfall bleibt Zufall.

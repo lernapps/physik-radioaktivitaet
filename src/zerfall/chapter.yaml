@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zerfall ist Zufall
+summary: Du würfelst den Zerfall und liest die Halbwertszeit ab.
+pages: [spontanzerfall]
