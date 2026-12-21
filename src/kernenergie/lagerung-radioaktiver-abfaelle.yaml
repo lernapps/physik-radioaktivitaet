@@ -22,7 +22,7 @@ blocks:
           - ["Cäsium-137", "30 Jahre"]
           - ["Americium-241", "430 Jahre"]
           - ["Plutonium-239", "24 000 Jahre"]
-          - ["Technetium-99", "210 000 Jahre"]
+          - ["Technetium-99 (nicht das Technetium-99m der Medizin)", "210 000 Jahre"]
   - type: section
     id: erklaerung
     title: Warum so lange?
@@ -54,7 +54,7 @@ blocks:
         given:
           f: { pick: 1, from: { data: abklingfaelle } }
         task:
-          text: "Von einem Stoff aus einem Abfall ist nach {{f.jahre}} Jahren nur noch {{f.text}} der Aktivität übrig. Wie groß ist seine Halbwertszeit? Schreibe die Zahl ohne Punkte und Leerzeichen."
+          text: "Von einem Stoff aus einem Abfall ist nach {{f.jahre}} Jahren nur noch {{f.text}} der Aktivität übrig. Wie groß ist seine Halbwertszeit? Schreibe die Zahl ohne Punkte."
         answer:
           value: "f.t"
           compare: { number: { format: integer, unit: "Jahre" } }
@@ -69,28 +69,28 @@ blocks:
           - "{{f.jahre}} Jahre geteilt durch {{f.n}} sind {{answer}} Jahre. So eine Halbwertszeit hat {{f.name}} in der Tabelle."
       - type: single-choice
         id: lenas-fehler
-        text: Lena hat für eine Probe Americium-241 aufgeschrieben, wie viel von der Aktivität nach einer Zeit noch übrig ist. Die Halbwertszeit hat sie aus der Tabelle. In welcher Zeile steht der erste Fehler?
+        text: Lena hat für eine Probe Strontium-90 aufgeschrieben, wie viel von der Aktivität nach einer Zeit noch übrig ist. Die Halbwertszeit hat sie aus der Tabelle. In welcher Zeile steht der erste Fehler?
         material:
           - type: table
-            caption: Lenas Tabelle für Americium-241
+            caption: Lenas Tabelle für Strontium-90
             header: [Zeit, übrig]
             rows:
               - [0 Jahre, alles]
-              - [430 Jahre, die Hälfte]
-              - [860 Jahre, ein Viertel]
-              - [1 290 Jahre, ein Sechstel]
-              - [1 720 Jahre, ein Achtel]
+              - [29 Jahre, die Hälfte]
+              - [58 Jahre, ein Viertel]
+              - [87 Jahre, ein Sechstel]
+              - [116 Jahre, ein Achtel]
         options:
-          - text: In der Zeile mit 860 Jahren.
+          - text: In der Zeile mit 58 Jahren.
             correct: false
-            info: Nach 860 Jahren, zwei Halbwertszeiten, wurde zweimal halbiert. Prüfe, was nach zweimal Halbieren übrig ist.
-          - text: In der Zeile mit 430 Jahren.
+            info: Nach 58 Jahren, zwei Halbwertszeiten, wurde zweimal halbiert. Prüfe, was nach zweimal Halbieren übrig ist.
+          - text: In der Zeile mit 29 Jahren.
             correct: false
-            info: 430 Jahre sind genau eine Halbwertszeit von Americium-241. Prüfe, was nach einer Halbierung übrig ist.
-          - text: In der Zeile mit 1 290 Jahren.
+            info: 29 Jahre sind genau eine Halbwertszeit von Strontium-90. Prüfe, was nach einer Halbierung übrig ist.
+          - text: In der Zeile mit 87 Jahren.
             correct: true
             info: Von einem Viertel bleibt nach einer weiteren Halbwertszeit wieder die Hälfte. Lena hat im Nenner nur 2 dazugezählt.
-          - text: In der Zeile mit 1 720 Jahren.
+          - text: In der Zeile mit 116 Jahren.
             correct: false
             info: Zähle, wie viele Halbwertszeiten bis dahin vergangen sind, und halbiere so oft.
         explanation: Jede Halbwertszeit halbiert den Rest. Der Nenner verdoppelt sich, er wächst nicht um 2.
