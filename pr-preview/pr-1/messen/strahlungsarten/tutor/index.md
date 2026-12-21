@@ -64,14 +64,14 @@ Interaktiv: Ein Kern mit 10 Protonen und 14 Neutronen hat zu viel Energie. Er gi
 Die drei Arten radioaktiver Strahlung:
 - Art | Was den Kern verlässt | Der Kern danach
 - Alpha | 2 Protonen und 2 Neutronen als ein Paket | 2 Protonen und 2 Neutronen weniger
-- Beta | ein Elektron | ein Neutron weniger, ein Proton mehr
+- Beta (Beta-minus) | ein Elektron | ein Neutron weniger, ein Proton mehr
 - Gamma | Strahlung ohne Masse und ohne Ladung | dieselben Teilchen, weniger Energie
 
 Der Kern, der nach einem Zerfall übrig bleibt, heißt **Tochterkern**. Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
 
 **Merke: Merke**
 
-Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ein Proton mehr und ein Elektron, das wegfliegt. Wie sich das Neutron umwandelt, zeigt es nicht. Das Elektron steckte vorher nicht im Kern, es entsteht erst bei der Umwandlung.
+Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ein Proton mehr und ein Elektron, das wegfliegt. Wie sich das Neutron umwandelt, zeigt es nicht. Das Elektron steckte vorher nicht im Kern, es entsteht erst bei der Umwandlung, zusammen mit einem kaum nachweisbaren Teilchen (Antineutrino), das das Modell ebenfalls weglässt.
 
 ### Übung
 

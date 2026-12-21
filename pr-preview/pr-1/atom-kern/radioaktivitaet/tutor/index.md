@@ -64,7 +64,7 @@ Natürliche radioaktive Quellen:
 - Kalium-40 | Etwa eines von 10 000 Kaliumatomen, in Nahrung und im Körper.
 - Höhenstrahlung | Teilchen aus dem Weltraum, in großer Höhe stärker.
 
-Den größten Anteil liefert Radon in Wohnräumen, etwa 40 Prozent. Auch dein Körper strahlt schwach, wegen des Kaliums in ihm.
+Den größten Anteil liefert Radon in Wohnräumen, etwa die Hälfte (1,1 von 2,1 Millisievert im Mittel). Auch dein Körper strahlt schwach, wegen des Kaliums in ihm.
 
 Im Mittel sind wir in Deutschland natürlicher Strahlung von etwa 2,1 Millisievert im Jahr ausgesetzt. Das Millisievert (mSv) ist die Einheit der Dosis, also dafür, wie viel Strahlung ein Körper aufnimmt. Je nach Wohnort und Lebensweise liegt der Wert zwischen 1 und 10 Millisievert (Quelle: Bundesamt für Strahlenschutz, bfs.de).
 
@@ -116,10 +116,10 @@ Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Höhenstrahlung aus dem Weltraum – Sie trägt bei, aber weniger als die Quelle in den Wohnräumen.
   - ✗ Das Gestein im Boden unter dem Haus – Das Gestein trägt bei. Das größere Stück kommt vom Gas, das aus ihm in die Räume dringt.
-  - ✓ Das Radon in den Wohnräumen – Radon macht etwa 40 Prozent aus. Es entsteht im Boden und sammelt sich in Räumen.
+  - ✓ Das Radon in den Wohnräumen – Radon macht etwa die Hälfte aus. Es entsteht im Boden und sammelt sich in Räumen.
   - ✗ Das Kalium in Essen und Trinken – Es trägt bei, aber nur einen kleinen Teil.
 - Lösung: Das Radon in den Wohnräumen
-- Erklärung: Radon in Wohnräumen liefert den größten Anteil, etwa 40 Prozent.
+- Erklärung: Radon in Wohnräumen liefert den größten Anteil, etwa die Hälfte.
 - Link: [../?via=tutor#radon-anteil](../?via=tutor#radon-anteil)
 
 ### Aufgabe kalium-anteil

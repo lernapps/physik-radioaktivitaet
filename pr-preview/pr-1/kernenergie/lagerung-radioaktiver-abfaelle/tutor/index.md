@@ -61,7 +61,7 @@ Stoffe in radioaktiven Abfällen, Halbwertszeit in Jahren (gerundet):
 
 Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
 
-In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
+Nach dem Stand von Oktober 2026 geht es in Deutschland um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
 
 **Merke: Offene Fragen**
 
@@ -69,7 +69,7 @@ Wie sicher kann man etwas für eine Million Jahre vorhersagen? Wie warnt man sp�
 
 ### Kriterien für ein Urteil
 
-Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kriterien und musst sie gewichten. Mögliche Kriterien sind: der Ausstoß von Kohlendioxid über die ganze Kette (etwa 12 Gramm je Kilowattstunde laut Weltklimarat, 2014), das Risiko schwerer Unfälle wie Tschernobyl 1986 und Fukushima 2011, der Abfall und seine Lagerung, die Kosten, die Versorgungssicherheit und die Frage, wer die Lasten trägt. Zwei Menschen können mit denselben Fakten zu verschiedenen Urteilen kommen, weil sie die Kriterien verschieden gewichten.
+Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kriterien und musst sie gewichten. Mögliche Kriterien sind: der Ausstoß von Kohlendioxid über die ganze Kette (Kernenergie im Median etwa 12 Gramm je Kilowattstunde, Spanne 4 bis 110, Kohle etwa 820; Weltklimarat 2014), das Risiko schwerer Unfälle wie Tschernobyl 1986 und Fukushima 2011, der Abfall und seine Lagerung, die Kosten, die Versorgungssicherheit und die Frage, wer die Lasten trägt. Zwei Menschen können mit denselben Fakten zu verschiedenen Urteilen kommen, weil sie die Kriterien verschieden gewichten.
 
 ### Übung
 
@@ -141,7 +141,7 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Cäsium-137 – Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
-  - ✓ Plutonium-239 – Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
+  - ✓ Plutonium-239 – Seine Halbwertszeit ist 24 000 Jahre. Bis dahin ist wenig zerfallen.
   - ✗ Strontium-90 – Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
   - ✗ Americium-241 – Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
 - Lösung: Plutonium-239
@@ -153,8 +153,8 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Aufgabe: Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Wie sicher sich etwas für eine Million Jahre vorhersagen lässt. – So lange lässt sich nichts sicher vorhersagen.
-  - ✗ Ob Cäsium-137 überhaupt radioaktive Strahlung aussendet. – Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
+  - ✓ Wie sicher sich etwas für eine Million Jahre vorhersagen lässt. – So lange lässt sich nur mit großer Unsicherheit vorhersagen.
+  - ✗ Ob Cäsium-137 überhaupt radioaktive Strahlung aussendet. – Das ist sicher. Cäsium-137 strahlt.
   - ✗ Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt. – Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.
   - ✓ Welcher Standort die beste Sicherheit für eine Million Jahre bietet. – Der Standort ist noch nicht gefunden, die Suche läuft.
 - Lösung: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.; Welcher Standort die beste Sicherheit für eine Million Jahre bietet.

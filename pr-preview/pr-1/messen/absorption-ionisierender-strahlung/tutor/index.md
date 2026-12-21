@@ -125,15 +125,15 @@ Nr. | angaben | Lösung | F1
 
 ```
 Nr. | angaben | Lösung | F2
-1 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 20,4; Papier 18,4; Aluminium 3 mm 1; Blei 1 cm 0,6 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+1 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 20,4; Papier 18,4; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
 2 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 15,4; Papier 0,4; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Alpha-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
-3 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 12,7; Papier 11,7; Aluminium 3 mm 3,1; Blei 1 cm 1,4 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+3 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 12,7; Papier 11,7; Aluminium 3 mm 2,8; Blei 1 cm 1,3 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
 4 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 4,8; Papier 4,8; Aluminium 3 mm 4,6; Blei 1 cm 1,9 Impulse je Sekunde. | Die Probe sendet nur Gamma-Strahlung aus. | –
 5 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 10,9; Papier 0,4; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Alpha-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
-6 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 14,4; Papier 13; Aluminium 3 mm 0,8; Blei 1 cm 0,5 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
-7 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 17,9; Papier 16,5; Aluminium 3 mm 4,2; Blei 1 cm 1,8 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
-8 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 23,2; Papier 21,3; Aluminium 3 mm 5,4; Blei 1 cm 2,2 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
-9 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 26,4; Papier 23,8; Aluminium 3 mm 1,2; Blei 1 cm 0,7 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+6 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 14,4; Papier 13; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+7 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 17,9; Papier 16,5; Aluminium 3 mm 3,8; Blei 1 cm 1,6 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+8 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 23,2; Papier 21,3; Aluminium 3 mm 4,8; Blei 1 cm 2 Impulse je Sekunde. | Die Probe sendet Beta- und Gamma-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
+9 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 26,4; Papier 23,8; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Beta-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
 10 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 6,7; Papier 6,7; Aluminium 3 mm 6,5; Blei 1 cm 2,6 Impulse je Sekunde. | Die Probe sendet nur Gamma-Strahlung aus. | –
 11 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 19,9; Papier 0,4; Aluminium 3 mm 0,4; Blei 1 cm 0,4 Impulse je Sekunde. | Die Probe sendet nur Alpha-Strahlung aus. | Die Probe sendet nur Gamma-Strahlung aus.
 12 | Der Abstand beträgt 4 cm. Die vier Zeiger zeigen: ohne Schirm 8,5; Papier 8,5; Aluminium 3 mm 8,3; Blei 1 cm 3,2 Impulse je Sekunde. | Die Probe sendet nur Gamma-Strahlung aus. | –

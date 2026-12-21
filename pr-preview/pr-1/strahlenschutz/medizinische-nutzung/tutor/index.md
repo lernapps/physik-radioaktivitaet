@@ -157,22 +157,22 @@ Nr. | u.name | u.anzeige | u.mikro | Lösung | F1 | F2
 - Aufgabe: Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?
 - Antwortformat: eine Zahl eintippen (Strahlen)
 - Lösung: 8 Strahlen
-- Erklärung: Mit 8 Strahlen trägt jeder höchstens 8 Einheiten bei. Im Tumor sind es mindestens 60, auf dem Weg nur 8.
+- Erklärung: Mit 8 Strahlen sind es im Tumor mindestens 60, auf dem Weg nur 8.
 - Typische Fehler und was die App sagt:
-  - 7: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht, runde nicht ab.
+  - 7: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht.
   - 52: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
 - Link: [../?via=tutor#kreuzfeuer-strahlen](../?via=tutor#kreuzfeuer-strahlen)
 
 ### Aufgabe roentgen-urteil
 
-- Aufgabe: Ein Junge (12 Jahre) ist beim Basketball auf die Hand gefallen. Das Handgelenk ist geschwollen. Die Hausärztin schlägt eine Röntgenaufnahme vor, Dosis etwa 0,01 mSv. Ultraschall oder Kernspintomografie wären erst in einigen Tagen möglich. Beurteile, ob er geröntgt werden soll. Nutze mindestens drei der vier Kriterien aus dem Abschnitt „Nutzen und Risiko abwägen“.
+- Aufgabe: Ein Mädchen (12 Jahre) hat seit drei Tagen Nackenschmerzen nach dem Sport. Es gab keinen Sturz, und Arme und Beine fühlen sich normal an. Die Hausärztin schlägt eine Röntgenaufnahme der Halswirbelsäule vor, Dosis etwa 0,2 mSv. Ein Ultraschall wäre morgen möglich, eine Kernspintomografie in einer Woche. Meist ist es eine Verspannung. Beurteile, ob das Mädchen geröntgt werden soll. Nutze mindestens drei der vier Kriterien aus dem Abschnitt „Nutzen und Risiko abwägen“.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Nutzen ist genannt, zum Beispiel ob ein Bruch vorliegt und wie behandelt wird. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
-  - P2 (Inhalt) Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 2 Tage). Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
-  - P3 (Inhalt) Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
+  - P1 (Inhalt) Der Nutzen ist genannt, zum Beispiel ob das Bild die Behandlung ändert oder eine seltene schwere Ursache ausschließt. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
+  - P2 (Inhalt) Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 33 Tage). Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
+  - P3 (Inhalt) Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze (Wartezeit). Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
   - P4 (Inhalt) Das Alter ist bedacht, denn bei Kindern ist das Risiko bei gleicher Dosis größer. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
   - P5 (Form) Das Urteil steht in ganzen Sätzen mit einer Begründung (weil …).
-- Musterantwort: Mehr als ein Urteil ist gut begründbar. Für das Röntgen spricht: Ein Bruch lässt sich sicher erkennen oder ausschließen, und die Behandlung hängt davon ab. Die Dosis von etwa 0,01 mSv entspricht etwa 2 Tagen natürlicher Strahlung. Für ein Abwarten oder eine Alternative spricht: Er ist ein Kind, bei dem das Risiko bei gleicher Dosis größer ist. Ultraschall oder Kernspintomografie brauchen keine ionisierende Strahlung, haben aber Wartezeit. Gut ist ein Urteil, das die Kriterien nennt und abwägt. Beispiel: „Ich würde röntgen lassen, weil die Dosis sehr klein und der Nutzen eines sicheren Befunds groß ist.“
+- Musterantwort: Zwei Urteile sind gut begründbar. Gegen das Röntgen spricht: Die Ursache ist wahrscheinlich eine Verspannung, die Dosis entspricht etwa 33 Tagen natürlicher Strahlung, das Mädchen ist ein Kind, und der Ultraschall morgen strahlt nicht. Man kann abwarten und bei Warnzeichen noch einmal untersuchen. Für das Röntgen spricht: Es zeigt Brüche und Fehlstellungen sofort, falls die Eltern oder die Ärztin eine schwere Ursache nicht offen lassen wollen. Gut ist ein Urteil, das die Kriterien nennt und abwägt, zum Beispiel: „Ich würde zuerst den Ultraschall machen, weil die Dosis zwar klein, der Nutzen aber gering und eine Alternative bald möglich ist.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#roentgen-urteil](../?via=tutor#roentgen-urteil)

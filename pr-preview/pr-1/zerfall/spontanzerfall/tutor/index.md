@@ -47,7 +47,7 @@ Den Kernzerfall als Zufallsprozess beschreiben: mit Würfeln, die zerfallen.
 
 Nach dieser Seite kannst du erklären, warum man den Zerfall eines einzelnen Kerns nicht vorhersagen kann, den Zerfall vieler Kerne aber schon. Du weißt schon: In einer radioaktiven Probe wandeln sich instabile Kerne um und senden dabei Strahlung aus.
 
-Hundert Würfel stehen für hundert gleiche Kerne. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
+Hundert Würfel stehen für hundert gleiche Kerne. Die Würfel sind ein Modell des Zufalls, keine Messung. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
 
 Interaktiv: Hundert Würfel liegen in einem Raster. Bei jedem Wurf zerfällt, wer eine 6 würfelt, und wird aussortiert. Nach dem ersten Wurf sind etwa 83 Würfel übrig, nach dem zweiten etwa 69, nach dem dritten etwa 58. Die Kurve der übrigen Würfel fällt immer flacher.
 

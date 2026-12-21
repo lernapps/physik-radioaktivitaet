@@ -68,7 +68,7 @@ Dosen, gerundet, nach dem Bundesamt für Strahlenschutz (BfS, Stand 2023 bis 202
 - CT des Bauchraums | 10 mSv
 - Grenzwert für Beschäftigte, ein Jahr | 20 mSv
 
-Eine hohe Dosis in kurzer Zeit schädigt Gewebe sofort, ab etwa 500 mSv. Bei kleinen Dosen gibt es keine sofortigen Schäden. Das Risiko für Spätfolgen ist klein, aber nicht null. Darum gilt: so wenig Strahlung wie vernünftig möglich.
+Eine hohe Dosis in kurzer Zeit schädigt Gewebe innerhalb von Stunden bis Tagen, ab einigen hundert mSv (je nach Quelle 500 bis 1000 mSv). Bei kleinen Dosen gibt es keine sofortigen Schäden. Das Risiko für Spätfolgen ist klein, aber nicht null. Darum gilt: so wenig Strahlung wie vernünftig möglich.
 
 #### Drei Regeln gegen die Dosis
 

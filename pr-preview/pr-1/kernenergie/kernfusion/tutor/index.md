@@ -53,14 +53,14 @@ Interaktiv: Ein Kern Deuterium (1 Proton, 1 Neutron) und ein Kern Tritium (1 Pro
 
 ### Fusion und Spaltung im Vergleich
 
-Bei der **Kernfusion** verschmelzen zwei leichte Kerne zu einem schwereren. Dabei wird Energie frei, wie bei der Spaltung. In der Sonne verschmelzen Wasserstoffkerne zu Helium. Die Kerne sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur, in der Sonne einige Millionen Grad, und hohem Druck kommen sie sich nah genug.
+Bei der **Kernfusion** verschmelzen zwei leichte Kerne zu einem schwereren. Dabei wird Energie frei, wie bei der Spaltung. In der Sonne verschmelzen Wasserstoffkerne zu Helium, auf einem anderen Weg als im Bild. Die Kerne sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur, in der Sonne etwa 15 Millionen Grad, und hohem Druck kommen sie sich nah genug.
 
 Auf der Erde ist das schwer zu erreichen. Heute liefert noch keine Fusionsanlage Strom, die Technik ist in der Forschung.
 
 Im Vergleich:
 
 - **Spaltung:** Ein schwerer Kern teilt sich. Brennstoff ist Uran. Es gibt eine Kettenreaktion und radioaktive Spaltprodukte.
-- **Fusion:** Leichte Kerne verschmelzen. Brennstoff ist Wasserstoff. Es gibt keine Kettenreaktion. Es entsteht Helium, aber Teile der Anlage werden durch Neutronen radioaktiv.
+- **Fusion:** Leichte Kerne verschmelzen. Brennstoff sind zwei Sorten Wasserstoff, Deuterium und Tritium. Tritium ist schwach radioaktiv und wird aus Lithium hergestellt. Es gibt keine Kettenreaktion. Es entsteht Helium, aber Teile der Anlage werden durch Neutronen radioaktiv.
 
 **Merke: Merke**
 
