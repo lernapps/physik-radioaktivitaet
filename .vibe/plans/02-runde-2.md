@@ -36,6 +36,8 @@ Lernende lösen keine Übung mehr ohne die Seite: Die Übungen aus Issue #2 (Lai
 - Keine neuen Bausteine, keine neuen Seiten; Seiten-IDs, URLs und Tutorregeln bleiben gleich.
 - Hebel für „braucht die Seite“: Werte, die die Seite lehrt (Halbwertszeiten, Aufbau von Deuterium und Tritium, Dosen), stehen nur noch in Tabelle oder Text der Seite, nicht in der Aufgabe; Aufgaben fragen nach Auswertungsfehlern, Vorhersagen und gemischten Fällen statt nach einer Rechnung, die man aus dem Alltag kennt. Dieser Hebel hat in Runde 2 der ersten Version gewirkt (`untersuchung-in-tagen`: nicht lösbar). (guess)
 - Naive Löser: für `generated`-Blöcke weiter in `test/naiv/<kapitel>.ts` (Gegenstück zu `naiv(task)` des Auftrags, Test über die Seeds 1 bis 67, Schwelle 70 %); für die Aufgabenkomponenten `naiv(task)` im Modul mit Test über 67 Seeds. Jeder Löser rechnet „ohne die Seite“ (Alltag, erste oder größte Zahl, geratene Richtung), nicht nach einer eigens ausgedachten Fehlrechnung. (guess)
+- Nachtrag des Orchestrators: Übungs-IDs bleiben, auch wenn die Art einer Übung wechselt; ein gespeicherter Stand der alten Art darf die Seite nicht brechen (Test oder Browser-Check mit altem localStorage).
+- Nachtrag des Orchestrators: Jede Falle lehrt die Seite vorher. Fehlt der Gedanke auf der Seite, kommt ein kurzer Block dazu, oder die Falle fliegt raus. Mehrere naive Löser je Generator sind erlaubt; jeder liegt einzeln bei mindestens 70 % falsch.
 - Bericht: `.vibe/laientest.md` hat schon Abschnitte „Runde 1“ bis „Runde 3“ der ersten Version. Sie werden unter „Erste Version“ zusammengefasst; der neue Abschnitt heißt „Runde 2“. (guess)
 
 ## Notes
