@@ -96,18 +96,18 @@ blocks:
         explanation: Die Aktivität zählt alle Zerfälle je Sekunde, die Zählrate nur die Impulse des Rohrs.
       - type: multiple-choice
         id: mias-fehler
-        text: "Mia misst mit dem Zählrohr 14 Impulse in 10 s ohne Quelle und 52 Impulse in 10 s mit Quelle. Sie schreibt: Die Aktivität der Quelle ist 5,2 Bq. Welche Fehler hat Mia gemacht? Wähle alle richtigen."
+        text: "Mia misst mit dem Zählrohr 4 Impulse in 10 s ohne Quelle und 52 Impulse in 10 s mit Quelle. Sie schreibt: Die Aktivität der Quelle ist 5,2 Bq. Welche Fehler hat Mia gemacht? Wähle alle richtigen."
         options:
           - text: Sie hat die Impulse durch die Zeit geteilt.
             correct: false
             info: Das ist richtig. Eine Rate ist eine Zahl je Sekunde.
           - text: Sie hat die Nullrate nicht abgezogen.
             correct: true
-            info: In den 52 Impulsen stecken die 14 Impulse der Umgebung. Sie gehören nicht zur Quelle.
+            info: In den 52 Impulsen stecken die 4 Impulse der Umgebung. Sie gehören nicht zur Quelle.
           - text: Sie hat zu wenige Impulse gezählt, die Messung ist darum wertlos.
             correct: false
             info: Eine Messung von 10 s ist kurz, aber brauchbar. Der Fehler liegt in der Deutung.
           - text: Sie hat Zählrate und Aktivität gleichgesetzt.
             correct: true
             info: Das Rohr zählt nur einen Teil der Zerfälle. Die Aktivität ist größer als die Zählrate.
-        explanation: Die Nettozählrate ist 3,8 Impulse je Sekunde. Die Aktivität ist größer als diese Zählrate.
+        explanation: Die Nettozählrate ist 4,8 Impulse je Sekunde. Die Aktivität ist größer als diese Zählrate.

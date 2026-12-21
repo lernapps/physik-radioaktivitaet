@@ -37,7 +37,7 @@ blocks:
         rows:
           - ["Radon", "Edelgas, entsteht aus Uran im Boden und sammelt sich in Kellern."]
           - ["Gestein", "Zum Beispiel Granit enthält Uran und Thorium."]
-          - ["Kalium-40", "Etwa eines von 10 000 Kaliumatomen, in Nahrung und im Körper."]
+          - ["Kalium-40", "Etwa eines von 10 000 Kaliumatomen, in Nahrung und im Körper."]
           - ["Höhenstrahlung", "Teilchen aus dem Weltraum, in großer Höhe stärker."]
       - type: text
         text: |
@@ -110,7 +110,7 @@ blocks:
         explanation: Radon in Wohnräumen liefert den größten Anteil, etwa 40 Prozent.
       - type: number
         id: kalium-anteil
-        text: Kalium steckt in Nahrung und im Körper. Etwa wie viele von 10 000 Kaliumatomen sind das radioaktive Kalium-40?
+        text: Kalium steckt in Nahrung und im Körper. Etwa wie viele von 10 000 Kaliumatomen sind das radioaktive Kalium-40?
         answer: 1
         tolerance: 0
         unit: Atome
@@ -121,4 +121,4 @@ blocks:
             message: Das wäre jedes zehnte Atom. Es ist viel seltener.
           - answer: 100
             message: Das wäre jedes hundertste Atom. Es ist viel seltener.
-        explanation: Etwa eines von 10 000 Kaliumatomen ist Kalium-40. Darum strahlt eine Banane nur sehr schwach.
+        explanation: Etwa eines von 10 000 Kaliumatomen ist Kalium-40. Darum strahlt eine Banane nur sehr schwach.

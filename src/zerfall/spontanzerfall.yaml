@@ -96,7 +96,7 @@ blocks:
         explanation: Für den einzelnen Kern gibt es nur eine Wahrscheinlichkeit, keinen Zeitpunkt.
       - type: single-choice
         id: grosse-probe
-        text: Zwei Proben desselben Stoffs haben 100 und 100 000 000 Kerne. Du zeichnest für beide den Rest nach jeder Sekunde. Welche Kurve sieht glatter aus, und warum?
+        text: Zwei Proben desselben Stoffs haben 100 und 100 000 000 Kerne. Du zeichnest für beide den Rest nach jeder Sekunde. Welche Kurve sieht glatter aus, und warum?
         options:
           - text: Die der großen Probe, weil in ihr der Zufall keine Rolle mehr spielt.
             correct: false

@@ -60,9 +60,9 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 | Dasselbe Element | `KernAufgabe` art `element` | drei Atome als Kugelbild, eines mit gleicher Massenzahl | Familie von Isotopen |
 | Teilchenbilanz | `KernAufgabe` art `bilanz` | Uran-235 mit Neutron, zwei Bruchstücke | fehlende Zahl, echte Spaltung |
 | Neutronenzahl | `generated` `neutronenzahl` | N = A − Z aus `src/data/isotope.yaml` | Nuklid |
-| Nettozählrate aus Impulsen | `generated` `netto-aus-impulsen` | Impulse ohne und mit Quelle in t | t, n0, n1 |
+| Elektronenzahl | `generated` `elektronenzahl` | neutral: Elektronen gleich Protonen, `src/data/isotope.yaml` | Nuklid |
 | Kettenreaktion | `generated` `kettenreaktion` | k Folgespaltungen je Spaltung | k, Generation |
-| Fusionsbilanz | `generated` `fusion-bilanz` | Neutronen im Heliumkern, `src/data/fusionen.yaml` | Reaktion |
+| Fusionsbilanz | `generated` `fusion-bilanz` | Teilchen im Heliumkern, `src/data/fusionen.yaml` | Reaktion, Frage |
 | Abklingzeit | `generated` `abklingzeit` | Zeit bis zu einem Bruchteil, `abfallstoffe.yaml`, `bruchteile.yaml` | Stoff, Bruchteil |
 | Urteil | `open-task` | Kriterien offen, mehr als ein Ergebnis | Fall |
 | Fehlvorstellung | `single-choice`, `multiple-choice`, `true-false`, `matching`, `ordering` | Frage der Stufe | Optionen mit `info` |
@@ -95,6 +95,9 @@ Karte `map/physik.yaml`; Bundesamt für Strahlenschutz (BfS) für Dosiswerte und
 
 ## Rules learned from mistakes
 
+- Optionen: Die richtige steht nie an erster Stelle und ist nicht die längste (Skript im Laientest-Bericht); neue Fragen mischen die Optionen.
+- Aufgaben nennen die Einheit des Antwortfeldes als „(Einheit: …)“, damit kein falscher Fall entsteht („in Jahre“). Daten tragen Nominativ und Dativ getrennt (`hwz`, `t`).
+- Verweise wie „weiter oben“ gelten nicht: Die Übung steht auf einem eigenen Tab, die Quelle wird mit dem Abschnittstitel genannt oder als `material` in die Frage gelegt.
 - Rechenaufgaben aus Alltagsformeln löst ein Laie ohne die Seite. Prüfe Darstellung, Fehlvorstellungen und Auswertungsfehler.
 - Ein Aufgabentext darf Zahlen nicht nennen, wenn sie in der Zeichnung stehen.
 - Benachbarte Seeds geben bei einem einfachen Zufallsgenerator fast gleiche Aufgaben: `Zufall.ts` mischt den Seed vorher.

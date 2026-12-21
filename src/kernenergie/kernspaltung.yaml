@@ -41,7 +41,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Im Reaktor löst jede Spaltung im Mittel genau eine weitere aus. Mehr hieße: Die Reaktion wächst von Generation zu Generation.
+              Im Reaktor soll die Zahl der Spaltungen weder wachsen noch sinken. Wächst sie, gerät die Reaktion außer Kontrolle.
   - type: section
     id: uebung
     title: Übung
@@ -95,15 +95,17 @@ blocks:
             correct: false
             info: Ohne Folgespaltungen gäbe es keine Kettenreaktion. Die Neutronen kommen aus den Spaltungen selbst.
         explanation: Im Reaktor bleibt die Kettenreaktion stabil, wenn jede Spaltung im Mittel genau eine weitere auslöst.
-      - type: ordering
-        id: energiekette
-        text: Bringe die Schritte im Kernkraftwerk in die richtige Reihenfolge, vom Anfang der Energiekette bis zum Strom.
-        items:
-          - Schwere Kerne werden gespalten, Wärme wird frei
-          - Die Wärme erhitzt Wasser zu Dampf
-          - Der Dampf treibt eine Turbine an
-          - Ein Generator erzeugt elektrische Energie
-        explanation: Die Energie geht von der Kernenergie über Wärme und Bewegung zur elektrischen Energie.
+      - type: matching
+        id: bauteile
+        text: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
+        pairs:
+          - { left: Regelstäbe, right: Sie nehmen Neutronen auf }
+          - { left: Moderator, right: Er bremst die Neutronen ab }
+          - { left: Dampfturbine, right: Sie wird vom Dampf angetrieben }
+          - { left: Generator, right: Er wandelt Bewegung in elektrische Energie }
+        distractors:
+          - Er erzeugt neue Neutronen
+        explanation: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
       - type: single-choice
         id: regelstaebe
         text: Im Reaktor wird die Leistung zu hoch. Wie senkt man sie?

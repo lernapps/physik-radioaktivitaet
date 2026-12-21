@@ -67,7 +67,7 @@ function prognose(seed: number): Task {
         xMax: k + VORAUS,
         yMax: n0,
         xSchritt: 1,
-        xEinheit: "Würfen",
+        xEinheit: "Würfe",
         yEinheit: "übrige Würfel",
         letzterWert: true,
       }),
@@ -302,7 +302,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
 
 const KURZ: Record<Art, (d: Task["daten"]) => string> = {
   prognose: (d) =>
-    `${String(d["n0"])} Würfel, nach ${String(d["k"])} Würfen sind ${String(d["rest"])} übrig. Gesucht: die Zahl nach ${VORAUS} weiteren Würfen.`,
+    `${String(d["n0"])} Würfel, nach ${String(d["k"])} Würfen sind ${String(d["rest"])} übrig. Gesucht (ganze Zahl): die Zahl nach ${VORAUS} weiteren Würfen.`,
   ablesen: (d) => `Eine Probe mit dem Startwert ${String(d["n0"])} Kernen; die Zeit steht in ${String(d["einheit"])}.`,
   vergleich: (d) =>
     `Probe A startet bei ${String(d["nA"])} Kernen, Probe B bei ${String(d["nB"])}; die Zeit steht in ${String(d["einheit"])}.`,

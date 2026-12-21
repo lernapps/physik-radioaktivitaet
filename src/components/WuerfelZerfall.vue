@@ -148,7 +148,7 @@ const kurve = computed<KurveDaten>(() => {
     yMax: anzahl.value,
     xSchritt: 1,
     ySchritt: anzahl.value > 50 ? 20 : 10,
-    xEinheit: "Würfen",
+    xEinheit: "Würfe",
     yEinheit: "übrige Würfel",
     letzterWert: true,
   };

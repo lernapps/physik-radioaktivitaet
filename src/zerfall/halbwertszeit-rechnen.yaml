@@ -42,7 +42,7 @@ blocks:
               Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
       - type: text
         text: |
-          Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn $2^{10} = 1024$. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
+          Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn zehnmal durch 2 teilen heißt durch 1024 teilen. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
       - type: note
         title: Merke
         blocks:
@@ -73,7 +73,7 @@ blocks:
         hint: Wie oft passt die Halbwertszeit in die Zeit? So oft halbierst du.
         steps:
           - "Die Halbwertszeit passt {{r.n}}-mal in {{r.t}}, es sind {{r.n}} Halbierungen."
-          - '$\frac{{{A}}}{2^{{{r.n}}}} = {{answer}}$ Bq bleiben übrig.'
+          - "{{A}} Bq, {{r.n}}-mal durch 2 geteilt, ergeben {{answer}} Bq."
       - type: generated
         id: zaehlrate-mit-nullrate
         given:
@@ -93,7 +93,7 @@ blocks:
         hint: Halbiere nur den Teil, der von der Probe kommt. Was kommt zum Schluss dazu?
         steps:
           - "Die Quelle allein: {{Z}} Impulse je Sekunde, {{r.n}} Halbierungen in {{r.t}}."
-          - '$\frac{{{Z}}}{2^{{{r.n}}}} + {{nr}} = {{answer}}$ Impulse je Sekunde.'
+          - "{{Z}} durch 2, {{r.n}}-mal nacheinander, plus die Nullrate {{nr}} ergibt {{answer}} Impulse je Sekunde."
       - type: single-choice
         id: mias-rechnung
         text: "Mia rechnet: Die Aktivität einer Probe ist 640 Bq, die Halbwertszeit 8 Tage. Nach 24 Tagen sind es 24 : 8 = 3, also 640 : 3 Bq. Was ist falsch?"

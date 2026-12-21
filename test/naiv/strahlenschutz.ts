@@ -9,6 +9,6 @@ const naiv: Record<string, Naiv> = {
       .sort((a, b) => Number(a["zahl"]) - Number(b["zahl"]))
       .map((e) => String(e["anzeige"])),
   // „Zahl durch Zahl“: teilt die Zahl in mSv durch die Tagesdosis in µSv, ohne in µSv umzurechnen
-  "untersuchung-in-tagen": (w) => Math.round(Number((w["u"] as Record<string, number>)["msv"]) / Number(w["d"])),
+  "untersuchung-in-tagen": (w) => Math.round(Number((w["u"] as Record<string, number>)["msv"]) / 6),
 };
 export default naiv;

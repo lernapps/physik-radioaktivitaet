@@ -3,7 +3,7 @@ title: Aufbau des Atoms
 description: "Den Kern aus Protonen und Neutronen beschreiben: mit einem Kugelmodell."
 competencies: [atomaufbau]
 scope: |
-  Diese Seite lehrt, wie ein Atom aufgebaut ist: Der Kern besteht aus Protonen (positiv geladen) und Neutronen (ungeladen), die Hülle aus Elektronen (negativ geladen). Ein neutrales Atom hat gleich viele Protonen wie Elektronen. Die Protonenzahl Z legt das Element fest. Die Neutronenzahl kann sich bei demselben Element unterscheiden, dann sind es Isotope. Die Massenzahl A ist die Summe aus Protonen und Neutronen, die Neutronenzahl ist A minus Z. Ein Nuklid nennt man mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14. Das Kugelmodell ist vereinfacht und nicht maßstäblich: In Wirklichkeit ist die Hülle etwa 10 000-mal weiter als der Kern, und Elektronen laufen nicht auf Kreisen. Nicht auf dieser Seite: Radioaktivität und Zerfall.
+  Diese Seite lehrt, wie ein Atom aufgebaut ist: Der Kern besteht aus Protonen (positiv geladen) und Neutronen (ungeladen), die Hülle aus Elektronen (negativ geladen). Ein neutrales Atom hat gleich viele Protonen wie Elektronen. Die Protonenzahl Z legt das Element fest. Die Neutronenzahl kann sich bei demselben Element unterscheiden, dann sind es Isotope. Die Massenzahl A ist die Summe aus Protonen und Neutronen, die Neutronenzahl ist A minus Z. Ein Nuklid nennt man mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14. Das Kugelmodell ist vereinfacht und nicht maßstäblich: In Wirklichkeit ist die Hülle etwa 10 000-mal weiter als der Kern, und Elektronen laufen nicht auf Kreisen. Nicht auf dieser Seite: Radioaktivität und Zerfall.
 blocks:
   - type: section
     id: einstieg
@@ -92,7 +92,7 @@ blocks:
           e: { pick: 1, from: { data: isotope } }
         where: ["e.a != 2 * e.z"]
         task:
-          text: "Ein Atom {{e.name}}-{{e.a}} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite."
+          text: "Ein Atom {{e.name}}-{{e.a}} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
         answer:
           value: "e.a - e.z"
           compare: { number: { format: integer } }
@@ -130,7 +130,7 @@ blocks:
           e: { pick: 1, from: { data: isotope } }
         where: ["e.a != 2 * e.z", "e.a != e.z"]
         task:
-          text: "Ein neutrales Atom {{e.name}}-{{e.a}} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite."
+          text: "Ein neutrales Atom {{e.name}}-{{e.a}} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
         answer:
           value: "e.z"
           compare: { number: { format: integer } }
@@ -142,4 +142,4 @@ blocks:
         hint: Ein neutrales Atom hat nach außen keine Ladung. Was muss dann für die Zahl der Elektronen gelten?
         steps:
           - "Die Protonenzahl steht in der Tabelle: {{e.z}}."
-          - "Neutral heißt gleich viele Elektronen wie Protonen: {{answer}} Elektronen."
+          - "Neutral heißt: gleich viele Elektronen wie Protonen. Das ergibt {{answer}}."

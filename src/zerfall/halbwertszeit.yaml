@@ -55,7 +55,7 @@ blocks:
           - ["Cäsium-137 (Reaktor)", "etwa 30 Jahre"]
           - ["Radium-226 (Gestein)", "etwa 1600 Jahre"]
           - ["Kohlenstoff-14 (Altersbestimmung)", "etwa 5700 Jahre"]
-          - ["Plutonium-239 (Reaktor)", "etwa 24 000 Jahre"]
+          - ["Plutonium-239 (Reaktor)", "etwa 24 000 Jahre"]
           - ["Uran-238 (Gestein)", "etwa 4,5 Milliarden Jahre"]
       - type: text
         text: |

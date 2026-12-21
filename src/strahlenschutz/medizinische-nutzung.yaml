@@ -83,7 +83,7 @@ blocks:
             info: Röntgenstrahlung gibt es nur, solange die Röhre läuft.
           - text: Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen.
             correct: false
-            info: Technetium-99m braucht etwa 6 Stunden, um auf die Hälfte zu sinken.
+            info: Der Stoff zerfällt nach und nach. Von der Halbwertszeit hängt ab, wie viel noch da ist.
           - text: Nur Anna, denn Röntgenstrahlen wirken im Körper noch lange nach der Aufnahme nach.
             correct: false
             info: Nach dem Ausschalten der Röhre bleibt nichts im Körper zurück.
@@ -112,39 +112,38 @@ blocks:
         id: untersuchung-in-tagen
         given:
           u: { pick: 1, from: { data: untersuchungen } }
-          d: { oneOf: [3, 4, 6, 8, 10] }
         task:
-          text: "Bei der Untersuchung „{{u.name}}“ erhält ein Erwachsener etwa {{u.anzeige}}. Am Wohnort beträgt die natürliche Strahlung etwa {{d}} µSv pro Tag. Wie vielen Tagen natürlicher Strahlung entspricht die Dosis? Runde auf ganze Tage."
+          text: "Bei der Untersuchung „{{u.name}}“ erhält ein Erwachsener etwa {{u.anzeige}}. Wie vielen Tagen natürlicher Strahlung entspricht die Dosis? Rechne mit dem Tagesmittel aus der Tabelle im Abschnitt „Nutzen und Risiko abwägen“ und runde auf ganze Tage."
         answer:
-          value: "round(u.mikro / d, 0)"
+          value: "round(u.mikro / 6, 0)"
           compare: { number: { format: integer, tolerance: 0, unit: "Tage" } }
         mistakes:
-          - value: "round(u.msv / d, 0)"
+          - value: "round(u.msv / 6, 0)"
             message: "Du hast mSv durch µSv geteilt. 1 mSv sind 1000 µSv."
-          - value: "round(u.mikro * d, 0)"
+          - value: "round(u.mikro * 6, 0)"
             message: "Du hast malgenommen. Frage, wie oft die Tagesdosis in die Dosis passt."
         hint: "Rechne die Dosis in µSv um."
         steps:
           - "{{u.anzeige}} sind {{u.mikro}} µSv."
-          - "{{u.mikro}} µSv geteilt durch {{d}} µSv pro Tag sind {{answer}} Tage."
+          - "{{u.mikro}} µSv geteilt durch 6 µSv pro Tag sind {{answer}} Tage."
       - type: number
         id: kreuzfeuer-strahlen
-        text: "Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten, das Gewebe auf dem Weg eines Strahls höchstens 10. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?"
-        answer: 6
+        text: "Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?"
+        answer: 8
         tolerance: 0
         unit: Strahlen
         mistakes:
-          - answer: 50
-            message: Du hast 10 von 60 abgezogen. Im Tumor addieren sich die Anteile.
-          - answer: 5
-            message: Bei 5 Strahlen bekäme das Gewebe auf dem Weg 12 Einheiten, mehr als erlaubt.
-        explanation: Mit 6 Strahlen trägt jeder 10 Einheiten. Im Tumor sind es 60, auf dem Weg nur 10.
+          - answer: 7
+            message: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht, runde nicht ab.
+          - answer: 52
+            message: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
+        explanation: Mit 8 Strahlen trägt jeder höchstens 8 Einheiten bei. Im Tumor sind es mindestens 60, auf dem Weg nur 8.
       - type: open-task
         id: roentgen-urteil
         task: |
           Ein Junge (12 Jahre) ist beim Basketball auf die Hand gefallen. Das Handgelenk ist geschwollen. Die Hausärztin schlägt eine Röntgenaufnahme vor, Dosis etwa 0,01 mSv. Ultraschall oder Kernspintomografie wären erst in einigen Tagen möglich.
 
-          Beurteile, ob er geröntgt werden soll. Nutze mindestens drei der vier Kriterien.
+          Beurteile, ob er geröntgt werden soll. Nutze mindestens drei der vier Kriterien aus dem Abschnitt „Nutzen und Risiko abwägen“.
         points:
           - text: Der Nutzen ist genannt, zum Beispiel ob ein Bruch vorliegt und wie behandelt wird.
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen

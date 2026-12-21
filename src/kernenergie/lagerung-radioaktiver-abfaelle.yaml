@@ -3,7 +3,7 @@ title: Lagerung radioaktiver Abfälle
 description: "Erklären, warum radioaktive Abfälle sicher gelagert werden müssen, und ein Urteil zur Kernenergie begründen."
 competencies: [lagerung-radioaktiver-abfaelle]
 scope: |
-  Diese Seite lehrt, warum radioaktive Abfälle aus der Kernspaltung sehr lange sicher gelagert werden müssen, und endet mit einem eigenen Urteil. Die Abfälle enthalten Spaltprodukte und andere Stoffe mit verschiedenen Halbwertszeiten, von etwa 30 Jahren bei Cäsium-137 bis zu Hunderttausenden Jahren bei Technetium-99. Nach zehn Halbwertszeiten ist weniger als ein Tausendstel der Aktivität übrig. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen, Plutonium-239 braucht Hunderttausende Jahre. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man lagern muss. In Deutschland müssen nach Angaben des Bundesamts für die Sicherheit der nuklearen Entsorgung etwa 27 000 Kubikmeter hochradioaktive Abfälle in rund 1 750 Behältern langfristig sicher entsorgt werden, derzeit stehen sie in Zwischenlagern. Ein Endlager soll nach dem Standortauswahlgesetz die bestmögliche Sicherheit für eine Million Jahre gewährleisten, tief unter der Erde. Die Suche ist noch nicht abgeschlossen. Der Zeitplan ist unsicher, die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Offene Fragen sind, wie sicher man etwas für eine Million Jahre vorhersagen kann, wie man es kennzeichnet und wer entscheidet. Am Ende stehen zwei Urteile zur Kernenergie, die verschiedene Kriterien gewichten dürfen. Nicht auf dieser Seite: der Vergleich aller Kraftwerksarten.
+  Diese Seite lehrt, warum radioaktive Abfälle aus der Kernspaltung sehr lange sicher gelagert werden müssen, und endet mit einem eigenen Urteil. Die Abfälle enthalten Spaltprodukte und andere Stoffe mit verschiedenen Halbwertszeiten, von etwa 30 Jahren bei Cäsium-137 bis zu Hunderttausenden Jahren bei Technetium-99. Nach zehn Halbwertszeiten ist weniger als ein Tausendstel der Aktivität übrig. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen, Plutonium-239 braucht Hunderttausende Jahre. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man lagern muss. In Deutschland müssen nach Angaben des Bundesamts für die Sicherheit der nuklearen Entsorgung etwa 27 000 Kubikmeter hochradioaktive Abfälle in rund 1 750 Behältern langfristig sicher entsorgt werden, derzeit stehen sie in Zwischenlagern. Ein Endlager soll nach dem Standortauswahlgesetz die bestmögliche Sicherheit für eine Million Jahre gewährleisten, tief unter der Erde. Die Suche ist noch nicht abgeschlossen. Der Zeitplan ist unsicher, die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Offene Fragen sind, wie sicher man etwas für eine Million Jahre vorhersagen kann, wie man es kennzeichnet und wer entscheidet. Am Ende stehen zwei Urteile zur Kernenergie, die verschiedene Kriterien gewichten dürfen. Nicht auf dieser Seite: der Vergleich aller Kraftwerksarten.
 blocks:
   - type: section
     id: einstieg
@@ -21,17 +21,17 @@ blocks:
           - ["Strontium-90", "29 Jahre"]
           - ["Cäsium-137", "30 Jahre"]
           - ["Americium-241", "430 Jahre"]
-          - ["Plutonium-239", "24 000 Jahre"]
-          - ["Technetium-99", "210 000 Jahre"]
+          - ["Plutonium-239", "24 000 Jahre"]
+          - ["Technetium-99", "210 000 Jahre"]
   - type: section
     id: erklaerung
     title: Warum so lange?
     blocks:
       - type: text
         text: |
-          Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
+          Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
 
-          In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
+          In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
       - type: note
         title: Offene Fragen
         blocks:
@@ -55,7 +55,7 @@ blocks:
           s: { pick: 1, from: { data: abfallstoffe } }
           b: { pick: 1, from: { data: bruchteile } }
         task:
-          text: "{{s.name}} hat eine Halbwertszeit von {{s.t}} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {{b.text}} gesunken?"
+          text: "{{s.name}} hat eine Halbwertszeit von {{s.t}} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {{b.text}} gesunken? Schreibe die Zahl ohne Punkte und Leerzeichen."
         answer:
           value: "s.t * b.n"
           compare: { number: { format: integer, unit: "Jahre" } }
@@ -76,10 +76,10 @@ blocks:
         options:
           - text: Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.
             correct: false
-            info: Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.
+            info: Nach 30 Jahren ist die Hälfte übrig. Zähle, wie oft in 60 Jahren halbiert wird.
           - text: Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.
             correct: false
-            info: Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.
+            info: Die Angabe stimmt. Prüfe, was nach 60 Jahren noch da ist.
           - text: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
             correct: true
             info: Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
@@ -89,20 +89,29 @@ blocks:
         explanation: Nach zwei Halbwertszeiten ist noch ein Viertel übrig.
       - type: single-choice
         id: nach-1000-jahren
-        text: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
+        text: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
+        material:
+          - type: table
+            caption: Halbwertszeiten (gerundet)
+            header: ["Stoff", "Halbwertszeit"]
+            rows:
+              - ["Strontium-90", "29 Jahre"]
+              - ["Cäsium-137", "30 Jahre"]
+              - ["Americium-241", "430 Jahre"]
+              - ["Plutonium-239", "24 000 Jahre"]
         options:
           - text: Cäsium-137
             correct: false
-            info: Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
+            info: Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
           - text: Plutonium-239
             correct: true
-            info: Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
+            info: Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
           - text: Strontium-90
             correct: false
-            info: Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
+            info: Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
           - text: Americium-241
             correct: false
-            info: Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
+            info: Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
         explanation: Je länger die Halbwertszeit, desto weniger zerfällt.
       - type: multiple-choice
         id: offene-fragen
@@ -111,7 +120,7 @@ blocks:
           - text: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.
             correct: true
             info: So lange lässt sich nichts sicher vorhersagen.
-          - text: Ob Cäsium-137 radioaktiv ist.
+          - text: Ob Cäsium-137 überhaupt radioaktive Strahlung aussendet.
             correct: false
             info: Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
           - text: Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.
@@ -124,7 +133,7 @@ blocks:
       - type: open-task
         id: urteil-kernenergie
         task: |
-          Beurteile: Soll ein Land seinen Strom auch mit Kernkraftwerken erzeugen? Nenne mindestens drei Kriterien aus dem Abschnitt „Kriterien für ein Urteil“, wäge sie ab und entscheide dich. Schreibe vier bis acht Sätze.
+          Beurteile: Soll ein Land seinen Strom auch mit Kernkraftwerken erzeugen? Nenne mindestens drei Kriterien aus dem Abschnitt „Kriterien für ein Urteil“ dieser Seite, wäge sie ab und entscheide dich. Schreibe vier bis acht Sätze.
         points:
           - text: "Mindestens drei Kriterien sind genannt, zum Beispiel Kohlendioxid, Unfallrisiko, Abfall, Kosten, Versorgung."
             source: /kernenergie/lagerung-radioaktiver-abfaelle/#kriterien
