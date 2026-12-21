@@ -74,17 +74,17 @@ blocks:
     blocks:
       - type: matching
         id: strahlung-art
-        text: Ordne jeder Lage zu, was geschieht.
+        text: Ordne jeder Lage zu, was geschieht. Achte darauf, wo der radioaktive Stoff ist, nicht wie nah er dir ist.
         pairs:
-          - left: Eine Gamma-Quelle liegt im Schrank, du stehst davor.
+          - left: Eine Gamma-Quelle steckt verschlossen in deiner Jackentasche.
             right: Bestrahlung von außen
-          - left: Radioaktiver Staub liegt auf deiner Jacke.
+          - left: Nach einem Unfall liegt radioaktiver Staub auf deinen Schuhen.
             right: Kontamination
-          - left: Ein Alpha-Strahler ist in deinen Magen gelangt.
+          - left: Du atmest im Keller Luft mit dem Gas Radon ein.
             right: Aufnahme in den Körper
         distractors:
           - Abschirmung der Strahlung
-        explanation: Bei der Bestrahlung bleibt die Quelle draußen. Bei der Kontamination liegt sie auf der Oberfläche. Bei der Aufnahme sitzt sie im Körper.
+        explanation: Bei der Bestrahlung bleibt der Stoff in seiner Hülle draußen, auch wenn er nah ist. Bei der Kontamination liegt der Stoff selbst auf einer Oberfläche. Bei der Aufnahme gelangt er in den Körper, beim Radon mit der Atemluft.
       - type: single-choice
         id: alpha-innen-aussen
         text: Ein Alpha-Strahler liegt 30 cm von dir entfernt auf dem Tisch. Ein zweiter sitzt in deiner Lunge. Warum ist der zweite viel gefährlicher?
