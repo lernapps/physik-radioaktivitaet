@@ -55,8 +55,8 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 | Ablesung prüfen | `WuerfelAufgabe` art `fehler` | Kreuz auf der Kurve | Lage des Kreuzes |
 | Quelle bestimmen | `ZaehlrohrAufgabe` art `quelle` | Versuch mit Schirm, Abstand, Messbereich | verborgene Strahlungsart, Stärke |
 | Messreihe deuten | `ZaehlrohrAufgabe` art `messreihe` | vier Zeiger: ohne, Papier, Aluminium, Blei | Strahlungsart, Stärke |
-| Nettozählrate | `ZaehlrohrAufgabe` art `netto` | Zeiger ohne und mit Quelle, Bereich 0 bis 3 | Nullrate, Nettowert |
-| Abstand vorhersagen | `ZaehlrohrAufgabe` art `abstand` | Zeiger, Lineal mit zwei Abständen | Abstände, Nullrate, Nettowert |
+| Nettozählrate | `ZaehlrohrAufgabe` art `netto` | Zeiger ohne und mit Quelle, Bereich 0 bis 3 | Nullrate 0,3 bis 0,5, Nettowert 0,6 bis 2,4 |
+| Abstand vorhersagen | `ZaehlrohrAufgabe` art `abstand` | Zeiger ohne Quelle (Bereich 3) und mit Quelle im ersten Abstand (Bereich 30), Lineal mit zwei Abständen; Toleranz 0,15 oder 6 % | Abstände, Nullrate, Nettowert 4 bis 16; nur Fälle, in denen „halber Wert“ und „Nullrate mit geteilt“ falsch sind; fest gemischt, 67 verschiedene |
 | Tochterkern | `KernAufgabe` art `tochter` | Kasten mit Protonen und Neutronen, Zerfallsart auf dem Pfeil | echter Zerfall aus `Kern.ts` |
 | Zerfallsart erkennen | `KernAufgabe` art `zerfallsart` | Kerne vorher und nachher | Alpha, Beta, Gamma oder keiner |
 | Dasselbe Element | `KernAufgabe` art `element` | vier Atome als Kugelbild: ein Isotopenpaar, eine Falle mit gleicher Massenzahl, eine mit gleicher Neutronenzahl; vier Paare zur Wahl | Familie von Isotopen |
@@ -91,6 +91,8 @@ Jede Komponente wird beim ersten Einsatz mit einer kleinen Geschichte eingeführ
 | Komponente | Eingeführt auf | Geschichte | Bedienung | Begriffe und Beschriftung |
 |---|---|---|---|---|
 | `Kernmodell` | `atom-kern/atomaufbau` | Atom so groß wie ein Fußballstadion, Kern eine Erbse am Anstoßpunkt | `aufbau`: Auswahl „Atom“ mit Nuklidnamen; Vorgänge: Knöpfe „Ablauf zeigen“ (danach „Noch einmal ablaufen“), „Zurück zum Anfang“ | Kugel mit + = Proton, offene Kugel = Neutron, kleiner Ring mit − = Elektron; Legende nennt nur, was im Bild ist; Text unter dem Bild zählt die Teilchen |
+| `Zaehlrohr` | `messen/aktivitaet-zaehlrate` | im Keller knackt das Zählrohr auch ohne Quelle | Auswahl „Probe“ (Namen aus `beschriftung` oder „Probe 1“ …), Auswahl „Schirm zwischen Quelle und Zählrohr“, Regler „Abstand Quelle–Zählrohr“, Auswahl „Messbereich (Endausschlag in Impulsen je Sekunde)“ 3, 30, 300; je Seite nur, was sie in `stellbar` nennt | Quelle, Rohr, Lineal in cm, Schirmname am Schirm; Zeigerinstrument „Impulse je Sekunde“; Streifen „vor 10 s“ bis „jetzt“, ein Strich je Impuls; Zählrate, Nullrate, Impuls |
+| `ZaehlrohrAufgabe` | `messen/aktivitaet-zaehlrate` (art `netto`) | nur Fotos der Zeiger, keine notierten Werte | Zeigerinstrumente mit Titel („ohne Quelle“, „mit Quelle im ersten Abstand“, Schirmnamen); Feld „Deine Antwort (Einheit: Impulse je Sekunde)“ oder Auswahl der Strahlungsart; bei `quelle` ein Zaehlrohr mit verborgener Probe | Zählrate, Nullrate, Impulse je Sekunde; Strahlungsarten „nur Alpha“, „nur Beta“, „nur Gamma“, „Beta und Gamma“ |
 | `KernAufgabe` | `atom-kern/atomaufbau` (art `element`) | vier nachgebaute Atome ohne Namensschild | Auswahl „Deine Antwort“ oder Feld „Deine Antwort (Einheit: …)“; „Prüfen“ und „Neue Aufgabe“ vom Explainer | Kästen mit Nuklidnamen, „Massenzahl“, „Protonen“, „Neutronen“, „freie Neutronen“, „dazu 1 Neutron von außen“; Pfeil mit Vorgang („Spaltung“, Zerfallsart) |
 
 ## Sources

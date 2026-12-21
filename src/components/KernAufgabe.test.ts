@@ -7,7 +7,6 @@ import {
   generate,
   mistakes,
   naiv,
-  naive,
   params,
   reason,
   show,
@@ -16,6 +15,8 @@ import {
   wrong,
 } from "./KernAufgabe.ts";
 import type { Art } from "./KernAufgabe.ts";
+import * as Modul from "./KernAufgabe.ts";
+import { pruefeNaiv } from "../../test/aufgaben.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = (art: Art) => ({ art, frage: "Frage?" });
@@ -109,30 +110,7 @@ test("element: das Paar hat dieselbe Protonenzahl, das ähnliche dieselbe Massen
   }
 });
 
-for (const art of ARTEN)
-  test(`${art}: jeder naive Löser liegt einzeln auf mindestens 70 % falsch`, () => {
-    const anzahl = naive(generate(1, props(art))).length;
-    for (let i = 0; i < anzahl; i++) {
-      const falsch = seeds.filter((seed) => {
-        const t = generate(seed, props(art));
-        return !check(t, naive(t)[i] as string | number);
-      }).length;
-      expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
-    }
-  });
-
-for (const art of ARTEN)
-  test(`${art}: keine feste Antwort und nicht die größte Zahl trifft auf mehr als 30 %`, () => {
-    const loesungen = seeds.map((seed) => String(solution(generate(seed, props(art)))));
-    const haeufigste = Math.max(...[...new Set(loesungen)].map((l) => loesungen.filter((x) => x === l).length));
-    expect(haeufigste / seeds.length).toBeLessThanOrEqual(0.3);
-    const groesste = seeds.filter((seed) => {
-      const t = generate(seed, props(art));
-      const zahlen = describe(t, props(art), "de").task.match(/\d+/g)?.map(Number);
-      return typeof t.richtig === "number" && zahlen !== undefined && Math.max(...zahlen) === t.richtig;
-    }).length;
-    expect(groesste / seeds.length).toBeLessThanOrEqual(0.3);
-  });
+for (const art of ARTEN) pruefeNaiv(art, Modul, props(art));
 
 test("bilanz: Massenzahlen, Protonen und Neutronen bleiben erhalten, alle drei Fragen kommen vor", () => {
   for (const seed of seeds) {
