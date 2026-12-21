@@ -3,7 +3,7 @@ title: Kernspaltung
 description: "Die Kernspaltung beschreiben und erklären, wie ein Kernkraftwerk Energie gewinnt."
 competencies: [kernspaltung]
 scope: |
-  Diese Seite lehrt die Kernspaltung. Trifft ein langsames Neutron einen Kern von Uran-235, nimmt er es auf und spaltet sich in zwei kleinere Kerne, dazu kommen zwei bis drei freie Neutronen und viel Energie. Die Zahl der Protonen und die Zahl der Neutronen bleiben dabei insgesamt erhalten, das einfallende Neutron zählt mit. Die freien Neutronen können weitere Kerne spalten: Es entsteht eine Kettenreaktion, die sich je Generation vervielfacht, wenn jede Spaltung mehr als eine weitere auslöst. In einem Kernkraftwerk löst im Dauerbetrieb jede Spaltung im Mittel genau eine weitere aus: Regelstäbe, die Neutronen aufnehmen, halten das ein, und ein Moderator wie Wasser bremst die Neutronen. Die Energie wird als Wärme frei: Wärme erzeugt Dampf, Dampf treibt eine Turbine an, der Generator erzeugt Strom. Das Kugelmodell des Kerns ist vereinfacht und hat weniger Kugeln als ein echter Kern. Nicht auf dieser Seite: Fusion, Abfall und Endlager.
+  Diese Seite lehrt die Kernspaltung. Trifft ein langsames Neutron einen Kern von Uran-235, nimmt er es auf und spaltet sich in zwei kleinere Kerne, dazu kommen zwei bis drei freie Neutronen und viel Energie. Die Zahl der Protonen und die Zahl der Neutronen bleiben dabei insgesamt erhalten, das einfallende Neutron zählt mit. Die freien Neutronen können weitere Kerne spalten: Es entsteht eine Kettenreaktion, die sich je Generation vervielfacht, wenn jede Spaltung mehr als eine weitere auslöst. Die Massenzahlen stimmen vorher und nachher überein (235 + 1 = Summe der Bruchstücke und freien Neutronen). In einem Kernkraftwerk löst im Dauerbetrieb jede Spaltung im Mittel genau eine weitere aus: Von den freien Neutronen verlassen einige den Reaktor, Regelstäbe nehmen weitere auf, nur die übrigen spalten je einen Kern. Ein Moderator, in deutschen Kraftwerken Wasser, bremst die Neutronen, denn langsame Neutronen spalten Uran-235 besser; fehlt Wasser, gibt es weniger Spaltungen (gilt für wassermoderierte Reaktoren). Die Energie wird als Wärme frei: Wärme erzeugt Dampf, Dampf treibt eine Turbine an, der Generator erzeugt Strom. Das Kugelmodell des Kerns ist vereinfacht und hat weniger Kugeln als ein echter Kern. Nicht auf dieser Seite: Fusion, Abfall und Endlager.
 blocks:
   - type: section
     id: einstieg
@@ -28,11 +28,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Trifft ein Neutron einen Kern von **Uran-235**, nimmt der Kern es auf und spaltet sich in zwei kleinere Kerne. Dazu werden zwei oder drei Neutronen frei, und viel Energie. Ein Beispiel: Uran-235 und ein Neutron werden zu Barium-141, Krypton-92 und drei Neutronen. Protonen und Neutronen gehen dabei nicht verloren. Rechne das einfallende Neutron mit.
+          Trifft ein Neutron einen Kern von **Uran-235**, nimmt der Kern es auf und spaltet sich in zwei kleinere Kerne. Dazu werden zwei oder drei Neutronen frei, und viel Energie. Ein Beispiel: Uran-235 und ein Neutron werden zu Barium-141, Krypton-92 und drei Neutronen. Protonen und Neutronen gehen dabei nicht verloren. Darum stimmen die Massenzahlen: 235 + 1 = 141 + 92 + 3. Rechne das einfallende Neutron immer mit.
 
           Die freien Neutronen können weitere Kerne spalten. So entsteht eine **Kettenreaktion**. Löst jede Spaltung mehr als eine weitere aus, wächst sie in jeder Generation und gerät außer Kontrolle.
 
-          Im Kernkraftwerk löst jede Spaltung im Mittel genau eine weitere aus. **Regelstäbe** nehmen überschüssige Neutronen auf, ein **Moderator** wie Wasser bremst sie, denn langsame Neutronen spalten Uran-235 besser. Die Energie wird als Wärme frei. Sie erhitzt Wasser zu Dampf, der Dampf treibt eine Turbine an, und ein Generator erzeugt Strom.
+          Im Kernkraftwerk löst jede Spaltung im Mittel genau eine weitere aus. Von den freien Neutronen verlassen einige den Reaktor. **Regelstäbe** nehmen weitere auf. Nur die übrigen spalten neue Kerne, jedes Neutron einen. Ein **Moderator** bremst die Neutronen, denn langsame Neutronen spalten Uran-235 besser. In unseren Kraftwerken ist das Wasser. Fehlt Wasser, bleiben die Neutronen schnell, und es gibt weniger Spaltungen.
+
+          Die Energie wird als Wärme frei. Sie erhitzt Wasser zu Dampf, der Dampf treibt eine Turbine an, und ein Generator erzeugt Strom.
       - type: definition
         term: Kettenreaktion
         explanation: Die freien Neutronen einer Spaltung lösen weitere Spaltungen aus, Generation für Generation.
@@ -51,75 +53,86 @@ blocks:
         component: KernAufgabe
         props:
           art: bilanz
-          frage: Ein Neutron spaltet einen Kern Uran-235. Die Kästen zeigen die Teilchen vorher und nachher. Welche Zahl fehlt?
+          frage: Die Kästen zeigen eine Spaltung von Uran-235. Welche Zahl gehört an die Stelle des Fragezeichens?
         examples:
           accepted:
             - { answer: 2, seed: 1 }
+            - { answer: 137, seed: 2 }
           rejected:
             - { answer: 1, seed: 1 }
+            - { answer: 136, seed: 2 }
       - type: generated
         id: kettenreaktion
         given:
-          k: { oneOf: [2, 3] }
-          g: { oneOf: [5, 6, 7] }
+          N: { oneOf: [1000, 1200, 1500, 2000, 2500] }
+          f: { oneOf: [2.4, 2.5] }
+          L: { int: [300, 900], step: 50 }
+          Z: { int: [800, 2500], step: 100 }
+        where: ["Z <= N", "N - Z <= 200"]
         task:
-          text: "In der ersten Generation einer Kettenreaktion gibt es eine Spaltung. Jede Spaltung löst im Mittel {{k}} weitere aus. Wie viele Spaltungen gibt es in der {{g}}. Generation?"
+          text: "In einer Generation gibt es {{N}} Spaltungen. Jede setzt im Mittel {{f}} Neutronen frei. Davon verlassen {{L}} Neutronen den Reaktor, ohne etwas zu spalten. Die nächste Generation soll {{Z}} Spaltungen haben. Wie viele Neutronen müssen die Regelstäbe aufnehmen?"
         answer:
-          value: "pow(k, g - 1)"
-          compare: { number: { format: integer } }
+          value: "f * N - L - Z"
+          compare: { number: { format: integer, unit: "Neutronen" } }
         mistakes:
-          - value: "k * g"
-            message: Du hast die Zahl der Spaltungen mit der Generation malgenommen. Die Zahl wächst mit jeder Generation um den Faktor, nicht um denselben Betrag.
-          - value: "k * (g - 1)"
-            message: Du hast je Generation denselben Betrag dazugezählt. Jede Spaltung löst aber neue aus, die Zahl wird jedes Mal mit k malgenommen.
-          - value: "pow(k, g)"
-            message: Das ist eine Generation zu weit. In Generation 1 gibt es eine Spaltung, in Generation 2 sind es k.
-        hint: Schreibe Generation für Generation auf, wie viele Spaltungen es gibt.
+          - value: "f * N - L"
+            message: Du hast den Regelstäben alle übrigen Neutronen gegeben. Dann gäbe es keine weitere Spaltung. Jede Spaltung der nächsten Generation braucht ein Neutron.
+          - value: "f * N - Z"
+            message: Du hast die Neutronen vergessen, die den Reaktor verlassen. Auch sie spalten nichts.
+        hint: Rechne zuerst aus, wie viele Neutronen frei werden. Verteile sie dann auf drei Wege.
         steps:
-          - "Generation 1 hat 1 Spaltung. Jede Spaltung löst {{k}} aus: In jeder Generation mal {{k}}."
-          - "In Generation {{g}} wurde {{g}} minus 1 Mal mit {{k}} malgenommen. Das ergibt {{answer}} Spaltungen."
+          - "Frei werden {{f}} mal {{N}} Neutronen."
+          - "Davon verlassen {{L}} den Reaktor, und {{Z}} spalten neue Kerne. Den Rest, {{answer}} Neutronen, nehmen die Regelstäbe auf."
       - type: single-choice
         id: dauerbetrieb
-        text: "Jonas sagt: Ein Reaktor liefert nur Strom, wenn jede Spaltung mehr als eine weitere auslöst, sonst läuft nichts. Was stimmt?"
+        text: In der Tabelle stehen die Spaltungen in drei Reaktoren, Generation für Generation. Welcher läuft im Dauerbetrieb, und wie viele weitere Spaltungen löst dort eine Spaltung im Mittel aus?
+        material:
+          - type: table
+            caption: Spaltungen je Generation
+            header: [Generation, Reaktor A, Reaktor B, Reaktor C]
+            rows:
+              - ["1", "1 000", "1 000", "1 000"]
+              - ["2", "1 100", "900", "1 000"]
+              - ["3", "1 210", "810", "1 000"]
         options:
-          - text: Jonas hat recht, nur dann bleibt die Kettenreaktion am Laufen.
+          - text: Reaktor A, dort löst jede Spaltung im Mittel 1,1 weitere aus.
             correct: false
-            info: Bei mehr als einer Folgespaltung wächst die Reaktion von Generation zu Generation. Das wäre nicht mehr steuerbar.
-          - text: Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus.
+            info: In Reaktor A wächst die Zahl der Spaltungen in jeder Generation. Er gerät außer Kontrolle, wenn niemand eingreift.
+          - text: Reaktor C, dort löst jede Spaltung im Mittel keine weitere aus.
+            correct: false
+            info: Ohne Folgespaltungen gäbe es in Generation 2 keine Spaltung. Die Neutronen kommen aus den Spaltungen selbst.
+          - text: Reaktor C, dort löst jede Spaltung im Mittel genau eine weitere aus.
             correct: true
-            info: Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
-          - text: Es genügt, wenn jede zweite Spaltung eine weitere auslöst.
+            info: In Reaktor C bleibt die Zahl der Spaltungen von Generation zu Generation gleich.
+          - text: Reaktor B, dort löst jede Spaltung im Mittel 0,9 weitere aus.
             correct: false
-            info: Dann sinkt die Zahl der Spaltungen mit jeder Generation, und die Reaktion läuft aus.
-          - text: Im Reaktor löst keine Spaltung eine weitere aus, die Neutronen kommen von außen.
-            correct: false
-            info: Ohne Folgespaltungen gäbe es keine Kettenreaktion. Die Neutronen kommen aus den Spaltungen selbst.
-        explanation: Im Reaktor bleibt die Kettenreaktion stabil, wenn jede Spaltung im Mittel genau eine weitere auslöst.
+            info: In Reaktor B sinkt die Zahl der Spaltungen in jeder Generation. Die Kettenreaktion läuft aus.
+        explanation: Im Dauerbetrieb bleibt die Zahl der Spaltungen gleich. Dann löst jede Spaltung im Mittel genau eine weitere aus.
       - type: matching
         id: bauteile
-        text: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
+        text: Was geschieht, wenn ein Teil des Kernkraftwerks ausfällt? Ordne jedem Teil die Folge zu.
         pairs:
-          - { left: Regelstäbe, right: Aufnahme von Neutronen }
-          - { left: Moderator, right: Abbremsen der Neutronen }
-          - { left: Dampfturbine, right: Antrieb durch Dampf }
-          - { left: Generator, right: Umwandlung von Bewegung in Strom }
+          - { left: Regelstäbe, right: "mehr freie Neutronen, mehr Spaltungen" }
+          - { left: Moderator, right: "schnelle Neutronen, weniger Spaltungen" }
+          - { left: Dampfturbine, right: "Dampf vorhanden, keine Drehung" }
+          - { left: Generator, right: "Drehung vorhanden, kein Strom" }
         distractors:
-          - Erzeugung neuer Neutronen
-        explanation: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
+          - "langsame Neutronen, weniger Spaltungen"
+        explanation: Regelstäbe nehmen Neutronen auf, der Moderator bremst sie für mehr Spaltungen. Die Turbine wird vom Dampf gedreht, der Generator macht aus der Drehung Strom.
       - type: single-choice
         id: regelstaebe
-        text: Im Reaktor wird die Leistung zu hoch. Wie senkt man sie?
+        text: In einem Kernkraftwerk bremst Wasser die Neutronen. Ein Teil des Wassers verdampft, die Regelstäbe bleiben, wo sie sind. Was geschieht mit der Zahl der Spaltungen?
         options:
-          - text: Man zieht die Regelstäbe heraus, dann kühlt es ab.
+          - text: Es gibt mehr Spaltungen, denn heißes Uran spaltet sich leichter.
             correct: false
-            info: Ohne Regelstäbe bleiben mehr Neutronen übrig, die Leistung steigt.
-          - text: Man bremst die Neutronen stärker, damit sie sich nicht mehr treffen.
-            correct: false
-            info: Langsame Neutronen spalten Uran-235 besser. Das Bremsen erhöht die Spaltungen.
-          - text: Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf.
+            info: Die Temperatur des Urans entscheidet nicht. Es kommt darauf an, wie schnell die Neutronen sind.
+          - text: Es gibt weniger Spaltungen, denn weniger Neutronen werden gebremst.
             correct: true
-            info: Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
-          - text: Man wartet, die Kettenreaktion hört von selbst auf.
+            info: Ohne Wasser bleiben die Neutronen schnell. Schnelle Neutronen spalten Uran-235 schlechter.
+          - text: Es gibt mehr Spaltungen, denn schnelle Neutronen treffen härter.
             correct: false
-            info: Eine Kettenreaktion mit Folgespaltungen hört nicht von selbst auf. Man muss die Neutronen aufnehmen.
-        explanation: Regelstäbe nehmen Neutronen auf. Je tiefer sie sitzen, desto weniger Spaltungen folgen.
+            info: Bei Uran-235 ist es umgekehrt. Langsame Neutronen werden leichter aufgenommen.
+          - text: Es bleibt gleich, denn das Wasser kühlt nur und bremst nichts.
+            correct: false
+            info: Das Wasser kühlt und bremst zugleich. Es ist hier auch der Moderator.
+        explanation: Das Wasser ist der Moderator. Fehlt es, bleiben die Neutronen schnell, und die Kettenreaktion wird schwächer. Das gilt für Kraftwerke, die Wasser zum Bremsen nutzen.

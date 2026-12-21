@@ -1,7 +1,7 @@
 // Die Logik von KernAufgabe.vue: Aufgaben am Kernmodell. Rein und deterministisch: gleicher Seed, gleiche Aufgabe.
 // Anzeige und Prüfung rechnen mit Kern.ts. Die Zahlen einer Aufgabe stehen in der Zeichnung (Kästen mit
 // Teilchenzahlen, Kugelbilder), nicht im Aufgabentext.
-import { SPALTUNGEN, ZERFAELLE, nuklidName, tochter } from "./Kern.ts";
+import { ELEMENTE, SPALTUNGEN, ZERFAELLE, nuklidName, tochter } from "./Kern.ts";
 import type { Zerfallsart } from "./Kern.ts";
 import { mische, wahl, zahl, zufall } from "./Zufall.ts";
 
@@ -21,6 +21,8 @@ export interface Kasten {
   titel: string;
   p?: number | "?";
   n?: number | "?";
+  /** Die Massenzahl, wenn der Kasten sie nennt. */
+  a?: number | "?";
   /** Eine Zeile statt der Zahlen, zum Beispiel „? freie Neutronen“. */
   zeile?: string;
 }
@@ -204,16 +206,21 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
 function elementAufgabe(seed: number): Task {
   const next = zufall(seed);
   const f = wahl(next, FAMILIEN);
-  // der Fall hat die Massenzahl eines der beiden Isotope: der Reiz, nach der Zahl der Kugeln zu urteilen
+  // die erste Falle hat die Massenzahl eines der beiden Isotope: der Reiz, nach der Zahl der Kugeln zu urteilen
   const mitA = f.gleich.findIndex(([p, n]) => p + n === f.falle[0] + f.falle[1]);
   const rollA = mitA === 1 ? "g2" : "g1";
   const rollB = mitA === 1 ? "g1" : "g2";
+  // die zweite Falle hat so viele Neutronen wie das andere Isotop: der Reiz, nach den offenen Kugeln zu urteilen
+  const anderes = f.gleich[mitA === 1 ? 0 : 1];
+  const belegt = [...f.gleich, f.falle].map(([p, n]) => `${p}-${n}`);
+  const pN = [anderes[0] - 1, anderes[0] + 1].find((p) => p >= 1 && !belegt.includes(`${p}-${anderes[1]}`)) as number;
   const reihe = mische(next, [
     { p: f.gleich[0][0], n: f.gleich[0][1], rolle: "g1" },
     { p: f.gleich[1][0], n: f.gleich[1][1], rolle: "g2" },
     { p: f.falle[0], n: f.falle[1], rolle: "falle" },
+    { p: pN, n: anderes[1], rolle: "neutronen" },
   ]);
-  const namen = ["A", "B", "C"];
+  const namen = ["A", "B", "C", "D"];
   const atome = reihe.map((a, i) => ({ name: namen[i] as string, p: a.p, n: a.n }));
   const paar = (rollen: string[]) =>
     reihe
@@ -222,17 +229,18 @@ function elementAufgabe(seed: number): Task {
       .join(" und ");
   const richtig = paar(["g1", "g2"]);
   const aehnlich = paar(["falle", rollA]);
-  const dritte = paar(["falle", rollB]);
+  const gleicheN = paar(["neutronen", rollB]);
+  const fallen = paar(["falle", "neutronen"]);
   return {
     ...leer,
     art: "element",
     richtig,
     eingabe: "wahl",
-    optionen: [richtig, aehnlich, dritte]
+    optionen: [richtig, aehnlich, gleicheN, fallen]
       .sort()
       .map((w) => ({ wert: w, text: `Die Atome ${w} gehören zum selben Element.` })),
     einheit: "",
-    daten: { richtig, aehnlich },
+    daten: { richtig, aehnlich, gleicheN },
     atome,
   };
 }
@@ -241,34 +249,51 @@ function elementAufgabe(seed: number): Task {
 // Bilanz: Bei der Spaltung bleiben Protonen und Neutronen erhalten
 
 const URAN = { p: 92, n: 143 };
-const BILANZ_FRAGEN = ["frei", "protonen", "neutronen"] as const;
+/** Was gefragt ist: die Massenzahl des zweiten Bruchstücks, die Zahl der freien Neutronen, die Neutronen des zweiten Kerns. */
+const BILANZ_FRAGEN = ["masse", "frei", "neutronen"] as const;
+type BilanzFrage = (typeof BILANZ_FRAGEN)[number];
+
+const elementName = (p: number): string => ELEMENTE[p]?.name ?? `Element ${p}`;
+
+/**
+ * Die Kästen zeigen Massenzahlen, wie die Seite die Spaltung schreibt (Uran-235 und ein Neutron werden zu
+ * Barium-141, Krypton-92 und drei Neutronen). Gefragt ist abwechselnd eine Zahl, für die man die Erhaltung der
+ * Teilchen samt dem einfallenden Neutron braucht; bei den Neutronen auch N = A − Z und die Erhaltung der Protonen.
+ */
+// Alle Aufgaben: jede Spaltung in beiden Reihenfolgen (mal steht das schwere, mal das leichte Bruchstück vorn), mit
+// jeder Frage; fest gemischt, damit die Nummern 1 bis 67 lauter verschiedene Aufgaben sind und die Fragen wechseln.
+const BILANZ_POOL = mische(
+  zufall(235),
+  SPALTUNGEN.flatMap((s0) =>
+    [s0, { a: s0.b, b: s0.a, k: s0.k }].flatMap((s) => BILANZ_FRAGEN.map((frage) => ({ s, frage }))),
+  ),
+);
 
 function bilanzAufgabe(seed: number): Task {
-  const next = zufall(seed);
-  const s = wahl(next, SPALTUNGEN);
-  const frage = BILANZ_FRAGEN[(seed - 1) % BILANZ_FRAGEN.length] as (typeof BILANZ_FRAGEN)[number];
-  const rechts = (zeigeK: boolean, zeigeP: boolean, zeigeN: boolean): Kasten[] => [
-    { titel: nuklidName(s.a.p, s.a.n), p: s.a.p, n: s.a.n },
-    {
-      titel: zeigeP || zeigeN ? "zweiter Kern" : nuklidName(s.b.p, s.b.n),
-      p: zeigeP ? "?" : s.b.p,
-      n: zeigeN ? "?" : s.b.n,
-    },
-    { titel: "freie Neutronen", zeile: zeigeK ? "?" : String(s.k) },
+  const { s, frage } = BILANZ_POOL[(seed - 1) % BILANZ_POOL.length] as (typeof BILANZ_POOL)[number];
+  const aA = s.a.p + s.a.n;
+  const aB = s.b.p + s.b.n;
+  const kaesten: Kasten[] = [
+    { titel: "Uran-235", p: URAN.p, a: URAN.p + URAN.n, zeile: "dazu 1 Neutron von außen" },
+    frage === "neutronen"
+      ? { titel: nuklidName(s.a.p, s.a.n), p: s.a.p, a: aA }
+      : { titel: nuklidName(s.a.p, s.a.n), a: aA },
+    frage === "masse"
+      ? { titel: `${elementName(s.b.p)}-?`, a: "?" }
+      : frage === "neutronen"
+        ? { titel: nuklidName(s.b.p, s.b.n), a: aB, n: "?" }
+        : { titel: nuklidName(s.b.p, s.b.n), a: aB },
+    { titel: "freie Neutronen", zeile: frage === "frei" ? "Anzahl: ?" : `Anzahl: ${s.k}` },
   ];
-  const einheit = frage === "frei" ? "Neutronen" : frage === "protonen" ? "Protonen" : "Neutronen";
   return {
     ...leer,
     art: "bilanz",
-    richtig: frage === "frei" ? s.k : frage === "protonen" ? s.b.p : s.b.n,
+    richtig: frage === "masse" ? aB : frage === "frei" ? s.k : s.b.n,
     eingabe: "zahl",
     optionen: [],
-    einheit,
-    daten: { frage, pA: s.a.p, nA: s.a.n, pB: s.b.p, nB: s.b.n, k: s.k },
-    kaesten: [
-      { titel: "Uran-235", p: URAN.p, n: URAN.n, zeile: "dazu 1 Neutron von außen" },
-      ...rechts(frage === "frei", frage === "protonen", frage === "neutronen"),
-    ],
+    einheit: frage === "masse" ? "Massenzahl" : "Neutronen",
+    daten: { frage, pA: s.a.p, nA: s.a.n, pB: s.b.p, nB: s.b.n, k: s.k, aA, aB },
+    kaesten,
     pfeil: "Spaltung",
   };
 }
@@ -303,26 +328,44 @@ export function wrong(task: Task): Answer {
 }
 
 /**
- * Die Antwort, die ein Mensch nach einer Alltagsregel gibt, ohne die Seite: Alpha ist „vier“ und nimmt vier von
- * beiden Zahlen weg, das Elektron hat fast keine Masse und ändert nichts; dasselbe Element hat dieselbe Massenzahl;
- * ein Neutron hinein heißt ein Neutron heraus, und ein Bruchstück hat die Hälfte der Protonen.
+ * Die Antworten, die ein Mensch ohne die Seite gibt, je eine Alltagsregel. Die erste ist `naiv`.
+ * - tochter: Alpha ist „vier“ und nimmt vier von beiden Zahlen weg, das Elektron hat fast keine Masse und ändert nichts.
+ * - zerfallsart: immer „Gamma“, weil Strahlung ohne Änderung vertraut klingt.
+ * - element: (1) dasselbe Element hat gleich viele Kugeln im Kern; (2) es hat gleich viele Neutronen.
+ * - bilanz: (1) das einfallende Neutron vergessen; (2) die freien Neutronen vergessen oder „ein Neutron hinein, eines
+ *   heraus“; (3) mit der Uran-Zahl 235 rechnen, ohne Neutronen, und bei den Neutronen die Hälfte der Massenzahl nehmen.
  */
-export function naiv(task: Task): Answer {
+export function naive(task: Task): Answer[] {
   const d = task.daten;
   switch (task.art) {
     case "tochter": {
       const p = Number(d["p"]);
       const n = Number(d["n"]);
-      return d["zerfall"] === "alpha" ? pn(p - 4, n - 4) : pn(p, n);
+      return [d["zerfall"] === "alpha" ? pn(p - 4, n - 4) : pn(p, n)];
     }
     case "zerfallsart":
-      return "gamma";
+      return ["gamma"];
     case "element":
-      return String(d["aehnlich"]);
-    default:
-      return d["frage"] === "frei" ? 1 : d["frage"] === "protonen" ? URAN.p / 2 : URAN.n - Number(d["nA"]);
+      return [String(d["aehnlich"]), String(d["gleicheN"])];
+    default: {
+      const aA = Number(d["aA"]);
+      const aB = Number(d["aB"]);
+      const k = Number(d["k"]);
+      const nA = Number(d["nA"]);
+      switch (d["frage"] as BilanzFrage) {
+        case "masse":
+          return [235 - aA - k, 236 - aA, 235 - aA];
+        case "frei":
+          return [235 - aA - aB, 1, 1];
+        default:
+          return [URAN.n - nA - k, URAN.n + 1 - nA, Math.round(aB / 2)];
+      }
+    }
   }
 }
+
+/** Die Antwort nach der ersten Alltagsregel. */
+export const naiv = (task: Task): Answer => naive(task)[0] as Answer;
 
 export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
@@ -343,18 +386,29 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         ? "Dabei ändern sich die Zahlen der Protonen und Neutronen nicht. Vergleiche vorher und nachher: Hat sich etwas geändert?"
         : "Vergleiche die Protonen und die Neutronen vorher und nachher. Welche Zerfallsart verändert die Zahlen genau so?";
     case "element":
+      if (answer === task.daten["gleicheN"])
+        return "Du hast Atome mit gleich vielen Neutronen genommen. Das Element bestimmt aber nur die Zahl der Protonen.";
       return answer === task.daten["aehnlich"]
         ? "Du hast Atome mit gleich vielen Kugeln im Kern genommen. Das Element bestimmt aber nur die Zahl der Protonen."
         : "Zähle in jedem Atom nur die Protonen, die Kugeln mit dem Pluszeichen. Das Element hängt allein von dieser Zahl ab.";
-    default:
-      return falsch
-        ? "Du hast die Teilchen nicht vollständig gezählt. Bei der Spaltung bleiben die Protonen und die Neutronen insgesamt erhalten: Zähle links alles zusammen, auch das einfallende Neutron."
-        : "Zähle links alle Protonen und alle Neutronen zusammen, auch das einfallende Neutron. Rechts muss von jeder Sorte dieselbe Zahl stehen.";
+    default: {
+      const d = task.daten;
+      const [ohneNeutron, ohneFreie] = naive(task);
+      if (answer === ohneNeutron)
+        return "Du hast das Neutron von außen nicht mitgezählt. Es steckt nach der Spaltung in einem der Bruchstücke oder fliegt frei weg.";
+      if (answer === ohneFreie && d["frage"] !== "frei")
+        return "Du hast die freien Neutronen nicht mitgezählt. Auch sie gehören zu den Teilchen nach der Spaltung.";
+      if (d["frage"] === "neutronen")
+        return "Bestimme zuerst die Protonen des zweiten Kerns: Die Protonen bleiben erhalten. Die Massenzahl zählt Protonen und Neutronen zusammen.";
+      if (d["frage"] === "frei")
+        return "Ein Neutron hinein heißt nicht ein Neutron heraus. Vergleiche die Massenzahlen vorher, mit dem Neutron von außen, und nachher.";
+      return "Die Massenzahl zählt alle Protonen und Neutronen. Vorher und nachher ist ihre Summe gleich, wenn du alle Teilchen mitzählst.";
+    }
   }
 }
 
 const kastenText = (k: Kasten): string =>
-  `${k.titel}${k.p !== undefined ? `, ${k.p} Protonen` : ""}${k.n !== undefined ? `, ${k.n} Neutronen` : ""}${k.zeile ? `, ${k.zeile}` : ""}`;
+  `${k.titel}${k.a !== undefined ? `, Massenzahl ${k.a}` : ""}${k.p !== undefined ? `, ${k.p} Protonen` : ""}${k.n !== undefined ? `, ${k.n} Neutronen` : ""}${k.zeile ? `, ${k.zeile}` : ""}`;
 
 const lang = (task: Task): string => {
   if (task.art === "element")
@@ -396,13 +450,12 @@ const ABOUT: Record<Art, { task: string; mistake: string }> = {
     mistake: "Immer „Gamma“ gewählt, ohne die Zahlen zu vergleichen.",
   },
   element: {
-    task: "Drei Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören.",
+    task: "Vier Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören.",
     mistake: "Nach der Gesamtzahl der Kugeln im Kern entschieden, nicht nach der Zahl der Protonen.",
   },
   bilanz: {
-    task: "Eine Spaltung von Uran-235 mit einem Neutron, mit Teilchenzahlen. Das Kind gibt eine fehlende Zahl an: freie Neutronen, Protonen oder Neutronen eines Kerns.",
-    mistake:
-      "Das einfallende Neutron nicht mitgezählt oder angenommen, dass für ein Neutron hinein eines heraus kommt.",
+    task: "Eine Spaltung von Uran-235 mit einem Neutron von außen, in Kästen mit Massenzahlen. Das Kind gibt eine fehlende Zahl an: die Massenzahl des zweiten Bruchstücks, die Zahl der freien Neutronen oder die Neutronen des zweiten Kerns.",
+    mistake: "Das einfallende Neutron nicht mitgezählt.",
   },
 };
 

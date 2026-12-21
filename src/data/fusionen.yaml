@@ -1,43 +1,100 @@
-# Fusionen, bei denen Neutronen frei werden. links: die verschmelzenden Kerne mit Teilchen, frei: was frei wird, frage: was gefragt ist, cn: die Antwort, falsch: die Zahl, wenn man die freien Neutronen nicht abzieht.
+# Fusionen für fusion-bilanz. links: was verschmilzt (nur Namen, der Aufbau steht in der Tabelle der Seite), rechts: was entsteht, frage: was gefragt ist, art: a Neutronen im Heliumkern, b Teilchen im Heliumkern, c Neutronen vorher, d Teilchen vorher; cn: die Antwort, falsch: die Antwort, wenn man freie Teilchen mitrechnet oder nur einen Teil zählt, fehler: die Rückmeldung dazu.
 - {
-    links: "Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen)",
-    frei: "ein freies Neutron",
-    frage: "Wie viele Neutronen hat der Heliumkern?",
+    links: "Ein Kern Deuterium und ein Kern Tritium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Neutronen haben alle neuen Heliumkerne zusammen?",
+    art: a,
     cn: 2,
     falsch: 3,
+    fehler: "Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu.",
   }
 - {
-    links: "Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen)",
-    frei: "ein freies Neutron",
-    frage: "Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern?",
+    links: "Ein Kern Deuterium und ein Kern Tritium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen?",
+    art: b,
     cn: 4,
     falsch: 5,
+    fehler: "Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu.",
   }
 - {
-    links: "Zwei Kerne Deuterium (je 1 Proton, 1 Neutron)",
-    frei: "ein freies Neutron",
-    frage: "Wie viele Neutronen hat der Heliumkern?",
+    links: "Ein Kern Deuterium und ein Kern Tritium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
+    cn: 3,
+    falsch: 1,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
+  }
+- {
+    links: "Zwei Kerne Deuterium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Neutronen haben alle neuen Heliumkerne zusammen?",
+    art: a,
     cn: 1,
     falsch: 2,
+    fehler: "Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu.",
   }
 - {
-    links: "Zwei Kerne Deuterium (je 1 Proton, 1 Neutron)",
-    frei: "ein freies Neutron",
-    frage: "Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern?",
+    links: "Zwei Kerne Deuterium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen?",
+    art: b,
     cn: 3,
     falsch: 4,
+    fehler: "Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu.",
   }
 - {
-    links: "Zwei Kerne Tritium (je 1 Proton, 2 Neutronen)",
-    frei: "zwei freie Neutronen",
-    frage: "Wie viele Neutronen hat der Heliumkern?",
+    links: "Zwei Kerne Deuterium",
+    rechts: "ein Heliumkern und ein freies Neutron",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
     cn: 2,
-    falsch: 4,
+    falsch: 1,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
   }
 - {
-    links: "Zwei Kerne Tritium (je 1 Proton, 2 Neutronen)",
-    frei: "zwei freie Neutronen",
-    frage: "Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern?",
+    links: "Ein Kern Tritium und ein Kern Helium-3",
+    rechts: "ein Heliumkern und ein Kern Deuterium",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
+    cn: 3,
+    falsch: 2,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
+  }
+- {
+    links: "Ein Kern Lithium-6 und ein Neutron",
+    rechts: "ein Heliumkern und ein Kern Tritium",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
     cn: 4,
-    falsch: 6,
+    falsch: 3,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
+  }
+- {
+    links: "Ein Kern Lithium-6 und ein Kern Deuterium",
+    rechts: "zwei gleiche Heliumkerne",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
+    cn: 4,
+    falsch: 3,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
+  }
+- {
+    links: "Ein Kern Lithium-6 und ein Kern Tritium",
+    rechts: "zwei gleiche Heliumkerne und ein freies Neutron",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
+    cn: 5,
+    falsch: 3,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
+  }
+- {
+    links: "Zwei Kerne Lithium-6",
+    rechts: "drei gleiche Heliumkerne",
+    frage: "Wie viele Neutronen waren vor diesen Fusionen da?",
+    art: c,
+    cn: 6,
+    falsch: 3,
+    fehler: "Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach.",
   }

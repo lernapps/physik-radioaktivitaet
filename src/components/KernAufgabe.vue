@@ -52,6 +52,7 @@ const atome = computed(() =>
 );
 const zeilen = (k: Kasten): string[] => {
   const z: string[] = [];
+  if (k.a !== undefined) z.push(`Massenzahl ${k.a}`);
   if (k.p !== undefined) z.push(`${k.p} Protonen`);
   if (k.n !== undefined) z.push(`${k.n} Neutronen`);
   if (k.zeile) z.push(k.zeile);

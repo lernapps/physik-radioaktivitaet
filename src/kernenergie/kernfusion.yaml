@@ -31,6 +31,17 @@ blocks:
           Bei der **Kernfusion** verschmelzen zwei leichte Kerne zu einem schwereren. Dabei wird Energie frei, wie bei der Spaltung. In der Sonne verschmelzen Wasserstoffkerne zu Helium, auf einem anderen Weg als im Bild. Die Kerne sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur, in der Sonne etwa 15 Millionen Grad, und hohem Druck kommen sie sich nah genug.
 
           Auf der Erde ist das schwer zu erreichen. Heute liefert noch keine Fusionsanlage Strom, die Technik ist in der Forschung.
+      - type: table
+        caption: Kerne für die Fusion
+        header: [Kern, Protonen, Neutronen]
+        rows:
+          - [Deuterium, "1", "1"]
+          - [Tritium, "1", "2"]
+          - [Helium-3, "2", "1"]
+          - [Lithium-6, "3", "3"]
+      - type: text
+        text: |
+          Ein Heliumkern hat immer 2 Protonen. Wie viele Neutronen er hat, folgt aus der Bilanz: Protonen und Neutronen bleiben erhalten, was frei wegfliegt, zählt nicht mehr zum Kern.
       - type: text
         text: |
           Im Vergleich:
@@ -51,18 +62,19 @@ blocks:
         id: fusion-bilanz
         given:
           r: { pick: 1, from: { data: fusionen } }
+          m: { oneOf: [3, 4, 5, 6, 8, 10] }
         task:
-          text: "{{r.links}} verschmelzen. Es entstehen ein Heliumkern mit 2 Protonen und {{r.frei}}. {{r.frage}}"
+          text: "{{r.links}} verschmelzen. Es entstehen {{r.rechts}}. Das geschieht {{m}}-mal. {{r.frage}} Nutze die Tabelle „Kerne für die Fusion“ im Abschnitt „Fusion und Spaltung im Vergleich“."
         answer:
-          value: "r.cn"
+          value: "m * r.cn"
           compare: { number: { format: integer } }
         mistakes:
-          - value: "r.falsch"
-            message: Du hast alle Teilchen der beiden Ausgangskerne dem Heliumkern zugerechnet. Die freien Teilchen fliegen weg und gehören nicht mehr dazu.
-        hint: Zähle zuerst alle Neutronen vor der Fusion. Wie viele davon fliegen als freie Teilchen weg?
+          - value: "m * r.falsch"
+            message: "{{r.fehler}}"
+        hint: Schlage beide Teile in der Tabelle nach. Protonen und Neutronen bleiben erhalten, ein Heliumkern hat immer 2 Protonen.
         steps:
-          - "Zähle erst alles vor der Fusion. Die freien Teilchen gehören nicht zum Heliumkern."
-          - "Im Heliumkern bleiben {{answer}}."
+          - "Schlage nach, aus wie vielen Protonen und Neutronen die Teile vor der Fusion bestehen, und zähle zusammen."
+          - "Was frei wegfliegt, gehört nicht zu den Heliumkernen. Nimm das Ergebnis einer Fusion {{m}}-mal: {{answer}}."
       - type: single-choice
         id: warum-heiss
         text: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?

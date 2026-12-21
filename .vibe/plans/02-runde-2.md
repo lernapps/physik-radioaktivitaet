@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: runde-2
@@ -39,6 +39,7 @@ Lernende lösen keine Übung mehr ohne die Seite: Die Übungen aus Issue #2 (Lai
 - Nachtrag des Orchestrators: Übungs-IDs bleiben, auch wenn die Art einer Übung wechselt; ein gespeicherter Stand der alten Art darf die Seite nicht brechen (Test oder Browser-Check mit altem localStorage).
 - Nachtrag des Orchestrators: Jede Falle lehrt die Seite vorher. Fehlt der Gedanke auf der Seite, kommt ein kurzer Block dazu, oder die Falle fliegt raus. Mehrere naive Löser je Generator sind erlaubt; jeder liegt einzeln bei mindestens 70 % falsch.
 - Nachtrag des Orchestrators: Zusatztest je Generator: Keine konstante Antwort und nicht „die größte Zahl“ trifft bei mehr als 30 % der 67 Seeds. Aufgaben mit nur zwei Antworten möglichst vermeiden; bleibt eine, Begründung im Bericht.
+- `scope`: bleibt (Entscheidung aus Plan 01, wegen `open-task`); jede geänderte Seite passt ihr `scope` an.
 - Bericht: `.vibe/laientest.md` hat schon Abschnitte „Runde 1“ bis „Runde 3“ der ersten Version. Sie werden unter „Erste Version“ zusammengefasst; der neue Abschnitt heißt „Runde 2“. (guess)
 
 ## Notes
@@ -172,12 +173,12 @@ Muster des Leitfadens bleiben (Abschnitte `einstieg`, `erklaerung`, `ausprobiere
 - [x] (skipped: Branch runde-2 ab origin/main schon angelegt, Auftrag des Orchestrators) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite kernenergie/kernspaltung: bilanz, kettenreaktion, dauerbetrieb, bauteile, regelstaebe schwerer, je mit naivem Löser (67 Seeds, mehrere Löser je mindestens 70 % falsch) und fehlendem Gedanken als kurzer Block; dazu atom-kern/atomaufbau: Geschichte für Kernmodell und KernAufgabe, Komponentenliste im Leitfaden. Selbst, kein Sub-Agent.
+- [x] Musterseite kernenergie/kernspaltung: bilanz, kettenreaktion, dauerbetrieb, bauteile, regelstaebe schwerer, je mit naivem Löser (67 Seeds, mehrere Löser je mindestens 70 % falsch) und fehlendem Gedanken als kurzer Block; dazu atom-kern/atomaufbau: Geschichte für Kernmodell und KernAufgabe, Komponentenliste im Leitfaden. Selbst, kein Sub-Agent.
 - [ ] Laientest (fremder Sub-Agent, nur Adresse, Klasse, Brief) und Fachprüfung (zweiter Sub-Agent) auf kernspaltung und atomaufbau; Funde beheben, in .vibe/laientest.md Abschnitt Runde 2 (alte Runden unter Erste Version gebündelt).
 - [ ] Kapitel atom-kern: Rest der Laientest-Funde (radioaktivitaet), Kernmodell ohne Ungenutztes (Legende, Arten), Begriffe gleich. Selbst.
 - [ ] Kapitel messen: Geschichte für Zaehlrohr und ZaehlrohrAufgabe auf aktivitaet-zaehlrate, Liste im Leitfaden, Ungenutztes entfernen (Messbereiche, Schirme, Quellen je Seite), Laientest Kapitel 2 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.

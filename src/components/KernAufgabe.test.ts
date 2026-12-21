@@ -7,6 +7,7 @@ import {
   generate,
   mistakes,
   naiv,
+  naive,
   params,
   reason,
   show,
@@ -102,8 +103,45 @@ test("element: das Paar hat dieselbe Protonenzahl, das ähnliche dieselbe Massen
     expect(a.p).toBe(b.p);
     expect(a.n).not.toBe(b.n);
     expect(t.richtig).not.toBe(t.daten["aehnlich"]);
-    expect(new Set(t.optionen.map((o) => o.wert)).size).toBe(3);
+    expect(t.richtig).not.toBe(t.daten["gleicheN"]);
+    expect(new Set(t.atome.map((q) => `${q.p}-${q.n}`)).size).toBe(4);
+    expect(new Set(t.optionen.map((o) => o.wert)).size).toBe(4);
   }
+});
+
+for (const art of ARTEN)
+  test(`${art}: jeder naive Löser liegt einzeln auf mindestens 70 % falsch`, () => {
+    const anzahl = naive(generate(1, props(art))).length;
+    for (let i = 0; i < anzahl; i++) {
+      const falsch = seeds.filter((seed) => {
+        const t = generate(seed, props(art));
+        return !check(t, naive(t)[i] as string | number);
+      }).length;
+      expect(falsch / seeds.length).toBeGreaterThanOrEqual(0.7);
+    }
+  });
+
+for (const art of ARTEN)
+  test(`${art}: keine feste Antwort und nicht die größte Zahl trifft auf mehr als 30 %`, () => {
+    const loesungen = seeds.map((seed) => String(solution(generate(seed, props(art)))));
+    const haeufigste = Math.max(...[...new Set(loesungen)].map((l) => loesungen.filter((x) => x === l).length));
+    expect(haeufigste / seeds.length).toBeLessThanOrEqual(0.3);
+    const groesste = seeds.filter((seed) => {
+      const t = generate(seed, props(art));
+      const zahlen = describe(t, props(art), "de").task.match(/\d+/g)?.map(Number);
+      return typeof t.richtig === "number" && zahlen !== undefined && Math.max(...zahlen) === t.richtig;
+    }).length;
+    expect(groesste / seeds.length).toBeLessThanOrEqual(0.3);
+  });
+
+test("bilanz: Massenzahlen, Protonen und Neutronen bleiben erhalten, alle drei Fragen kommen vor", () => {
+  for (const seed of seeds) {
+    const t = generate(seed, props("bilanz"));
+    const d = t.daten;
+    expect(Number(d["aA"]) + Number(d["aB"]) + Number(d["k"])).toBe(236);
+  }
+  const verschieden = new Set(seeds.map((s) => JSON.stringify(generate(s, props("bilanz")).kaesten)));
+  expect(verschieden.size).toBeGreaterThanOrEqual(60);
 });
 
 test("bilanz: Protonen und Neutronen bleiben erhalten", () => {
@@ -114,5 +152,5 @@ test("bilanz: Protonen und Neutronen bleiben erhalten", () => {
     expect(Number(d["nA"]) + Number(d["nB"]) + Number(d["k"])).toBe(144);
   }
   const fragen = new Set(seeds.map((s) => generate(s, props("bilanz")).daten["frage"]));
-  expect(fragen).toEqual(new Set(["frei", "protonen", "neutronen"]));
+  expect(fragen).toEqual(new Set(["masse", "frei", "neutronen"]));
 });

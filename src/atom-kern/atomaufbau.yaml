@@ -13,7 +13,9 @@ blocks:
         text: |
           Nach dieser Seite kannst du den Aufbau eines Atoms beschreiben und Protonen, Neutronen und Elektronen unterscheiden. Du kennst schon den Kern in der Mitte und die Elektronen in der Hülle.
 
-          Wähle nacheinander die Atome und zähle: Wie viele Kugeln mit Pluszeichen, wie viele offene Kugeln, wie viele kleine Ringe? Vergleiche Kohlenstoff-12 mit Kohlenstoff-14.
+          Stell dir vor, ein Atom wäre so groß wie ein Fußballstadion. Der Kern wäre dann eine Erbse am Anstoßpunkt. Die Elektronen flögen irgendwo über den Rängen. Wir holen jetzt den Kern so nah heran, dass du seine Teilchen zählen kannst.
+
+          Im Bild ist eine Kugel mit Pluszeichen ein Proton, eine offene Kugel ein Neutron, ein kleiner Ring mit Minus ein Elektron. Oben wählst du ein Atom, darunter steht, wie viele Teilchen es hat. Zähle bei jedem Atom die drei Sorten. Vergleiche Kohlenstoff-12 mit Kohlenstoff-14.
       - type: vue-component
         id: atome-ansehen
         component: Kernmodell
@@ -74,18 +76,21 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Stell dir vor, jemand hat vier Atome aus Kugeln nachgebaut und die Schilder mit den Namen verloren. Zwei davon sind dasselbe Element. Du findest sie, indem du zählst. In dieser Aufgabe siehst du die vier Atome und wählst ein Paar. „Neue Aufgabe“ gibt dir andere Atome.
       - type: vue-component
         id: gleiches-element
         component: KernAufgabe
         props:
           art: element
-          frage: Drei Atome sind als Kugelbild gezeichnet. Zwei von ihnen gehören zum selben Element. Welche?
+          frage: Vier Atome sind als Kugelbild gezeichnet. Zwei von ihnen gehören zum selben Element. Welche?
         examples:
           accepted:
-            - { answer: "A und C", seed: 1 }
-          rejected:
             - { answer: "A und B", seed: 1 }
-            - { answer: "B und C", seed: 2 }
+          rejected:
+            - { answer: "A und D", seed: 1 }
+            - { answer: "B und C", seed: 1 }
       - type: generated
         id: neutronenzahl
         given:

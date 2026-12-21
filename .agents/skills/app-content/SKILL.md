@@ -43,7 +43,9 @@ Die Karte verlangt `aktivitaet-zaehlrate` nur nach `radioaktivitaet`; sie steht 
 
 Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Keine Übung, auch nicht die erste, ist aus Alltag, Titel oder absurden Optionen lösbar; falsche Optionen sind echte Fehlvorstellungen und gleich lang; Werte liegen nah beieinander; bei einer Zeichnung stehen die Werte nicht im Aufgabentext; die Rückmeldung nennt Fehler und Weg, nie das Ergebnis; Messgeräte zeigen Zeiger und Skala; ist der Baustein selbst Ablesen oder Einsetzen, prüft die Aufgabe, was nur die Seite lehrt (Fehler in einer Auswertung finden, Gerät wählen, Vorhersage mit Begründung).
 
-- Zu jedem `generated`-Block gehört ein naiver Löser in `test/naiv/<kapitel>.ts` (Standardexport: Block-ID → Löser, Alltagsregel als Kommentar); `test/naiv.test.ts` verlangt mindestens 70 % falsche Antworten auf den Seeds 1 bis 67 und schlägt fehl, wenn ein Block keinen Löser hat. Aufgabenkomponenten testen ihre `naiv`-Funktion in ihrer Testdatei.
+- Zu jedem `generated`-Block gehören naive Löser in `test/naiv/<kapitel>.ts` (Standardexport: Block-ID → Löser oder Liste von Lösern, je mit der Alltagsregel als Kommentar). Ein naiver Löser antwortet ohne die Seite: Alltag, erste oder größte Zahl, geratene Richtung, eine Vorsilbe. `test/naiv.test.ts` verlangt für jeden Löser einzeln mindestens 70 % falsche Antworten auf den Seeds 1 bis 67, dass keine feste Antwort und nicht die größte Zahl des Aufgabentexts auf mehr als 30 % trifft, und schlägt fehl, wenn ein Block keinen Löser hat. Aufgabenkomponenten exportieren `naive(task)` (Liste) und `naiv(task)` (die erste) und testen dasselbe in ihrer Testdatei.
+- Jede Falle lehrt die Seite vorher: Braucht eine Übung einen Gedanken, steht er in `erklaerung` (zum Beispiel die Bilanz der Massenzahlen 235 + 1 = 141 + 92 + 3, die Wege der freien Neutronen, der Moderator in wassermoderierten Kraftwerken). Ein Tabellenwert allein ist keine Physik: Er ist Zutat einer Überlegung der Seite.
+- Übungs-IDs bleiben, auch wenn die Art einer Übung wechselt.
 
 | Muster | Form | Fest | Variabel |
 |---|---|---|---|
@@ -57,12 +59,13 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 | Abstand vorhersagen | `ZaehlrohrAufgabe` art `abstand` | Zeiger, Lineal mit zwei Abständen | Abstände, Nullrate, Nettowert |
 | Tochterkern | `KernAufgabe` art `tochter` | Kasten mit Protonen und Neutronen, Zerfallsart auf dem Pfeil | echter Zerfall aus `Kern.ts` |
 | Zerfallsart erkennen | `KernAufgabe` art `zerfallsart` | Kerne vorher und nachher | Alpha, Beta, Gamma oder keiner |
-| Dasselbe Element | `KernAufgabe` art `element` | drei Atome als Kugelbild, eines mit gleicher Massenzahl | Familie von Isotopen |
-| Teilchenbilanz | `KernAufgabe` art `bilanz` | Uran-235 mit Neutron, zwei Bruchstücke | fehlende Zahl, echte Spaltung |
+| Dasselbe Element | `KernAufgabe` art `element` | vier Atome als Kugelbild: ein Isotopenpaar, eine Falle mit gleicher Massenzahl, eine mit gleicher Neutronenzahl; vier Paare zur Wahl | Familie von Isotopen |
+| Teilchenbilanz | `KernAufgabe` art `bilanz` | Kästen mit Massenzahlen: Uran-235 und 1 Neutron von außen, zwei Bruchstücke, freie Neutronen | gefragt: Massenzahl des zweiten Bruchstücks, freie Neutronen oder Neutronen des zweiten Kerns (mit Protonenzahl, N = A − Z); 24 echte Spaltungen aus `Kern.ts` in beiden Reihenfolgen, 144 verschiedene Aufgaben |
 | Neutronenzahl | `generated` `neutronenzahl` | N = A − Z aus `src/data/isotope.yaml` | Nuklid |
 | Elektronenzahl | `generated` `elektronenzahl` | neutral: Elektronen gleich Protonen, `src/data/isotope.yaml` | Nuklid |
-| Kettenreaktion | `generated` `kettenreaktion` | k Folgespaltungen je Spaltung | k, Generation |
-| Fusionsbilanz | `generated` `fusion-bilanz` | Teilchen im Heliumkern, `src/data/fusionen.yaml` | Reaktion, Frage |
+| Neutronen verteilen | `generated` `kettenreaktion` | frei werdende Neutronen = Neutronen je Spaltung mal Spaltungen; sie verlassen den Reaktor, werden von Regelstäben aufgenommen oder spalten je einen Kern | Spaltungen, Neutronen je Spaltung (2,4 oder 2,5), Verlust, Ziel der nächsten Generation |
+| Dauerbetrieb | `single-choice` `dauerbetrieb` mit Tabelle als `material` | drei Reaktoren, Spaltungen je Generation | – |
+| Fusionsbilanz | `generated` `fusion-bilanz` | Aufbau der Kerne nur in der Tabelle „Kerne für die Fusion“ der Seite; Reaktion nennt nur Namen; mal der Zahl der Fusionen | Reaktion und Frage aus `src/data/fusionen.yaml`, Zahl der Fusionen |
 | Abklingzeit | `generated` `abklingzeit` | Zeit bis zu einem Bruchteil, `abfallstoffe.yaml`, `bruchteile.yaml` | Stoff, Bruchteil |
 | Urteil | `open-task` | Kriterien offen, mehr als ein Ergebnis | Fall |
 | Fehlvorstellung | `single-choice`, `multiple-choice`, `true-false`, `matching`, `ordering` | Frage der Stufe | Optionen mit `info` |
@@ -80,6 +83,15 @@ Die Seiten zu Halbwertszeit (Kapitel 3) und zu Strahlenschutz und Medizin (Kapit
 - Rechenkerne: `Zerfall.ts` (Würfel, Kurve), `Zaehlen.ts` (Zählrate), `Kern.ts` (Kugeln, Zerfälle, Szenen), `Zufall.ts` (Zufall je Seed, mischt den Seed). Anzeige und Prüfung rechnen mit demselben Code.
 - Jede Auswahlgruppe hat einen Namen je Komponente (`useId`), sonst stören sich mehrere Aufgaben auf einer Seite.
 - Jede Komponente bleibt unter 20 kB gzip.
+
+## Komponenten: Bedienung, Begriffe, Beschriftung
+
+Jede Komponente wird beim ersten Einsatz mit einer kleinen Geschichte eingeführt („Stell dir vor, …“), danach steht, was man sieht und was man bedient. Spätere Seiten nutzen dieselben Wörter.
+
+| Komponente | Eingeführt auf | Geschichte | Bedienung | Begriffe und Beschriftung |
+|---|---|---|---|---|
+| `Kernmodell` | `atom-kern/atomaufbau` | Atom so groß wie ein Fußballstadion, Kern eine Erbse am Anstoßpunkt | `aufbau`: Auswahl „Atom“ mit Nuklidnamen; Vorgänge: Knöpfe „Ablauf zeigen“ (danach „Noch einmal ablaufen“), „Zurück zum Anfang“ | Kugel mit + = Proton, offene Kugel = Neutron, kleiner Ring mit − = Elektron; Legende nennt nur, was im Bild ist; Text unter dem Bild zählt die Teilchen |
+| `KernAufgabe` | `atom-kern/atomaufbau` (art `element`) | vier nachgebaute Atome ohne Namensschild | Auswahl „Deine Antwort“ oder Feld „Deine Antwort (Einheit: …)“; „Prüfen“ und „Neue Aufgabe“ vom Explainer | Kästen mit Nuklidnamen, „Massenzahl“, „Protonen“, „Neutronen“, „freie Neutronen“, „dazu 1 Neutron von außen“; Pfeil mit Vorgang („Spaltung“, Zerfallsart) |
 
 ## Sources
 

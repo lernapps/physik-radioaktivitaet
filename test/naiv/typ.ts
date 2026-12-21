@@ -2,3 +2,5 @@
 export type Wert = number | string | boolean | Wert[] | { [feld: string]: Wert };
 /** Ein naiver Löser: rechnet nach einer Alltagsregel ohne Seitenwissen und gibt die Antwort des Blocks zurück. */
 export type Naiv = (werte: Record<string, Wert>) => Wert;
+/** Ein Block darf mehrere naive Löser haben (Alltag, Dreisatz …); jeder liegt einzeln meistens falsch. */
+export type Naive = Naiv | Naiv[];
