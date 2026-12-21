@@ -156,7 +156,7 @@ blocks:
         points:
           - text: Der Nutzen ist genannt, zum Beispiel ob das Bild die Behandlung ändert oder eine seltene schwere Ursache ausschließt.
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
-          - text: Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 33 Tage).
+          - text: Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung, mit der Rechnung dazu.
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
           - text: Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze (Wartezeit).
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen

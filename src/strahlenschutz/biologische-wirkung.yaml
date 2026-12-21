@@ -139,7 +139,7 @@ blocks:
             message: "Du hast nur die Zahlen verglichen. Achte auf die Einheit: 1 mSv sind 1000 µSv."
           - value: "reverse(map(sortBy(es, msv), anzeige))"
             message: "Die Reihenfolge ist umgekehrt."
-        hint: "Rechne alle Dosen in µSv um."
+        hint: "Rechne alle Dosen in µSv um: 1 mSv sind 1 000 µSv."
         steps:
           - "Rechne um: 1 mSv sind 1000 µSv."
           - "Von klein nach groß: {{answer}}."

@@ -77,7 +77,7 @@ blocks:
           - "Was frei wegfliegt, gehört nicht zu den Heliumkernen. Nimm das Ergebnis einer Fusion {{m}}-mal: {{answer}}."
       - type: single-choice
         id: warum-heiss
-        text: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?
+        text: Warum muss ein Stoff für die Fusion sehr heiß sein und unter hohem Druck stehen?
         options:
           - text: Die Neutronen schmelzen erst bei sehr hoher Temperatur.
             correct: false
