@@ -38,7 +38,7 @@ export interface Task {
   kaesten: Kasten[];
   /** Was auf dem Pfeil steht. */
   pfeil: string;
-  /** Bei `element`: die drei Atome mit Protonen und Neutronen. */
+  /** Bei `element`: die vier Kerne mit Protonen und Neutronen. */
   atome: { name: string; p: number; n: number }[];
 }
 
@@ -252,7 +252,7 @@ function elementAufgabe(seed: number): Task {
     eingabe: "wahl",
     optionen: [richtig, aehnlich, gleicheN, vierte]
       .sort()
-      .map((w) => ({ wert: w, text: `Die Atome ${w} gehören zum selben Element.` })),
+      .map((w) => ({ wert: w, text: `Die Kerne ${w} gehören zum selben Element.` })),
     einheit: "",
     daten: { richtig, aehnlich, gleicheN },
     atome,
@@ -401,10 +401,10 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         : "Vergleiche die Protonen und die Neutronen vorher und nachher. Welche Zerfallsart verändert die Zahlen genau so?";
     case "element":
       if (answer === task.daten["gleicheN"])
-        return "Du hast Atome mit gleich vielen Neutronen genommen. Das Element bestimmt aber nur die Zahl der Protonen.";
+        return "Du hast Kerne mit gleich vielen Neutronen genommen. Das Element bestimmt aber nur die Zahl der Protonen.";
       return answer === task.daten["aehnlich"]
-        ? "Du hast Atome mit gleich vielen Kugeln im Kern genommen. Das Element bestimmt aber nur die Zahl der Protonen."
-        : "Zähle in jedem Atom nur die Protonen, die Kugeln mit dem Pluszeichen. Das Element hängt allein von dieser Zahl ab.";
+        ? "Du hast Kerne mit gleich vielen Kugeln im Kern genommen. Das Element bestimmt aber nur die Zahl der Protonen."
+        : "Zähle in jedem Kern nur die Protonen, die Kugeln mit dem Pluszeichen. Das Element hängt allein von dieser Zahl ab.";
     default: {
       const d = task.daten;
       const [ohneNeutron, ohneFreie] = naive(task);
@@ -425,8 +425,7 @@ const kastenText = (k: Kasten): string =>
   `${k.titel}${k.a !== undefined ? `, Massenzahl ${k.a}` : ""}${k.p !== undefined ? `, ${k.p} Protonen` : ""}${k.n !== undefined ? `, ${k.n} Neutronen` : ""}${k.zeile ? `, ${k.zeile}` : ""}`;
 
 const lang = (task: Task): string => {
-  if (task.art === "element")
-    return task.atome.map((a) => `Atom ${a.name}: ${pnText(a.p, a.n)}, ${a.p} Elektronen`).join("; ") + ".";
+  if (task.art === "element") return task.atome.map((a) => `Kern ${a.name}: ${pnText(a.p, a.n)}`).join("; ") + ".";
   return `${task.kaesten.map(kastenText).join(" → ")} (${task.pfeil}).`;
 };
 
@@ -464,7 +463,7 @@ const ABOUT: Record<Art, { task: string; mistake: string }> = {
     mistake: "Immer „Gamma“ gewählt, ohne die Zahlen zu vergleichen.",
   },
   element: {
-    task: "Vier Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören.",
+    task: "Vier Atomkerne als Kugelbild, ohne Hülle. Das Kind wählt, welche zwei zum selben Element gehören.",
     mistake: "Nach der Gesamtzahl der Kugeln im Kern entschieden, nicht nach der Zahl der Protonen.",
   },
   bilanz: {

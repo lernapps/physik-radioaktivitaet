@@ -8,7 +8,7 @@
 // Beispiel: { name: "Alphazerfall", art: alpha }, { name: "Kohlenstoff", art: aufbau, atome: [{ protonen: 6, neutronen: 6 }] }
 import { computed, onBeforeUnmount, onMounted, ref, useId } from "vue";
 import Kugelbild from "./Kugelbild.vue";
-import { DAUER_MS, ELEMENTE, atomBild as atomZeichnung, nuklidKurz, nuklidName, szene } from "./Kern.ts";
+import { DAUER_MS, atomBild as atomZeichnung, nuklidName, szene } from "./Kern.ts";
 
 // jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
 const gruppe = useId();
@@ -63,10 +63,9 @@ onBeforeUnmount(stopp);
 const atomBild = computed(() => atomZeichnung(atom.value.protonen, atom.value.neutronen, { x: 150, y: 96 }));
 const aufbauText = computed(
   () =>
-    `${nuklidName(atom.value.protonen, atom.value.neutronen)} (${nuklidKurz(atom.value.protonen, atom.value.neutronen)}): Der Kern hat ${atom.value.protonen} Protonen und ${atom.value.neutronen} Neutronen, die Hülle ${atom.value.protonen} Elektronen. Das Bild ist nicht maßstäblich: In Wirklichkeit ist die Hülle etwa 10 000-mal weiter als der Kern.`,
+    `${nuklidName(atom.value.protonen, atom.value.neutronen)}: Der Kern hat ${atom.value.protonen} Protonen und ${atom.value.neutronen} Neutronen, die Hülle ${atom.value.protonen} Elektronen. Das Bild ist nicht maßstäblich: In Wirklichkeit ist das Atom etwa 10\u00a0000-mal so groß wie der Kern.`,
 );
 const vorgang = computed(() => (props.art === "aufbau" ? undefined : szene(props.art, t.value)));
-const symbol = (p: number) => ELEMENTE[p]?.symbol ?? "?";
 </script>
 
 <template>
@@ -88,7 +87,6 @@ const symbol = (p: number) => ELEMENTE[p]?.symbol ?? "?";
         legende
       />
       <p class="text" aria-live="polite">{{ aufbauText }}</p>
-      <p class="zahl">Symbol: {{ symbol(atom.protonen) }}</p>
     </template>
     <template v-else-if="vorgang">
       <Kugelbild
@@ -118,8 +116,7 @@ const symbol = (p: number) => ELEMENTE[p]?.symbol ?? "?";
   display: grid;
   gap: 0.5rem;
 }
-.text,
-.zahl {
+.text {
   margin: 0;
 }
 fieldset {

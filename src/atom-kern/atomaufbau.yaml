@@ -15,7 +15,7 @@ blocks:
 
           Stell dir vor, ein Atom wäre so groß wie ein Fußballstadion. Der Kern wäre dann eine Erbse am Anstoßpunkt. Die Elektronen flögen irgendwo über den Rängen. Wir holen jetzt den Kern so nah heran, dass du seine Teilchen zählen kannst.
 
-          Im Bild ist eine Kugel mit Pluszeichen ein Proton, eine offene Kugel ein Neutron, ein kleiner Ring mit Minus ein Elektron. Oben wählst du ein Atom, darunter steht, wie viele Teilchen es hat. Zähle bei jedem Atom die drei Sorten. Vergleiche Kohlenstoff-12 mit Kohlenstoff-14.
+          Im Bild ist eine Kugel mit Pluszeichen ein Proton, eine offene Kugel ein Neutron, ein kleiner Ring mit Minus ein Elektron. Oben wählst du ein Atom, darunter steht, wie viele Teilchen es hat. Wähle Kohlenstoff-12 und Kohlenstoff-14 nacheinander: Was bleibt gleich, was ändert sich?
       - type: vue-component
         id: atome-ansehen
         component: Kernmodell
@@ -37,7 +37,7 @@ blocks:
         text: |
           Im Kern liegen zwei Sorten Teilchen. **Protonen** sind positiv geladen, **Neutronen** haben keine Ladung. Um den Kern liegen die **Elektronen**, negativ geladen. Ein Atom ist nach außen neutral, wenn es gleich viele Protonen und Elektronen hat.
 
-          Die **Protonenzahl** legt das Element fest. Alle Atome mit 6 Protonen sind Kohlenstoff, alle mit 7 Stickstoff. Die Zahl der Neutronen kann sich ändern. Atome desselben Elements mit verschieden vielen Neutronen heißen **Isotope**. Die **Massenzahl** ist die Zahl aller Teilchen im Kern: Protonen plus Neutronen. Eine Atomsorte mit bestimmter Protonen- und Neutronenzahl heißt **Nuklid**. Man nennt sie mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14. Dort ist 14 die Massenzahl.
+          Die **Protonenzahl** legt das Element fest. Alle Atome mit 6 Protonen sind Kohlenstoff, alle mit 7 Stickstoff. Die Zahl der Neutronen kann sich ändern. Atome desselben Elements mit verschieden vielen Neutronen heißen **Isotope**. Die **Massenzahl** ist die Zahl aller Teilchen im Kern: Protonen plus Neutronen. Man nennt ein Atom mit Namen und Massenzahl, zum Beispiel Kohlenstoff-14. Dort ist 14 die Massenzahl.
       - type: table
         caption: Protonenzahlen einiger Elemente
         header: ["Element", "Protonen"]
@@ -78,13 +78,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Stell dir vor, jemand hat vier Atome aus Kugeln nachgebaut und die Schilder mit den Namen verloren. Zwei davon sind dasselbe Element. Du findest sie, indem du zählst. In dieser Aufgabe siehst du die vier Atome und wählst ein Paar. „Neue Aufgabe“ gibt dir andere Atome.
+          Stell dir vor, jemand hat vier Atomkerne aus Kugeln nachgebaut und die Schilder mit den Namen verloren. Zwei davon sind dasselbe Element. Du findest sie, indem du zählst. In dieser Aufgabe siehst du die vier Kerne ohne Hülle und wählst ein Paar. „Neue Aufgabe“ gibt dir andere Kerne.
       - type: vue-component
         id: gleiches-element
         component: KernAufgabe
         props:
           art: element
-          frage: Vier Atome sind als Kugelbild gezeichnet. Zwei von ihnen gehören zum selben Element. Welche?
+          frage: Vier Atomkerne sind als Kugelbild gezeichnet. Zwei von ihnen gehören zum selben Element. Welche?
         examples:
           accepted:
             - { answer: "A und B", seed: 1 }
@@ -97,7 +97,7 @@ blocks:
           e: { pick: 1, from: { data: isotope } }
         where: ["e.a != 2 * e.z"]
         task:
-          text: "Ein Atom {{e.name}}-{{e.a}} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
+          text: "Ein Atom {{e.name}}‑{{e.a}} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
         answer:
           value: "e.a - e.z"
           compare: { number: { format: integer } }
@@ -114,28 +114,28 @@ blocks:
           - "$N = A - Z = {{e.a}} - {{e.z}} = {{answer}}$ Neutronen."
       - type: single-choice
         id: ein-neutron-mehr
-        text: Ein Kern bekommt ein Neutron dazu. Die Zahl der Protonen bleibt. Was ist das Atom jetzt?
+        text: "Mia schreibt über ein neutrales Atom: Cobalt‑60 hat 27 Protonen, 60 Neutronen und 27 Elektronen. Welche Zahl ist falsch, und wie heißt sie richtig?"
         options:
-          - text: Ein anderes Element, weil sich die Masse im Kern ändert.
+          - text: Die Protonen sind falsch, es sind 60, so viele wie die Zahl im Namen.
             correct: false
-            info: Die Masse bestimmt das Element nicht. Das tut allein die Protonenzahl.
-          - text: Dasselbe Element, aber das Atom ist jetzt positiv geladen.
+            info: Die Zahl im Namen ist die Massenzahl. Die Protonenzahl steht in der Tabelle der Elemente.
+          - text: Die Elektronen sind falsch, es sind 60, so viele wie Teilchen im Kern.
             correct: false
-            info: Neutronen haben keine Ladung. Die Ladung des Atoms ändert sich nicht.
-          - text: Dasselbe Element, nur ein anderes Isotop mit mehr Masse.
+            info: Elektronen gehören nicht zum Kern. In einem neutralen Atom gleichen sie die Ladung der Protonen aus.
+          - text: Die Neutronen sind falsch, es sind 33, Massenzahl minus Protonen.
             correct: true
-            info: Das Element hängt nur an der Protonenzahl. Ein Neutron mehr gibt ein schwereres Isotop.
-          - text: Dasselbe Element, aber die Hülle bekommt ein Elektron mehr.
+            info: Die Massenzahl zählt Protonen und Neutronen zusammen. Die Neutronen sind der Rest.
+          - text: Die Neutronen sind falsch, es sind 87, Massenzahl plus Protonen.
             correct: false
-            info: Die Elektronenzahl hängt an der Protonenzahl. Ein Neutron ändert sie nicht.
-        explanation: Das Element legt die Protonenzahl fest. Verschiedene Neutronenzahlen bei gleicher Protonenzahl sind Isotope.
+            info: Die Protonen stecken schon in der Massenzahl. Wer sie dazuzählt, zählt sie doppelt.
+        explanation: Die Zahl im Namen ist die Massenzahl, also Protonen und Neutronen zusammen. Cobalt hat 27 Protonen, die Neutronen sind der Rest.
       - type: generated
         id: elektronenzahl
         given:
           e: { pick: 1, from: { data: isotope } }
         where: ["e.a != 2 * e.z", "e.a != e.z"]
         task:
-          text: "Ein neutrales Atom {{e.name}}-{{e.a}} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
+          text: "Ein neutrales Atom {{e.name}}‑{{e.a}} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“."
         answer:
           value: "e.z"
           compare: { number: { format: integer } }
