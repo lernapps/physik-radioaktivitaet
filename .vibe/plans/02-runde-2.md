@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -132,8 +132,9 @@ Antworten aus dem Auftrag des Orchestrators (für den Owner, 2026-12-21), gekür
 - [x] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Plan: Ja, bau so. Musterseite kernspaltung; nach Laientest und Fachprüfung Checkpoint Musterseite mit Screenshots (360 px, Desktop) und Bericht. regelstaebe: nur für wassermoderierte Leichtwasserreaktoren richtig, der Satz auf der Seite nennt das; Tschernobyl-Hinweis erlaubt, nicht nötig; Fachprüfung bestätigt den Satz. (Orchestrator)
 
 ### Content method
 
@@ -168,8 +169,8 @@ Muster des Leitfadens bleiben (Abschnitte `einstieg`, `erklaerung`, `ausprobiere
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch runde-2 ab origin/main schon angelegt, Auftrag des Orchestrators) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
 - [ ] Load skill `lernapps-explainer` and the content guide.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
