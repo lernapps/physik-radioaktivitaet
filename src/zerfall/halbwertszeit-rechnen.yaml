@@ -100,13 +100,13 @@ blocks:
         options:
           - text: Sie hätte die 640 durch die 24 Tage teilen müssen, nicht durch 3.
             correct: false
-            info: Die 24 Tage sind die Zeit, kein Teiler der Aktivität. Gezählt wird, wie oft die 8 Tage hineinpassen.
+            info: Die 24 Tage sind die Zeit, kein Teiler.
           - text: Sie hätte 640 mit 3 malnehmen müssen, weil die Zeit wächst.
             correct: false
             info: Die Aktivität sinkt mit der Zeit. Malnehmen würde sie größer machen.
           - text: Die 24 Tage hätte sie zuerst in Stunden umrechnen müssen.
             correct: false
-            info: Es genügt, dass die Halbwertszeit und die Zeit in derselben Einheit stehen. Beide sind in Tagen.
+            info: Beide stehen schon in Tagen.
           - text: Es muss dreimal halbiert werden, statt durch 3 zu teilen.
             correct: true
             info: Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
@@ -122,7 +122,7 @@ blocks:
             message: Du hast die Zahl der Hundertstel als Zahl der Halbwertszeiten genommen. Jede Halbwertszeit halbiert, sie nimmt nicht ein Hundertstel weg.
           - answer: 6
             message: Nach 6 Halbierungen sind es noch 1 von 64, das ist mehr als ein Hundertstel. Zähle weiter.
-        explanation: Nach 6 Halbierungen ist ein Vierundsechzigstel übrig, nach 7 ein Hundertachtundzwanzigstel. Das ist weniger als ein Hundertstel.
+        explanation: Nach 7 Halbierungen ist ein Hundertachtundzwanzigstel übrig.
       - type: true-false
         id: zehn-halbierungen
         text: Nach zehn Halbwertszeiten ist von einer Probe weniger als ein Tausendstel der Kerne übrig.
