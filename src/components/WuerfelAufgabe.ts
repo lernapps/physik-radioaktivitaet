@@ -72,11 +72,12 @@ function prognose(seed: number): Task {
         letzterWert: true,
       }),
     ],
-    richtig: rest * bleibt(seiten) ** VORAUS,
+    // die Lösung folgt den Punkten der Kurve (gleichbleibender Anteil, aus Start und Stand nach k Würfen); die wahre Erwartung gilt auch
+    richtig: rest * (rest / n0) ** (VORAUS / k),
     eingabe: "zahl",
     optionen: [],
     einheit: "Würfel",
-    daten: { n0, seiten, k, rest, davor },
+    daten: { n0, seiten, k, rest, davor, wahr: rest * bleibt(seiten) ** VORAUS },
   };
 }
 
@@ -243,13 +244,16 @@ export function check(task: Task, answer: Answer): boolean {
   if (typeof task.richtig === "string") return answer === task.richtig;
   if (typeof answer !== "number" || !Number.isFinite(answer)) return false;
   if (task.art === "ablesen") return Math.abs(answer - task.richtig) <= 0.35;
+  if (task.art === "prognose")
+    return nahe(answer, task.richtig, 0.12, 2) || nahe(answer, Number(task.daten["wahr"]), 0.12, 2);
   return nahe(answer, task.richtig, 0.12, 2);
 }
 
 export const solution = (task: Task): Answer => task.richtig;
 
 export function wrong(task: Task): Answer {
-  if (typeof task.richtig === "number") return task.richtig + 7;
+  if (typeof task.richtig === "number")
+    return Math.round(Math.max(task.richtig, Number(task.daten["wahr"] ?? 0)) * 1.5 + 8);
   return (task.optionen.map((o) => o.wert).find((w) => w !== task.richtig) ?? "A") as Answer;
 }
 

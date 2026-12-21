@@ -91,14 +91,9 @@ blocks:
         id: nach-1000-jahren
         text: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
         material:
-          - type: table
-            caption: Halbwertszeiten (gerundet)
-            header: ["Stoff", "Halbwertszeit"]
-            rows:
-              - ["Strontium-90", "29 Jahre"]
-              - ["Cäsium-137", "30 Jahre"]
-              - ["Americium-241", "430 Jahre"]
-              - ["Plutonium-239", "24 000 Jahre"]
+          - type: text
+            text: |
+              Halbwertszeiten, gerundet: Strontium-90 29 Jahre, Cäsium-137 30 Jahre, Americium-241 430 Jahre, Plutonium-239 24 000 Jahre.
         options:
           - text: Cäsium-137
             correct: false

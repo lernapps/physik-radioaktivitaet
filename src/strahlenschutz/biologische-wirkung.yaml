@@ -157,7 +157,7 @@ blocks:
         options:
           - text: Die Werte sind in Ordnung, denn bei doppeltem Abstand ist die Hälfte zu erwarten.
             correct: false
-            info: Die Hälfte gälte, wenn die Dosisleistung gleichmäßig mit dem Abstand sänke. Das tut sie nicht.
+            info: Bei doppeltem Abstand ist nicht die Hälfte zu erwarten, sondern weniger.
           - text: Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam.
             correct: true
             info: Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands wächst.

@@ -99,12 +99,12 @@ blocks:
         id: bauteile
         text: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
         pairs:
-          - { left: Regelstäbe, right: Sie nehmen Neutronen auf }
-          - { left: Moderator, right: Er bremst die Neutronen ab }
-          - { left: Dampfturbine, right: Sie wird vom Dampf angetrieben }
-          - { left: Generator, right: Er wandelt Bewegung in elektrische Energie }
+          - { left: Regelstäbe, right: Aufnahme von Neutronen }
+          - { left: Moderator, right: Abbremsen der Neutronen }
+          - { left: Dampfturbine, right: Antrieb durch Dampf }
+          - { left: Generator, right: Umwandlung von Bewegung in Strom }
         distractors:
-          - Er erzeugt neue Neutronen
+          - Erzeugung neuer Neutronen
         explanation: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
       - type: single-choice
         id: regelstaebe

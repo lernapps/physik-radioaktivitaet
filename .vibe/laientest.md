@@ -88,3 +88,20 @@ Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze
 | Endlager: „nichts sicher vorhersagen“ stärker als die Rechtslage; Stand fehlt | „nur mit großer Unsicherheit“; „Stand Oktober 2026“ |
 
 Offen gelassen (Vereinfachung, im Bericht genannt): Brachytherapie (Quelle im Körper) und Iod-131 in der Therapie stehen nicht auf der Seite, die Seite beschreibt nur Bildgebung und Bestrahlung von außen; die effektive Halbwertszeit von Tc-99m (Ausscheidung) ist nicht erwähnt; schwach- und mittelradioaktive Abfälle kommen nicht vor (die Seite sagt „hochradioaktive“).
+
+## Runde 3: Nachprüfung der geänderten Übungen (15 Übungen, 8 ohne Seite gelöst, 2 teils, 5 nicht)
+
+Der Prüfer kannte den Bericht der Runde 2; seine Urteile „ohne Seite lösbar“ sind darum eher streng. Gelöst ohne die Seite: `kreuzfeuer-strahlen`, `fusion-bilanz`, `nach-1000-jahren`, `lenas-fehler`, `abklingzeit`, `spaltung-oder-fusion`, `dauerbetrieb`, `bauteile` (über die Grammatik der Optionen). Teils: `regelstaebe`, `roentgen-urteil`. Nicht lösbar oder geraten: `untersuchung-in-tagen`, `elektronenzahl`, `auswertung-fehler`, `natuerliche-quellen`, `drei-wuerfe`.
+
+| Fund | Behoben |
+|---|---|
+| `drei-wuerfe` bestrafte genaues Ablesen: Die Lösung rechnete mit dem festen Anteil der Würfelart, die Kurve streut | Die Lösung folgt den Punkten der Kurve (Anteil aus Start und Stand nach k Würfen); auch der wahre Anteil zählt. Ein Schätzer, der den Anteil aus der Kurve rechnet, trifft jetzt in 100 % der Fälle, „so viele wie zuletzt“ in 6 % |
+| `bauteile` ließ sich über die Grammatik lösen („Sie nehmen“ = Plural = Regelstäbe) | Rechte Seiten ohne Verb und ohne Geschlecht („Aufnahme von Neutronen“, „Abbremsen der Neutronen“, …) |
+| `untersuchung-in-tagen` Nr. 4 war das Rechenbeispiel der Seite | Beispiel der Seite ist jetzt der Flug Frankfurt–New York (nicht in den Aufgaben) |
+| Rückmeldung zu `auswertung-fehler` widersprach Inas Zahlen („Das tut sie nicht“) | „Bei doppeltem Abstand ist nicht die Hälfte zu erwarten, sondern weniger.“ |
+| Tabelle in `nach-1000-jahren` bricht bei 360 px mitten im Wort | Die Frage zeigt die Halbwertszeiten als Satz statt als Tabelle |
+
+Bewusst gelassen aus Runde 3 (Gründe wie oben): `kreuzfeuer-strahlen`, `fusion-bilanz`, `abklingzeit`, `lenas-fehler`, `dauerbetrieb`, `spaltung-oder-fusion` (Anwendung der Regel der Seite; die Alltagsregel „gleich viel mehr“ löst sie nicht), `regelstaebe` (rät man nur allein).
+
+## Stand
+Wortzahl, Optionen (nie erste, nie längste), 360-px-Prüfung (23 Komponentenblöcke mit den Nummern 1 bis 5 und allen Zuständen, keine Funde), `lernapps check` und die naiven Löser (je Block mindestens 70 % falsch) sind grün. Offen bleiben nur die oben begründeten Aufgaben, die eine fachkundige Prüferin allein durch Nachdenken löst. Ein Test mit echten Lernenden steht aus.

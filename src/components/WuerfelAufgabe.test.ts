@@ -85,11 +85,14 @@ test("fehler: alle vier Fälle kommen vor und die Optionen sind etwa gleich lang
   expect(Math.max(...längen) - Math.min(...längen)).toBeLessThan(20);
 });
 
-test("prognose: in jedem Wurf bleibt derselbe Anteil, drei Würfe weiter", () => {
+test("prognose: Lösung aus den Punkten der Kurve, auch die wahre Erwartung gilt", () => {
   const t = generate(4, props("prognose"));
-  const s = Number(t.daten["seiten"]);
-  expect(t.richtig).toBeCloseTo(Number(t.daten["rest"]) * ((s - 1) / s) ** 3, 9);
-  expect(check(t, (t.richtig as number) + 1.8)).toBe(true);
+  const d = t.daten;
+  const aus = Number(d["rest"]) * (Number(d["rest"]) / Number(d["n0"])) ** (3 / Number(d["k"]));
+  expect(t.richtig).toBeCloseTo(aus, 9);
+  const s = Number(d["seiten"]);
+  expect(d["wahr"]).toBeCloseTo(Number(d["rest"]) * ((s - 1) / s) ** 3, 9);
+  expect(check(t, Number(d["wahr"]))).toBe(true);
   // der Löser „jedes Mal so viele wie zuletzt“ liegt bei kleinen Würfeln deutlich daneben
   expect(check(t, naiv(t))).toBe(false);
 });
