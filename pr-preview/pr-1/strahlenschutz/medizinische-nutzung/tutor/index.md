@@ -80,7 +80,7 @@ Vier Kriterien für das Urteil:
 - Alternative | Geht es mit Ultraschall oder Kernspintomografie (Magnetfeld und Radiowellen)? Sie brauchen keine ionisierende Strahlung, haben aber eigene Grenzen, etwa Wartezeit.
 - Alter | Bei gleicher Dosis ist das Risiko für Jüngere größer.
 
-Beispiel: Eine Röntgenaufnahme des Brustkorbs hat etwa 0,04 mSv, das sind 40 µSv. Geteilt durch 6 µSv am Tag sind es etwa 7 Tage natürliche Strahlung.
+Beispiel: Ein Flug Frankfurt–New York und zurück hat etwa 120 µSv. Geteilt durch 6 µSv am Tag sind es etwa 20 Tage natürliche Strahlung.
 
 ### Übung
 

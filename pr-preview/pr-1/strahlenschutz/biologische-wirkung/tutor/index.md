@@ -297,7 +297,7 @@ Nr. | Lösung | F1 | F2
 - Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen. Sie sagt: „Die Werte sind in Ordnung, denn die Dosisleistung sinkt gleichmäßig mit dem Abstand.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Werte sind in Ordnung, denn bei doppeltem Abstand ist die Hälfte zu erwarten. – Die Hälfte gälte, wenn die Dosisleistung gleichmäßig mit dem Abstand sänke. Das tut sie nicht.
+  - ✗ Die Werte sind in Ordnung, denn bei doppeltem Abstand ist die Hälfte zu erwarten. – Bei doppeltem Abstand ist nicht die Hälfte zu erwarten, sondern weniger.
   - ✓ Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam. – Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands wächst.
   - ✗ Die Werte sind in Ordnung, nur muss die Einheit µSv statt µSv/h heißen. – Eine Dosisleistung hat die Einheit je Stunde. Der Fehler liegt woanders.
   - ✗ Bei doppeltem Abstand ist nur ein Drittel zu erwarten, Inas Werte sinken zu langsam. – Ein Drittel wäre der Wert bei dreifachem Abstand, wenn sie gleichmäßig sänke. Sie sinkt schneller.

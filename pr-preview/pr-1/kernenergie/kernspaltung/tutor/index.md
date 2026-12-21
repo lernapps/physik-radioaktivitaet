@@ -161,7 +161,7 @@ Nr. | k | g | Lösung | F1 | F2 | F3
 
 - Aufgabe: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Regelstäbe – Sie nehmen Neutronen auf; Moderator – Er bremst die Neutronen ab; Dampfturbine – Sie wird vom Dampf angetrieben; Generator – Er wandelt Bewegung in elektrische Energie
+- Lösung: Regelstäbe – Aufnahme von Neutronen; Moderator – Abbremsen der Neutronen; Dampfturbine – Antrieb durch Dampf; Generator – Umwandlung von Bewegung in Strom
 - Erklärung: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
 - Link: [../?via=tutor#bauteile](../?via=tutor#bauteile)
 
