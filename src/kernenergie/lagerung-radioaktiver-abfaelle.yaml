@@ -52,62 +52,65 @@ blocks:
       - type: generated
         id: abklingzeit
         given:
-          s: { pick: 1, from: { data: abfallstoffe } }
-          b: { pick: 1, from: { data: bruchteile } }
+          f: { pick: 1, from: { data: abklingfaelle } }
         task:
-          text: "{{s.name}} hat eine Halbwertszeit von {{s.t}} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {{b.text}} gesunken? Schreibe die Zahl ohne Punkte und Leerzeichen."
+          text: "Von einem Stoff aus einem Abfall ist nach {{f.jahre}} Jahren nur noch {{f.text}} der Aktivität übrig. Wie groß ist seine Halbwertszeit? Schreibe die Zahl ohne Punkte und Leerzeichen."
         answer:
-          value: "s.t * b.n"
+          value: "f.t"
           compare: { number: { format: integer, unit: "Jahre" } }
         mistakes:
-          - value: "s.t * b.nenner"
-            message: Du hast die Halbwertszeit mit dem Nenner malgenommen. Jede Halbwertszeit halbiert nur einmal. Zähle, wie oft man halbieren muss.
-          - value: "s.t * (b.n + 1)"
-            message: Du hast einmal zu oft halbiert. Zähle die Halbierungen bis zum gesuchten Bruchteil nach.
-          - value: "s.t"
-            message: Das ist nur eine Halbwertszeit. Es bleibt dann erst die Hälfte übrig.
-        hint: Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.
+          - value: "f.jahre / f.nenner"
+            message: Du hast die Zeit durch den Nenner geteilt. Jede Halbwertszeit halbiert aber nur einmal. Zähle, wie oft halbiert wurde.
+          - value: "f.jahre / 2"
+            message: Bis {{f.text}} wurde mehr als einmal halbiert. Zähle die Halbierungen und teile die Zeit durch ihre Zahl.
+        hint: Wie oft wurde die Aktivität halbiert, bis {{f.text}} übrig ist?
         steps:
-          - "Von 1 auf {{b.text}} sind es {{b.n}} Halbierungen."
-          - "Jede dauert {{s.t}} Jahre: {{b.n}} mal {{s.t}} Jahre sind {{answer}} Jahre."
+          - "Bis {{f.text}} wurde {{f.n}}-mal halbiert."
+          - "{{f.jahre}} Jahre geteilt durch {{f.n}} sind {{answer}} Jahre. So eine Halbwertszeit hat {{f.name}} in der Tabelle."
       - type: single-choice
         id: lenas-fehler
-        text: "Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?"
+        text: Lena hat für eine Probe Americium-241 aufgeschrieben, wie viel von der Aktivität nach einer Zeit noch übrig ist. Die Halbwertszeit hat sie aus der Tabelle. In welcher Zeile steht der erste Fehler?
+        material:
+          - type: table
+            caption: Lenas Tabelle für Americium-241
+            header: [Zeit, übrig]
+            rows:
+              - [0 Jahre, alles]
+              - [430 Jahre, die Hälfte]
+              - [860 Jahre, ein Viertel]
+              - [1 290 Jahre, ein Sechstel]
+              - [1 720 Jahre, ein Achtel]
         options:
-          - text: Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt.
+          - text: In der Zeile mit 860 Jahren.
             correct: false
-            info: Nach 30 Jahren ist die Hälfte übrig. Zähle, wie oft in 60 Jahren halbiert wird.
-          - text: Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben.
+            info: Nach 860 Jahren, zwei Halbwertszeiten, wurde zweimal halbiert. Prüfe, was nach zweimal Halbieren übrig ist.
+          - text: In der Zeile mit 430 Jahren.
             correct: false
-            info: Die Angabe stimmt. Prüfe, was nach 60 Jahren noch da ist.
-          - text: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
+            info: 430 Jahre sind genau eine Halbwertszeit von Americium-241. Prüfe, was nach einer Halbierung übrig ist.
+          - text: In der Zeile mit 1 290 Jahren.
             correct: true
-            info: Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
-          - text: Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen.
+            info: Von einem Viertel bleibt nach einer weiteren Halbwertszeit wieder die Hälfte. Lena hat im Nenner nur 2 dazugezählt.
+          - text: In der Zeile mit 1 720 Jahren.
             correct: false
-            info: Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.
-        explanation: Nach zwei Halbwertszeiten ist noch ein Viertel übrig.
+            info: Zähle, wie viele Halbwertszeiten bis dahin vergangen sind, und halbiere so oft.
+        explanation: Jede Halbwertszeit halbiert den Rest. Der Nenner verdoppelt sich, er wächst nicht um 2.
       - type: single-choice
         id: nach-1000-jahren
-        text: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
-        material:
-          - type: text
-            text: |
-              Halbwertszeiten, gerundet: Strontium-90 29 Jahre, Cäsium-137 30 Jahre, Americium-241 430 Jahre, Plutonium-239 24 000 Jahre.
+        text: Von welchem Stoff aus der Tabelle „Stoffe in radioaktiven Abfällen“ ist nach 1 000 Jahren noch etwa ein Fünftel der Aktivität übrig?
         options:
-          - text: Cäsium-137
+          - text: Von Cäsium-137
             correct: false
-            info: Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
-          - text: Plutonium-239
+            info: In 1 000 Jahren wird Cäsium-137 mehr als 30 Mal halbiert. Dann ist praktisch nichts mehr da.
+          - text: Von Plutonium-239
+            correct: false
+            info: Bei Plutonium-239 sind 1 000 Jahre nur ein kleiner Teil einer Halbwertszeit. Es ist fast alles noch da.
+          - text: Von Strontium-90
+            correct: false
+            info: In 1 000 Jahren wird Strontium-90 mehr als 30 Mal halbiert. Davon ist fast nichts übrig.
+          - text: Von Americium-241
             correct: true
-            info: Seine Halbwertszeit ist 24 000 Jahre. Bis dahin ist wenig zerfallen.
-          - text: Strontium-90
-            correct: false
-            info: Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
-          - text: Americium-241
-            correct: false
-            info: Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
-        explanation: Je länger die Halbwertszeit, desto weniger zerfällt.
+            info: 1 000 Jahre sind gut zwei Halbwertszeiten. Nach zwei Halbierungen ist ein Viertel übrig, danach etwas weniger.
+        explanation: Zähle für jeden Stoff, wie viele Halbwertszeiten in 1 000 Jahre passen. Etwas mehr als zwei Halbierungen ergeben etwa ein Fünftel.
       - type: multiple-choice
         id: offene-fragen
         text: Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.

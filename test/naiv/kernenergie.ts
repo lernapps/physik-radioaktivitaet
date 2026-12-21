@@ -1,5 +1,7 @@
 import type { Naive } from "./typ.ts";
 
+const feld = (w: Record<string, unknown>, k: string): number => Number((w["f"] as Record<string, number>)[k]);
+
 const naiv: Record<string, Naive> = {
   kettenreaktion: [
     // „Die Regelstäbe nehmen alles auf, was übrig ist“: die Neutronen für die nächste Generation vergessen
@@ -25,8 +27,13 @@ const naiv: Record<string, Naive> = {
       return Number(w["m"]) * teile.reduce((s, t) => s + (wert[t] ?? 0), 0) * (teile.length === 1 ? zwei : 1);
     },
   ],
-  // „Jede Halbwertszeit nimmt ein Stück weg“: die Halbwertszeit mal dem Nenner des Bruchs statt mal der Zahl der Halbierungen
-  abklingzeit: (w) =>
-    Number((w["s"] as Record<string, number>)["t"]) * Number((w["b"] as Record<string, number>)["nenner"]),
+  abklingzeit: [
+    // „Zeit durch den Nenner“: so oft geteilt, wie der Bruch klein ist
+    (w) => feld(w, "jahre") / feld(w, "nenner"),
+    // „einmal halbiert“: die Zeit durch zwei
+    (w) => feld(w, "jahre") / 2,
+    // „die Zahl im Text“
+    (w) => feld(w, "jahre"),
+  ],
 };
 export default naiv;
