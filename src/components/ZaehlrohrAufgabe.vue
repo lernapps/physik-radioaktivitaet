@@ -8,7 +8,7 @@ import Zaehlrohr from "./Zaehlrohr.vue";
 import Zeiger from "./Zeiger.vue";
 import { generate } from "./ZaehlrohrAufgabe.ts";
 import type { Answer } from "./ZaehlrohrAufgabe.ts";
-import { lesen } from "./Zufall.ts";
+import { lesen, zahl } from "./Zufall.ts";
 
 // jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
 const gruppe = useId();
@@ -74,7 +74,7 @@ const xAufbau = (d: number) => X0 + d * PRO_CM;
           :wert="a.wert"
           :bereich="a.bereich"
           titel="Impulse je Sekunde"
-          :beschreibung="`Zählratenmesser, Endausschlag ${a.bereich} Impulse je Sekunde, ${a.titel}. Den Wert liest du am Zeiger ab.`"
+          :beschreibung="`Zählratenmesser, Endausschlag ${a.bereich} Impulse je Sekunde, ${a.titel}. Der Zeiger steht bei etwa ${zahl(a.wert, 1)}.`"
         />
       </figure>
     </div>
@@ -83,7 +83,7 @@ const xAufbau = (d: number) => X0 + d * PRO_CM;
       v-if="task.art === 'abstand' && task.aufbau"
       viewBox="0 0 320 96"
       role="img"
-      aria-label="Aufbau mit der Quelle links, dem Zählrohr im ersten Abstand und gestrichelt im zweiten Abstand, mit Lineal in Zentimetern"
+      :aria-label="`Aufbau mit der Quelle links bei 0 cm, dem Zählrohr im ersten Abstand bei ${task.aufbau.d1} cm und gestrichelt im zweiten Abstand bei ${task.aufbau.d2} cm, mit Lineal in Zentimetern`"
       class="aufbau"
     >
       <line :x1="X0" :x2="X0 + 12 * PRO_CM" y1="76" y2="76" class="achse" />
