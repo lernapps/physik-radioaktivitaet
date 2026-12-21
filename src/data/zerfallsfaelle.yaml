@@ -1,0 +1,12 @@
+# Rechenfälle zur Halbwertszeit: Nuklid, Halbwertszeit hwz (gerundet), Zeit t als Vielfaches von hwz und die Zahl n der Halbierungen.
+- { name: Iod-131, hwz: "8 Tage", t: "24 Tagen", n: 3 }
+- { name: Iod-131, hwz: "8 Tage", t: "32 Tagen", n: 4 }
+- { name: Iod-131, hwz: "8 Tage", t: "40 Tagen", n: 5 }
+- { name: Technetium-99m, hwz: "6 Stunden", t: "18 Stunden", n: 3 }
+- { name: Technetium-99m, hwz: "6 Stunden", t: "24 Stunden", n: 4 }
+- { name: Technetium-99m, hwz: "6 Stunden", t: "30 Stunden", n: 5 }
+- { name: Cäsium-137, hwz: "30 Jahre", t: "90 Jahren", n: 3 }
+- { name: Cäsium-137, hwz: "30 Jahre", t: "120 Jahren", n: 4 }
+- { name: Cäsium-137, hwz: "30 Jahre", t: "150 Jahren", n: 5 }
+- { name: Strontium-90, hwz: "29 Jahre", t: "87 Jahren", n: 3 }
+- { name: Strontium-90, hwz: "29 Jahre", t: "116 Jahren", n: 4 }

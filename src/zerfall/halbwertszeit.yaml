@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Halbwertszeit
+description: "Die Halbwertszeit erklären und aus einem Zerfallsdiagramm ablesen: erst mit Würfeln, dann mit echten Stoffen."
+competencies: [halbwertszeit]
+scope: |
+  Diese Seite lehrt, was die Halbwertszeit ist und wie man sie aus einem Zerfallsdiagramm abliest. Die Lernenden würfeln Zerfall mit 50 oder 100 Würfeln und 3, 6 oder 12 Seiten und finden, nach wie vielen Würfen die Hälfte der Würfel übrig ist. Sie sehen, dass die Menge diese Zeit nicht ändert, die Würfelart (der Stoff) aber schon. Die Halbwertszeit ist die Zeit, in der von vielen gleichen Kernen die Hälfte zerfällt. In dieser Zeit sinkt auch die Aktivität auf die Hälfte. Sie hängt nur vom Stoff ab, nicht von der Menge. Nach jeder weiteren Halbwertszeit halbiert sich der Rest wieder, nach zwei Halbwertszeiten ist ein Viertel übrig, nicht nichts. Die Kurve erreicht nie null. Zum Ablesen sucht man die Hälfte des Startwerts, nicht die Zahl 50, geht zur Kurve und von dort zur Zeitachse. Die Seite nennt echte Halbwertszeiten von Stunden bis Milliarden Jahren (gerundet) und sagt, dass bei gleich vielen Kernen ein Stoff mit kürzerer Halbwertszeit mehr Zerfälle je Sekunde hat. Die Halbwertszeit sagt nichts über den Zerfall eines einzelnen Kerns. Nicht auf dieser Seite: Rechnen mit der Halbwertszeit (nächste Seite), Logarithmus und e-Funktion.
+blocks:
+  - type: section
+    id: einstieg
+    title: Würfeln bis zur Hälfte
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du erklären, was die Halbwertszeit ist, und sie aus einem Zerfallsdiagramm ablesen. Du weißt schon: Wann ein Kern zerfällt, ist Zufall. Und die Zählrate sinkt, wenn weniger Kerne da sind.
+
+          Hundert Würfel stehen wieder für hundert Kerne, als Modell des Zufalls und nicht als Messung. Zerfallen ist, wer die höchste Zahl würfelt. Die gestrichelte Linie in der Kurve zeigt die Hälfte der Würfel. Wirf, bis die Kurve unter ihr liegt. Nach wie vielen Würfen war es so weit? Stelle dann auf 50 Würfel um und wirf noch einmal. Probiere zuletzt die Würfel mit 3 und mit 12 Seiten.
+      - type: vue-component
+        id: haelfte-finden
+        component: WuerfelZerfall
+        props:
+          name: Würfel zerfallen Wurf für Wurf, eine Linie zeigt die Hälfte
+          n0: 100
+          seiten: 6
+          wuerfe: 20
+          seed: 11
+          stellbar: [n0, seiten]
+          zeigen: [haelfte, halbwertszeit]
+        nojs: |
+          Hundert Würfel mit 6 Seiten zerfallen Wurf für Wurf. Nach etwa vier Würfen sind noch rund 50 übrig, die Hälfte. Mit 50 Würfeln dauert es ebenso lange. Bei einem Würfel mit 3 Seiten ist die Hälfte nach etwa zwei Würfen erreicht, bei 12 Seiten nach etwa acht Würfen.
+  - type: section
+    id: erklaerung
+    title: Die Zeit bis zur Hälfte
+    blocks:
+      - type: text
+        text: |
+          Mit 6 Seiten war die Hälfte nach etwa 4 Würfen übrig, bei 50 und bei 100 Würfeln. Ein anderer Würfel ändert die Zeit: Mit 3 Seiten geht es schneller, mit 12 langsamer. Bei Kernen heißt diese Zeit **Halbwertszeit**. Sie hängt vom Stoff ab, nicht von der Menge. Die Würfelart steht für den Stoff.
+      - type: definition
+        term: Halbwertszeit
+        explanation: Die Zeit, in der von vielen gleichen Kernen die Hälfte zerfällt, kurz T½. In dieser Zeit sinkt auch die Aktivität der Probe auf die Hälfte.
+      - type: text
+        text: |
+          Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel übrig, nach drei ein Achtel. Bei sehr vielen Kernen erreicht die Kurve nie ganz null: Ein Rest bleibt.
+
+          So liest du die Halbwertszeit ab: Suche auf der senkrechten Achse die Hälfte des **Startwerts**. Das ist nicht immer die Zahl 50. Geh waagerecht zur Kurve und von dort senkrecht nach unten zur Zeitachse.
+      - type: table
+        caption: Halbwertszeiten einiger Nuklide, gerundet (Quellen unter der Tabelle)
+        header: ["Nuklid", "Halbwertszeit"]
+        rowHeaders: true
+        rows:
+          - ["Technetium-99m (Medizin)", "etwa 6 Stunden"]
+          - ["Iod-131 (Medizin)", "etwa 8 Tage"]
+          - ["Radon-222 (Gas aus dem Boden)", "etwa 3,8 Tage"]
+          - ["Cobalt-60 (Technik)", "etwa 5,3 Jahre"]
+          - ["Strontium-90 (Reaktor)", "etwa 29 Jahre"]
+          - ["Cäsium-137 (Reaktor)", "etwa 30 Jahre"]
+          - ["Radium-226 (Gestein)", "etwa 1600 Jahre"]
+          - ["Kohlenstoff-14 (Altersbestimmung)", "etwa 5700 Jahre"]
+          - ["Plutonium-239 (Reaktor)", "etwa 24 000 Jahre"]
+          - ["Uran-238 (Gestein)", "etwa 4,5 Milliarden Jahre"]
+      - type: text
+        text: |
+          Bei gleich vielen Kernen gilt: Je kürzer die Halbwertszeit, desto mehr Kerne zerfallen je Sekunde. Der Stoff strahlt stark, aber nur kurz.
+
+          Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Das „m“ bei Technetium-99m heißt metastabil: Der Kern hat zu viel Energie und gibt sie als Gammastrahlung ab. Werte gerundet nach Nuklidtabellen und BfS; Quellen weichen um etwa ein halbes Prozent ab.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Sekunde zerfallen oder erst nach tausend Halbwertszeiten. Die Würfel sind ein Modell des Zufalls, keine Messung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: halbwertszeit-ablesen
+        component: WuerfelAufgabe
+        props:
+          art: ablesen
+          frage: Die Kurve zeigt, wie eine Probe zerfällt. Lies die Halbwertszeit ab. Gib sie als Zahl in der Einheit der Zeitachse an.
+        examples:
+          accepted:
+            - { answer: 3.5, seed: 1 }
+            - { answer: 2.5, seed: 4 }
+          rejected:
+            - { answer: 10.5, seed: 1 }
+            - { answer: 9.5, seed: 4 }
+      - type: number
+        id: nach-zwei-halbwertszeiten
+        text: Eine Probe hat eine bestimmte Halbwertszeit. Wie viel Prozent der Kerne sind nach der zweiten Halbwertszeit noch da?
+        answer: 25
+        tolerance: 0
+        unit: "%"
+        mistakes:
+          - answer: 0
+            message: Die zweite Halbwertszeit halbiert den Rest, nicht den Start. Von der Hälfte bleibt wieder die Hälfte.
+          - answer: 50
+            message: Die Hälfte war schon nach einer Halbwertszeit da. Nach der zweiten wird dieser Rest noch einmal halbiert.
+          - answer: 33
+            message: Zähle die Halbierungen, nicht die Hälften. Zwei Halbierungen geben ein Viertel.
+        explanation: Nach jeder Halbwertszeit wird der Rest halbiert. Nach zwei Halbwertszeiten ist ein Viertel übrig.
+      - type: vue-component
+        id: proben-vergleichen
+        component: WuerfelAufgabe
+        props:
+          art: vergleich
+          frage: Zwei Proben zerfallen. Welche hat die größere Halbwertszeit?
+        examples:
+          accepted:
+            - { answer: gleich, seed: 1 }
+            - { answer: A, seed: 2 }
+          rejected:
+            - { answer: A, seed: 1 }
+            - { answer: B, seed: 2 }
+      - type: single-choice
+        id: groessere-probe
+        text: Du hast 1 g und 100 g Iod-131. Wie sind ihre Halbwertszeiten?
+        options:
+          - text: Die von 100 g ist länger, weil mehr Kerne zerfallen müssen.
+            correct: false
+            info: Mehr Kerne brauchen für die Hälfte nicht länger.
+          - text: Beide sind gleich, weil nur der Stoff sie bestimmt.
+            correct: true
+            info: Bei 1 g und bei 100 g ist die Hälfte nach etwa 8 Tagen zerfallen, wie bei 50 und 100 Würfeln.
+          - text: Die von 100 g ist kürzer, weil viele Kerne zugleich zerfallen.
+            correct: false
+            info: Viele Kerne ändern die Zeit bis zur Hälfte nicht. Sie hängt nur vom Stoff ab.
+          - text: Die von 1 g ist kürzer, weil eine kleine Probe schneller zerfällt.
+            correct: false
+            info: Eine kleine Probe hat dieselbe Halbwertszeit. Die Hälfte von wenig ist nur weniger.
+        explanation: Die Halbwertszeit hängt vom Stoff ab. Menge und Startwert ändern sie nicht.
+      - type: vue-component
+        id: ablesung-pruefen
+        component: WuerfelAufgabe
+        props:
+          art: fehler
+          frage: Lara liest die Halbwertszeit an dem Kreuz ab. Welche Aussage über ihre Ablesung stimmt?
+        examples:
+          accepted:
+            - { answer: richtig, seed: 1 }
+            - { answer: fuenfzig, seed: 2 }
+          rejected:
+            - { answer: ende, seed: 1 }
+            - { answer: viertel, seed: 2 }
+      - type: true-false
+        id: verbraucht
+        text: Iod-131 hat eine Halbwertszeit von etwa 8 Tagen. Nach 8 Tagen ist eine Probe verbraucht und strahlt nicht mehr.
+        answer: false
+        explanation: Nach 8 Tagen ist erst die Hälfte der Kerne zerfallen. Der Rest strahlt weiter und halbiert sich wieder.
+      - type: single-choice
+        id: zwei-stoffe
+        text: Zwei Proben haben gleich viele Kerne, eine aus Technetium-99m und eine aus Cäsium-137. Welche sendet am Anfang mehr Strahlung aus?
+        material:
+          - type: table
+            caption: Zwei Halbwertszeiten aus der Tabelle
+            header: ["Nuklid", "Halbwertszeit"]
+            rowHeaders: true
+            rows:
+              - ["Technetium-99m", "etwa 6 Stunden"]
+              - ["Cäsium-137", "etwa 30 Jahre"]
+        options:
+          - text: Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten.
+            correct: false
+            info: Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
+          - text: Beide gleich stark, denn beide Proben haben gleich viele Kerne.
+            correct: false
+            info: Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.
+          - text: Technetium-99m, denn es zerfällt schneller und hat mehr Zerfälle.
+            correct: true
+            info: Die Hälfte ist schon nach Stunden zerfallen. Darum sind es je Sekunde viel mehr Zerfälle.
+          - text: Das hängt davon ab, wie alt die beiden Proben jeweils sind.
+            correct: false
+            info: Die Zahl der Kerne ist gleich. Dann entscheidet die Halbwertszeit.
+        explanation: Bei gleich vielen Kernen strahlt der Stoff mit der kürzeren Halbwertszeit stärker, aber kürzer.

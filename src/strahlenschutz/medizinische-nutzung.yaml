@@ -1,0 +1,159 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strahlung in der Medizin
+description: "Nutzen und Risiko von Röntgenaufnahme, Szintigrafie und Bestrahlung eines Tumors abwägen und ein Urteil begründen."
+competencies: [medizinische-nutzung]
+scope: |
+  Diese Seite lehrt, Nutzen und Risiko ionisierender Strahlung in der Medizin abzuwägen. Sie stellt drei Verfahren vor. Bei der Röntgenaufnahme entsteht die Strahlung in der Röntgenröhre, wenn schnelle Elektronen in einem Metallstück abgebremst werden. Sie ist wie Gammastrahlung elektromagnetisch, entsteht aber nicht im Kern, und sie ist nur da, solange die Röhre läuft. Bei der Szintigrafie nimmt der Körper einen schwach radioaktiven Stoff auf, und eine Kamera außen misst seine Gammastrahlung. Das Nuklid Technetium-99m hat eine Halbwertszeit von etwa 6 Stunden. Bei Minuten zerfiele es vor der Aufnahme. Bei Jahren bliebe es zu lange im Körper. Alpha- und Betastrahler eignen sich nicht, weil ihre Strahlung den Körper nicht verlässt. Bei der Bestrahlung eines Tumors kreuzen sich Strahlen aus mehreren Richtungen im Tumor. Dort addieren sich die Anteile, das Gewebe auf dem Weg eines Strahls erhält nur den Anteil dieses einen Strahls. Eine Untersuchung ist nur mit rechtfertigender Indikation erlaubt: Der Nutzen muss das Risiko überwiegen. Die Kriterien sind Nutzen, Dosis, Alternative und Alter. Die Dosis ordnen die Lernenden in Tagen natürlicher Strahlung ein, mit etwa 2,1 mSv im Jahr, das sind etwa 6 µSv am Tag. Alternativen ohne ionisierende Strahlung sind Ultraschall und Kernspintomografie. Mehr als ein Urteil ist begründbar. Dosiswerte sind gerundete Größenordnungen nach dem Bundesamt für Strahlenschutz. Nicht auf dieser Seite: Dosisrechnung mit Gewichtungsfaktoren, die Physik der Kernspintomografie, Strahlentherapie im Detail.
+blocks:
+  - type: section
+    id: einstieg
+    title: Drei Verfahren, ein Maßstab
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du Nutzen und Risiko einer Untersuchung mit ionisierender Strahlung abwägen und dein Urteil begründen. Du kennst die Dosis und die Regeln des Strahlenschutzes.
+
+          Ärztinnen und Ärzte nutzen ionisierende Strahlung auf drei Weisen. Die Tabelle zeigt, woher die Strahlung kommt.
+      - type: table
+        caption: Drei Verfahren mit ionisierender Strahlung
+        header: ["Verfahren", "Woher die Strahlung kommt"]
+        rows:
+          - ["Röntgenaufnahme", "aus der Röntgenröhre außerhalb des Körpers, nur solange sie läuft"]
+          - ["Szintigrafie", "aus einem radioaktiven Stoff im Körper, bis er zerfallen ist"]
+          - ["Bestrahlung eines Tumors", "aus einer Quelle außerhalb des Körpers, nur während der Behandlung"]
+  - type: section
+    id: erklaerung
+    title: Wie die Verfahren arbeiten
+    blocks:
+      - type: section
+        id: roentgen
+        title: Röntgenaufnahme
+        blocks:
+          - type: text
+            text: |
+              In der **Röntgenröhre** treffen schnelle Elektronen auf ein Metallstück und werden abgebremst. Dabei entsteht Röntgenstrahlung. Wie Gammastrahlung ist sie elektromagnetisch, aber sie entsteht nicht im Kern. Schaltest du die Röhre aus, ist die Strahlung weg. Knochen halten mehr Strahlung zurück als Muskeln. So entsteht ein Schattenbild.
+      - type: section
+        id: szintigrafie
+        title: Szintigrafie
+        blocks:
+          - type: text
+            text: |
+              Bei der **Szintigrafie** bekommst du einen schwach radioaktiven Stoff. Er sammelt sich in einem Organ, und eine Kamera außen misst seine Gammastrahlung. Häufig ist es Technetium-99m, ein Nuklid mit einer Halbwertszeit von etwa 6 Stunden. Nach 24 Stunden bleibt nur ein Sechzehntel. Bei Minuten zerfiele der Stoff vor der Aufnahme. Bei Jahren bliebe er zu lange im Körper. Alphastrahlung käme gar nicht aus dem Körper heraus.
+      - type: section
+        id: bestrahlung
+        title: Bestrahlung eines Tumors
+        blocks:
+          - type: text
+            text: |
+              Krebszellen werden zerstört, wenn sie genug Dosis erhalten. Die Strahlen kommen aus mehreren Richtungen und kreuzen sich im Tumor. Jeder Strahl trägt nur einen Anteil. Im Tumor addieren sich die Anteile. Gesundes Gewebe auf dem Weg eines Strahls erhält nur den Anteil dieses einen Strahls. Bei 5 gleich starken Strahlen sind das vereinfacht ein Fünftel der Tumordosis.
+      - type: section
+        id: abwaegen
+        title: Nutzen und Risiko abwägen
+        blocks:
+          - type: text
+            text: |
+              Röntgen ist nur erlaubt, wenn der Nutzen das Risiko überwiegt. Die Ärztin muss das begründen (rechtfertigende Indikation). Vier Kriterien helfen dir beim Urteil.
+          - type: table
+            caption: Vier Kriterien für das Urteil
+            header: ["Kriterium", "Frage dazu"]
+            rows:
+              - ["Nutzen", "Ändert das Bild die Behandlung?"]
+              - [
+                  "Dosis",
+                  "Wie viele Tage natürlicher Strahlung sind das? Im Jahr sind es etwa 2,1 mSv, am Tag etwa 6 µSv.",
+                ]
+              - [
+                  "Alternative",
+                  "Geht es mit Ultraschall oder Kernspintomografie (Magnetfeld und Radiowellen)? Sie brauchen keine ionisierende Strahlung, haben aber eigene Grenzen, etwa Wartezeit.",
+                ]
+              - ["Alter", "Bei gleicher Dosis ist das Risiko für Jüngere größer."]
+          - type: text
+            text: |
+              Beispiel: Ein Flug Frankfurt–New York und zurück hat etwa 120 µSv. Geteilt durch 6 µSv am Tag sind es etwa 20 Tage natürliche Strahlung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: strahlt-danach
+        text: Anna hatte um 10 Uhr eine Röntgenaufnahme. Ben bekam um 10 Uhr Technetium-99m für eine Szintigrafie. Wer strahlt um 16 Uhr noch?
+        options:
+          - text: Beide, denn die Strahlung bleibt nach jeder Untersuchung im Körper zurück.
+            correct: false
+            info: Röntgenstrahlung gibt es nur, solange die Röhre läuft.
+          - text: Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen.
+            correct: false
+            info: Der Stoff zerfällt nach und nach. Von der Halbwertszeit hängt ab, wie viel noch da ist.
+          - text: Nur Anna, denn Röntgenstrahlen wirken im Körper noch lange nach der Aufnahme nach.
+            correct: false
+            info: Nach dem Ausschalten der Röhre bleibt nichts im Körper zurück.
+          - text: Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn.
+            correct: true
+            info: 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
+        explanation: Röntgenstrahlung gibt es nur bei laufender Röhre. Ein radioaktiver Stoff strahlt, bis er zerfallen ist.
+      - type: single-choice
+        id: nuklid-waehlen
+        text: Für eine Szintigrafie wird ein Nuklid gesucht. Welches ist am besten geeignet?
+        options:
+          - text: Alpha-Strahler mit 6 Stunden, denn Alpha ist die stärkste Strahlung und gibt das beste Bild.
+            correct: false
+            info: Alphastrahlung kommt nicht aus dem Körper heraus, die Kamera misst nichts.
+          - text: Gamma-Strahler mit 6 Minuten, denn er ist schnell weg und gibt die kleinste Dosis.
+            correct: false
+            info: Bis zur Aufnahme wäre fast alles zerfallen.
+          - text: Gamma-Strahler mit 6 Stunden, denn die Strahlung verlässt den Körper und ist bald fast weg.
+            correct: true
+            info: Gamma erreicht die Kamera, und die Halbwertszeit passt zur Aufnahme.
+          - text: Gamma-Strahler mit 30 Jahren, denn er hält sehr lange und man kann ihn oft messen.
+            correct: false
+            info: Er strahlte jahrelang im Körper, die Gesamtdosis wäre hoch.
+        explanation: Gesucht ist Gammastrahlung, die den Körper verlässt, mit einer Halbwertszeit von Stunden.
+      - type: generated
+        id: untersuchung-in-tagen
+        given:
+          u: { pick: 1, from: { data: untersuchungen } }
+        task:
+          text: "Bei der Untersuchung „{{u.name}}“ erhält ein Erwachsener etwa {{u.anzeige}}. Wie vielen Tagen natürlicher Strahlung entspricht die Dosis? Rechne mit dem Tagesmittel aus der Tabelle im Abschnitt „Nutzen und Risiko abwägen“ und runde auf ganze Tage."
+        answer:
+          value: "round(u.mikro / 6, 0)"
+          compare: { number: { format: integer, tolerance: 0, unit: "Tage" } }
+        mistakes:
+          - value: "round(u.msv / 6, 0)"
+            message: "Du hast mSv durch µSv geteilt. 1 mSv sind 1000 µSv."
+          - value: "round(u.mikro * 6, 0)"
+            message: "Du hast malgenommen. Frage, wie oft die Tagesdosis in die Dosis passt."
+        hint: "Rechne die Dosis in µSv um."
+        steps:
+          - "{{u.anzeige}} sind {{u.mikro}} µSv."
+          - "{{u.mikro}} µSv geteilt durch 6 µSv pro Tag sind {{answer}} Tage."
+      - type: number
+        id: kreuzfeuer-strahlen
+        text: "Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?"
+        answer: 8
+        tolerance: 0
+        unit: Strahlen
+        mistakes:
+          - answer: 7
+            message: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht.
+          - answer: 52
+            message: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
+        explanation: Mit 8 Strahlen sind es im Tumor mindestens 60, auf dem Weg nur 8.
+      - type: open-task
+        id: roentgen-urteil
+        task: |
+          Ein Mädchen (12 Jahre) hat seit drei Tagen Nackenschmerzen nach dem Sport. Es gab keinen Sturz, und Arme und Beine fühlen sich normal an. Die Hausärztin schlägt eine Röntgenaufnahme der Halswirbelsäule vor, Dosis etwa 0,2 mSv. Ein Ultraschall wäre morgen möglich, eine Kernspintomografie in einer Woche. Meist ist es eine Verspannung.
+
+          Beurteile, ob das Mädchen geröntgt werden soll. Nutze mindestens drei der vier Kriterien aus dem Abschnitt „Nutzen und Risiko abwägen“.
+        points:
+          - text: Der Nutzen ist genannt, zum Beispiel ob das Bild die Behandlung ändert oder eine seltene schwere Ursache ausschließt.
+            source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
+          - text: Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 33 Tage).
+            source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
+          - text: Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze (Wartezeit).
+            source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
+          - text: Das Alter ist bedacht, denn bei Kindern ist das Risiko bei gleicher Dosis größer.
+            source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
+          - text: Das Urteil steht in ganzen Sätzen mit einer Begründung (weil …).
+            kind: form
+        solution: |
+          Zwei Urteile sind gut begründbar. Gegen das Röntgen spricht: Die Ursache ist wahrscheinlich eine Verspannung, die Dosis entspricht etwa 33 Tagen natürlicher Strahlung, das Mädchen ist ein Kind, und der Ultraschall morgen strahlt nicht. Man kann abwarten und bei Warnzeichen noch einmal untersuchen. Für das Röntgen spricht: Es zeigt Brüche und Fehlstellungen sofort, falls die Eltern oder die Ärztin eine schwere Ursache nicht offen lassen wollen. Gut ist ein Urteil, das die Kriterien nennt und abwägt, zum Beispiel: „Ich würde zuerst den Ultraschall machen, weil die Dosis zwar klein, der Nutzen aber gering und eine Alternative bald möglich ist.“

@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kernspaltung, Kernfusion und Endlager
+summary: Du siehst, wie ein Kern sich spaltet und Kerne verschmelzen, und urteilst über Kernenergie und Endlager.
+pages: [recap-energie, kernspaltung, kernfusion, lagerung-radioaktiver-abfaelle]

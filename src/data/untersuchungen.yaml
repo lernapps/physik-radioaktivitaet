@@ -1,0 +1,19 @@
+# Typische effektive Dosen medizinischer Untersuchungen, gerundet. Quelle: Bundesamt für Strahlenschutz (BfS),
+# https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/roentgen/roentgenpass.html (Stand 16.02.2023, Standardperson
+# mit etwa 70 kg) und https://www.bfs.de/DE/themen/ion/anwendung-medizin/diagnostik/nuklearmedizin/nuklearmedizin_node.html
+# (Stand 09.06.2026, Mittel der Jahre 2021 bis 2023). Im Einzelfall liegen die Werte höher oder niedriger.
+# Felder: name, anzeige (Dosis mit Einheit mSv), msv (Zahl in mSv), mikro (dieselbe Dosis in µSv).
+- { name: Zahnröntgenaufnahme, anzeige: "0,01 mSv", msv: 0.01, mikro: 10 }
+- { name: Röntgenaufnahme der Gliedmaßen, anzeige: "0,01 mSv", msv: 0.01, mikro: 10 }
+- { name: Röntgenaufnahme des Schädels, anzeige: "0,02 mSv", msv: 0.02, mikro: 20 }
+- { name: Röntgenaufnahme des Brustkorbs, anzeige: "0,04 mSv", msv: 0.04, mikro: 40 }
+- { name: Röntgenaufnahme der Halswirbelsäule, anzeige: "0,2 mSv", msv: 0.2, mikro: 200 }
+- { name: Röntgenaufnahme der Brustwirbelsäule, anzeige: "0,3 mSv", msv: 0.3, mikro: 300 }
+- { name: Röntgenaufnahme des Beckens, anzeige: "0,3 mSv", msv: 0.3, mikro: 300 }
+- { name: Röntgenaufnahme des Bauchraums, anzeige: "0,4 mSv", msv: 0.4, mikro: 400 }
+- { name: Mammografie, anzeige: "0,4 mSv", msv: 0.4, mikro: 400 }
+- { name: Nierenszintigrafie, anzeige: "0,4 mSv", msv: 0.4, mikro: 400 }
+- { name: Röntgenaufnahme der Lendenwirbelsäule, anzeige: "0,6 mSv", msv: 0.6, mikro: 600 }
+- { name: Schilddrüsenszintigrafie, anzeige: "0,7 mSv", msv: 0.7, mikro: 700 }
+- { name: CT des Kopfes, anzeige: "2 mSv", msv: 2, mikro: 2000 }
+- { name: Skelettszintigrafie, anzeige: "2,8 mSv", msv: 2.8, mikro: 2800 }

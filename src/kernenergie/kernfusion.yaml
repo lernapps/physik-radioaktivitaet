@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kernfusion
+description: "Die Kernfusion beschreiben und mit der Kernspaltung vergleichen."
+competencies: [kernfusion]
+scope: |
+  Diese Seite lehrt die Kernfusion: Zwei leichte Kerne verschmelzen zu einem schwereren, dabei wird Energie frei. Ein Beispiel ist die Verschmelzung von Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) zu einem Heliumkern (2 Protonen, 2 Neutronen) und einem freien Neutron. Protonen und Neutronen bleiben insgesamt erhalten. Die Kerne sind positiv geladen und stoßen sich ab. Sie kommen nur bei sehr hoher Temperatur und hohem Druck so nah zusammen, dass sie verschmelzen, wie im Inneren der Sonne. Auf der Erde ist das schwer zu erreichen. Heute liefert noch keine Fusionsanlage Strom, die Technik ist in der Forschung. Die Seite vergleicht Fusion und Spaltung: bei der Spaltung teilt sich ein schwerer Kern, es gibt eine Kettenreaktion und radioaktive Spaltprodukte; bei der Fusion verschmelzen leichte Kerne, es gibt keine Kettenreaktion, und das Plasma erlischt bei Störungen. Nicht auf dieser Seite: Abfall und Endlager.
+blocks:
+  - type: section
+    id: einstieg
+    title: Kerne verschmelzen
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du die Kernfusion beschreiben und mit der Kernspaltung vergleichen. Du kennst die Spaltung.
+
+          Starte den Ablauf. Zwei kleine Kerne kommen zusammen. Beobachte, was nach dem Verschmelzen übrig bleibt.
+      - type: vue-component
+        id: fusion-modell
+        component: Kernmodell
+        props:
+          name: Zwei Kerne verschmelzen
+          art: fusion
+        nojs: |
+          Ein Kern Deuterium (1 Proton, 1 Neutron) und ein Kern Tritium (1 Proton, 2 Neutronen) kommen zusammen. Sie verschmelzen zu einem Heliumkern mit 2 Protonen und 2 Neutronen. Ein Neutron fliegt weg.
+  - type: section
+    id: erklaerung
+    title: Fusion und Spaltung im Vergleich
+    blocks:
+      - type: text
+        text: |
+          Bei der **Kernfusion** verschmelzen zwei leichte Kerne zu einem schwereren. Dabei wird Energie frei, wie bei der Spaltung. In der Sonne verschmelzen Wasserstoffkerne zu Helium, auf einem anderen Weg als im Bild. Die Kerne sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur, in der Sonne etwa 15 Millionen Grad, und hohem Druck kommen sie sich nah genug.
+
+          Auf der Erde ist das schwer zu erreichen. Heute liefert noch keine Fusionsanlage Strom, die Technik ist in der Forschung.
+      - type: text
+        text: |
+          Im Vergleich:
+
+          - **Spaltung:** Ein schwerer Kern teilt sich. Brennstoff ist Uran. Es gibt eine Kettenreaktion und radioaktive Spaltprodukte.
+          - **Fusion:** Leichte Kerne verschmelzen. Brennstoff sind zwei Sorten Wasserstoff, Deuterium und Tritium. Tritium ist schwach radioaktiv und wird aus Lithium hergestellt. Es gibt keine Kettenreaktion. Es entsteht Helium, aber Teile der Anlage werden durch Neutronen radioaktiv.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Bei beiden werden Protonen und Neutronen nicht vernichtet, sondern anders verteilt. Der Gewinn ist Energie.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: fusion-bilanz
+        given:
+          r: { pick: 1, from: { data: fusionen } }
+        task:
+          text: "{{r.links}} verschmelzen. Es entstehen ein Heliumkern mit 2 Protonen und {{r.frei}}. {{r.frage}}"
+        answer:
+          value: "r.cn"
+          compare: { number: { format: integer } }
+        mistakes:
+          - value: "r.falsch"
+            message: Du hast alle Teilchen der beiden Ausgangskerne dem Heliumkern zugerechnet. Die freien Teilchen fliegen weg und gehören nicht mehr dazu.
+        hint: Zähle zuerst alle Neutronen vor der Fusion. Wie viele davon fliegen als freie Teilchen weg?
+        steps:
+          - "Zähle erst alles vor der Fusion. Die freien Teilchen gehören nicht zum Heliumkern."
+          - "Im Heliumkern bleiben {{answer}}."
+      - type: single-choice
+        id: warum-heiss
+        text: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?
+        options:
+          - text: Die Neutronen schmelzen erst bei sehr hoher Temperatur.
+            correct: false
+            info: Neutronen schmelzen nicht, das ist nicht der Grund.
+          - text: Helium kann nur bei sehr hoher Temperatur entstehen.
+            correct: false
+            info: Helium ist stabil, aber der Weg dahin braucht erst die Annäherung der Kerne.
+          - text: Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern.
+            correct: true
+            info: Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
+          - text: Die Hüllen der Atome müssen erst verdampfen, damit Strahlung entweichen kann.
+            correct: false
+            info: Es geht um die Kerne, nicht um die Hülle. Die Hüllen sind bei diesen Temperaturen längst abgetrennt.
+        explanation: Die Kerne sind positiv und stoßen sich ab. Hohe Temperatur gibt ihnen die Wucht, sich trotzdem zu treffen.
+      - type: multiple-choice
+        id: spaltung-oder-fusion
+        text: Welche Aussagen gelten für die Kernfusion, nicht für die Kernspaltung? Wähle alle richtigen.
+        options:
+          - text: Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen und teilt sich.
+            correct: false
+            info: Das ist die Spaltung.
+          - text: Es entstehen radioaktive Spaltprodukte, die lange strahlen.
+            correct: false
+            info: Spaltprodukte gehören zur Spaltung.
+          - text: Zwei leichte Kerne verschmelzen zu einem schwereren Kern.
+            correct: true
+            info: Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
+          - text: Es gibt keine Kettenreaktion, die sich selbst verstärkt.
+            correct: true
+            info: Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
+        explanation: Fusion verschmilzt leichte Kerne und hat keine Kettenreaktion. Spaltung teilt schwere Kerne.
+      - type: true-false
+        id: fusion-strom
+        text: Heute liefern Fusionsanlagen Strom für das Netz.
+        answer: false
+        explanation: Noch keine Anlage liefert Strom aus Fusion. Die Technik ist in der Forschung.

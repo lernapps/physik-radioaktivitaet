@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Strahlungsarten
+description: "Alpha-, Beta- und Gammastrahlung unterscheiden: mit dem Kernmodell."
+competencies: [strahlungsarten]
+scope: |
+  Diese Seite lehrt die drei Arten radioaktiver Strahlung und was sie im Kern ändern. Alpha-Strahlung sind Pakete aus zwei Protonen und zwei Neutronen: Der Kern verliert zwei Protonen und zwei Neutronen. Beta-Strahlung sind Elektronen: Im Kern wird ein Neutron zu einem Proton und ein Elektron fliegt aus dem Kern, so dass die Protonenzahl um eins steigt und die Neutronenzahl um eins sinkt. Das Elektron war vorher nicht im Kern, es entsteht bei der Umwandlung. Das Kugelmodell zeigt nur das Ergebnis dieses Vorgangs, nicht wie er abläuft. Gamma-Strahlung ist Strahlung ohne Masse und ohne Ladung, elektromagnetisch wie Licht, aber viel energiereicher: Der Kern gibt Energie ab und behält alle Teilchen. Röntgenstrahlung ist wie Gamma elektromagnetisch, entsteht aber nicht im Kern, sondern in der Hülle oder beim Abbremsen von Elektronen. Nicht auf dieser Seite: Abschirmung und Reichweite.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was verlässt den Kern?
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du Alpha-, Beta- und Gammastrahlung unterscheiden. Du kennst den Kern aus Kugeln und das Zählrohr. Bei jedem Zerfall ändert sich der Kern, oder er gibt Energie ab. Starte jeden Ablauf und beobachte: Was verlässt den Kern, und wie viele Protonen und Neutronen bleiben? Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln.
+      - type: section
+        id: alpha
+        title: Alpha
+        blocks:
+          - type: vue-component
+            id: alpha-modell
+            component: Kernmodell
+            props:
+              name: Alphazerfall im Kernmodell
+              art: alpha
+            nojs: |
+              Ein Kern mit 10 Protonen und 14 Neutronen sendet ein Paket aus 2 Protonen und 2 Neutronen aus, das Alpha-Teilchen. Zurück bleibt ein Kern mit 8 Protonen und 12 Neutronen.
+      - type: section
+        id: beta
+        title: Beta
+        blocks:
+          - type: vue-component
+            id: beta-modell
+            component: Kernmodell
+            props:
+              name: Betazerfall im Kernmodell
+              art: beta
+            nojs: |
+              Ein Kern mit 10 Protonen und 14 Neutronen. Ein Neutron wird zu einem Proton, und ein Elektron verlässt den Kern. Danach hat der Kern 11 Protonen und 13 Neutronen. Das Modell zeigt nur das Ergebnis, nicht wie sich das Neutron umwandelt.
+      - type: section
+        id: gamma
+        title: Gamma
+        blocks:
+          - type: vue-component
+            id: gamma-modell
+            component: Kernmodell
+            props:
+              name: Gammastrahlung im Kernmodell
+              art: gamma
+            nojs: |
+              Ein Kern mit 10 Protonen und 14 Neutronen hat zu viel Energie. Er gibt sie als Gammastrahlung ab. Danach ist es derselbe Kern mit 10 Protonen und 14 Neutronen, nur mit weniger Energie.
+  - type: section
+    id: erklaerung
+    title: Drei Arten, drei Änderungen
+    blocks:
+      - type: table
+        caption: Die drei Arten radioaktiver Strahlung
+        header: ["Art", "Was den Kern verlässt", "Der Kern danach"]
+        rows:
+          - ["Alpha", "2 Protonen und 2 Neutronen als ein Paket", "2 Protonen und 2 Neutronen weniger"]
+          - ["Beta (Beta-minus)", "ein Elektron", "ein Neutron weniger, ein Proton mehr"]
+          - ["Gamma", "Strahlung ohne Masse und ohne Ladung", "dieselben Teilchen, weniger Energie"]
+      - type: text
+        text: |
+          Der Kern, der nach einem Zerfall übrig bleibt, heißt **Tochterkern**. Gammastrahlung ist elektromagnetisch wie Licht, aber viel energiereicher. Sie hat keine Masse. **Röntgenstrahlung** ist ebenfalls elektromagnetisch. Sie entsteht aber nicht im Kern, sondern in der Hülle oder wenn Elektronen abgebremst werden.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ein Proton mehr und ein Elektron, das wegfliegt. Wie sich das Neutron umwandelt, zeigt es nicht. Das Elektron steckte vorher nicht im Kern, es entsteht erst bei der Umwandlung, zusammen mit einem kaum nachweisbaren Teilchen (Antineutrino), das das Modell ebenfalls weglässt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: tochterkern
+        component: KernAufgabe
+        props:
+          art: tochter
+          frage: Ein Kern zerfällt, die Zerfallsart steht am Pfeil. Welcher Kern entsteht?
+        examples:
+          accepted:
+            - { answer: "90-140", seed: 1 }
+          rejected:
+            - { answer: "88-138", seed: 1 }
+      - type: vue-component
+        id: art-erkennen
+        component: KernAufgabe
+        props:
+          art: zerfallsart
+          frage: Ein Kern hat sich verändert. Die Teilchenzahlen stehen vorher und nachher in den Kästen. Welcher Zerfall war es?
+        examples:
+          accepted:
+            - { answer: alpha, seed: 1 }
+          rejected:
+            - { answer: gamma, seed: 1 }
+      - type: single-choice
+        id: gamma-ist
+        text: Was ist Gammastrahlung?
+        options:
+          - text: Ein schneller Strom aus Protonen und Neutronen, aus dem Kern.
+            correct: false
+            info: Das wäre ein Teilchenstrom mit Masse. Gammastrahlung ist keine Materie.
+          - text: Elektromagnetische Strahlung ohne Masse und ohne Ladung, aus dem Kern.
+            correct: true
+            info: Gammastrahlung ist wie Licht elektromagnetisch, aber energiereicher. Der Kern behält alle Teilchen.
+          - text: Ein Strom von Elektronen, die den Kern verlassen.
+            correct: false
+            info: Elektronen, die den Kern verlassen, sind Betastrahlung.
+          - text: Strahlung, die entsteht, wenn Elektronen der Hülle abgebremst werden.
+            correct: false
+            info: So entsteht Röntgenstrahlung. Gammastrahlung kommt aus dem Kern.
+        explanation: Gammastrahlung ist Strahlung ohne Masse und ohne Ladung, die ein Kern abgibt, um Energie loszuwerden.
+      - type: single-choice
+        id: beta-grenze
+        text: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Was zeigt das Modell dabei nicht?
+        options:
+          - text: Dass der Kern ein ganzes Neutron verliert, das als Teilchen herausfliegt.
+            correct: false
+            info: Das Neutron fliegt nicht heraus. Es wird im Kern zu einem Proton.
+          - text: Dass der Kern nach dem Zerfall ein Proton weniger und ein Neutron mehr hat.
+            correct: false
+            info: "Das Gegenteil stimmt: ein Proton mehr, ein Neutron weniger."
+          - text: Dass das Elektron erst bei der Umwandlung entsteht, nicht vorher im Kern war.
+            correct: true
+            info: Die Kugeln zeigen nur Vorher und Nachher. Dass dazwischen ein Elektron entsteht, sieht man ihnen nicht an.
+          - text: Dass die Zahl der Teilchen im Kern dabei um vier kleiner wird.
+            correct: false
+            info: Das gilt für Alpha. Beim Betazerfall bleibt die Zahl der Kernteilchen gleich.
+        explanation: Das Modell zeigt das Ergebnis des Betazerfalls, nicht den Vorgang.

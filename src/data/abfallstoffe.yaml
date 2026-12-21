@@ -1,0 +1,6 @@
+# Einige Stoffe in radioaktiven Abfällen mit gerundeter Halbwertszeit t in Jahren. Quellen: Nuklidtabellen, auf zwei Stellen gerundet.
+- { name: Strontium-90, t: 29 }
+- { name: Cäsium-137, t: 30 }
+- { name: Americium-241, t: 430 }
+- { name: Plutonium-239, t: 24000 }
+- { name: Technetium-99, t: 210000 }

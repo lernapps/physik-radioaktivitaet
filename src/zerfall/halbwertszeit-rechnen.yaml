@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Rechnen mit der Halbwertszeit
+description: "Mit der Halbwertszeit berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist."
+competencies: [halbwertszeit-rechnen]
+scope: |
+  Diese Seite lehrt, mit der Halbwertszeit zu rechnen, wenn die Zeit ein Vielfaches der Halbwertszeit ist. Zuerst zählt man, wie viele Halbwertszeiten n in die Zeit passen: n gleich Zeit durch Halbwertszeit. Dann halbiert man den Startwert n-mal. Der Rest ist der Startwert geteilt durch 2 hoch n. Das gilt für die Zahl der Kerne und für die Aktivität. Nach einer Halbwertszeit ist die Hälfte da, nach zwei ein Viertel, nach drei ein Achtel, nach zehn weniger als ein Tausendstel. Ein Zählrohr zeigt auch bei abgeklungener Quelle die Nullrate: Die Zählrate ist die Zählrate der Quelle nach n Halbierungen plus die Nullrate, die nicht halbiert wird. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit, ohne Logarithmus und ohne e-Funktion. Nicht auf dieser Seite: die Halbwertszeit ablesen und Abklingzeiten der Abfälle.
+blocks:
+  - type: section
+    id: einstieg
+    title: Halbieren, Schritt für Schritt
+    blocks:
+      - type: text
+        text: |
+          Nach dieser Seite kannst du berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist. Du weißt schon: Nach jeder Halbwertszeit halbiert sich der Rest.
+
+          Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
+      - type: table
+        caption: Eine Probe Iod-131, Halbwertszeit 8 Tage
+        header: ["Zeit", "Halbierungen", "Aktivität"]
+        rows:
+          - ["0 Tage", "0", "800 Bq"]
+          - ["8 Tage", "1", "400 Bq"]
+          - ["16 Tage", "2", "200 Bq"]
+          - ["24 Tage", "3", "100 Bq"]
+          - ["32 Tage", "4", "50 Bq"]
+  - type: section
+    id: erklaerung
+    title: Wie viele Halbierungen?
+    blocks:
+      - type: text
+        text: |
+          Die Rechnung hat zwei Schritte. Erstens: Wie oft passt die Halbwertszeit in die Zeit? Das ist die Zahl $n$ der Halbierungen. Zweitens: Halbiere den Startwert $n$-mal. Dabei ist $t$ die Zeit, $T_{1/2}$ die Halbwertszeit, $N_0$ der Startwert und $N$ der Rest.
+      - type: formula
+        formula: 'n = \frac{t}{T_{1/2}}'
+      - type: formula
+        formula: 'N = \frac{N_0}{2^n}'
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
+      - type: text
+        text: |
+          Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn zehnmal durch 2 teilen heißt durch 1024 teilen. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal dieselbe Zahl ab. Das Zählrohr zeigt auch bei abgeklungener Quelle noch die Nullrate.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: rest-nach-zeit
+        given:
+          r: { pick: 1, from: { data: zerfallsfaelle } }
+          A: { oneOf: [320, 640, 960, 1280, 1600] }
+        task:
+          text: "Eine Probe {{r.name}} hat die Aktivität {{A}} Bq. Die Halbwertszeit beträgt {{r.hwz}}. Welche Aktivität hat die Probe nach {{r.t}}?"
+        answer:
+          value: "A / pow(2, r.n)"
+          compare: { number: { format: decimal, decimals: 1, tolerance: 0.05, unit: "Bq" } }
+        mistakes:
+          - value: "A / (2 * r.n)"
+            message: Du hast durch das Doppelte der Zahl der Halbierungen geteilt. Halbiere n-mal nacheinander, das ist Teilen durch 2 hoch n.
+          - value: "A / 2"
+            message: Du hast nur einmal halbiert. Zähle, wie oft die Halbwertszeit in die Zeit passt, und halbiere so oft.
+          - value: "A - r.n * A / 2"
+            message: Du hast jedes Mal die Hälfte des Anfangswerts abgezogen. Halbiert wird immer der Rest, der gerade noch da ist.
+        hint: Wie oft passt die Halbwertszeit in die Zeit? So oft halbierst du.
+        steps:
+          - "Die Halbwertszeit passt {{r.n}}-mal in {{r.t}}, es sind {{r.n}} Halbierungen."
+          - "{{A}} Bq, {{r.n}}-mal durch 2 geteilt, ergeben {{answer}} Bq."
+      - type: generated
+        id: zaehlrate-mit-nullrate
+        given:
+          r: { pick: 1, from: { data: zerfallsfaelle } }
+          Z: { oneOf: [32, 64, 96, 160] }
+          nr: { oneOf: [0.3, 0.4, 0.5] }
+        task:
+          text: "Eine Probe {{r.name}} zeigt am Zählrohr anfangs eine Zählrate der Quelle von {{Z}} Impulsen je Sekunde, ohne die Nullrate. Die Nullrate des Rohrs beträgt {{nr}} Impulse je Sekunde, die Halbwertszeit {{r.hwz}}. Welche Zählrate zeigt das Zählrohr nach {{r.t}}? Es zählt Quelle und Umgebung zusammen."
+        answer:
+          value: "Z / pow(2, r.n) + nr"
+          compare: { number: { format: decimal, decimals: 1, tolerance: 0.05, unit: "Impulse je Sekunde" } }
+        mistakes:
+          - value: "Z / pow(2, r.n)"
+            message: Du hast die Nullrate vergessen. Das Zählrohr zählt auch ohne Quelle, und diese Impulse kommen dazu.
+          - value: "round((Z + nr) / pow(2, r.n), 2)"
+            message: Du hast die Nullrate mit halbiert. Die Nullrate hängt nicht an der Probe und bleibt gleich.
+        hint: Halbiere nur den Teil, der von der Probe kommt. Was kommt zum Schluss dazu?
+        steps:
+          - "Die Quelle allein: {{Z}} Impulse je Sekunde, {{r.n}} Halbierungen in {{r.t}}."
+          - "{{Z}} durch 2, {{r.n}}-mal nacheinander, plus die Nullrate {{nr}} ergibt {{answer}} Impulse je Sekunde."
+      - type: single-choice
+        id: mias-rechnung
+        text: "Mia rechnet: Die Aktivität einer Probe ist 640 Bq, die Halbwertszeit 8 Tage. Nach 24 Tagen sind es 24 : 8 = 3, also 640 : 3 Bq. Was ist falsch?"
+        options:
+          - text: Sie hätte die 640 durch die 24 Tage teilen müssen, nicht durch 3.
+            correct: false
+            info: Die 24 Tage sind die Zeit, kein Teiler.
+          - text: Sie hätte 640 mit 3 malnehmen müssen, weil die Zeit wächst.
+            correct: false
+            info: Die Aktivität sinkt mit der Zeit. Malnehmen würde sie größer machen.
+          - text: Die 24 Tage hätte sie zuerst in Stunden umrechnen müssen.
+            correct: false
+            info: Beide stehen schon in Tagen.
+          - text: Es muss dreimal halbiert werden, statt durch 3 zu teilen.
+            correct: true
+            info: Jede Halbwertszeit halbiert den Rest. Man teilt durch 2, dreimal nacheinander.
+        explanation: Nach n Halbwertszeiten wird n-mal halbiert, also durch 2 hoch n geteilt.
+      - type: number
+        id: unter-ein-prozent
+        text: Eine Probe soll auf unter ein Hundertstel der Anfangsaktivität abklingen. Wie viele Halbwertszeiten sind dafür mindestens nötig?
+        answer: 7
+        tolerance: 0
+        unit: Halbwertszeiten
+        mistakes:
+          - answer: 100
+            message: Du hast die Zahl der Hundertstel als Zahl der Halbwertszeiten genommen. Jede Halbwertszeit halbiert, sie nimmt nicht ein Hundertstel weg.
+          - answer: 6
+            message: Nach 6 Halbierungen sind es noch 1 von 64, das ist mehr als ein Hundertstel. Zähle weiter.
+        explanation: Nach 7 Halbierungen ist ein Hundertachtundzwanzigstel übrig.
+      - type: true-false
+        id: zehn-halbierungen
+        text: Nach zehn Halbwertszeiten ist von einer Probe weniger als ein Tausendstel der Kerne übrig.
+        answer: true
+        explanation: Zehnmal halbieren heißt durch 1024 teilen. Das ist weniger als ein Tausendstel.
