@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du die Kernspaltung beschreiben und erklären, wie ein Kernkraftwerk Energie gewinnt. Du kennst den Kern aus Kugeln, den Zerfall und die Energieumwandlung.
 
-          Starte den Ablauf. Ein Neutron fliegt auf einen großen Kern zu. Beobachte, was nach dem Treffer geschieht: Wie viele Kerne gibt es danach, und was fliegt frei davon?
+          Starte den Ablauf und beobachte, was nach dem Treffer geschieht: Wie viele Kerne gibt es danach, und was fliegt frei davon?
       - type: vue-component
         id: spaltung-modell
         component: Kernmodell
@@ -118,18 +118,18 @@ blocks:
         explanation: Regelstäbe nehmen Neutronen auf, der Moderator bremst sie für mehr Spaltungen. Die Turbine wird vom Dampf gedreht, der Generator macht aus der Drehung Strom.
       - type: single-choice
         id: regelstaebe
-        text: In einem Kernkraftwerk bremst Wasser die Neutronen. Ein Teil des Wassers verdampft, die Regelstäbe bleiben, wo sie sind. Was geschieht mit der Zahl der Spaltungen?
+        text: In einem Kernkraftwerk bremst Wasser die Neutronen. Das Wasser kühlt ab und wird dichter, die Regelstäbe bleiben, wo sie sind. Was geschieht mit der Zahl der Spaltungen?
         options:
-          - text: Es gibt mehr Spaltungen, denn heißes Uran spaltet sich leichter.
+          - text: Es gibt weniger Spaltungen, denn kaltes Wasser kühlt das Uran zu stark.
             correct: false
-            info: Heißes Uran spaltet sich nicht leichter, eher gibt es dann etwas weniger Spaltungen. Entscheidend ist hier, wie schnell die Neutronen sind.
-          - text: Es gibt weniger Spaltungen, denn weniger Neutronen werden gebremst.
-            correct: true
-            info: Ohne Wasser bleiben die Neutronen schnell. Schnelle Neutronen spalten Uran-235 schlechter.
-          - text: Es gibt mehr Spaltungen, denn schnelle Neutronen treffen härter.
+            info: Kühlen allein ändert die Zahl der Spaltungen kaum. Es kommt darauf an, wie schnell die Neutronen sind.
+          - text: Es gibt weniger Spaltungen, denn langsame Neutronen treffen schwächer.
             correct: false
             info: Bei Uran-235 ist es umgekehrt. Langsame Neutronen werden leichter aufgenommen.
           - text: Es bleibt gleich, denn das Wasser kühlt nur und bremst nichts.
             correct: false
             info: Das Wasser kühlt und bremst zugleich. Es ist hier auch der Moderator.
-        explanation: Das Wasser ist der Moderator. Fehlt es, bleiben die Neutronen schnell, und die Kettenreaktion wird schwächer. Das gilt für Kraftwerke, die Wasser zum Bremsen nutzen.
+          - text: Es gibt mehr Spaltungen, denn mehr Neutronen werden gebremst.
+            correct: true
+            info: Dichteres Wasser bremst mehr Neutronen. Langsame Neutronen spalten Uran-235 besser.
+        explanation: Das Wasser ist der Moderator. Mehr Wasser im selben Raum bremst mehr Neutronen, die Kettenreaktion wird stärker. Dann müssen die Regelstäbe gegensteuern. Das gilt für Kraftwerke, die Wasser zum Bremsen nutzen.

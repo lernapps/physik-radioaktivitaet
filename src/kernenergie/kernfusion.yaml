@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du die Kernfusion beschreiben und mit der Kernspaltung vergleichen. Du kennst die Spaltung.
 
-          Starte den Ablauf. Zwei kleine Kerne kommen zusammen. Beobachte, was nach dem Verschmelzen übrig bleibt.
+          Starte den Ablauf und beobachte, was nach dem Verschmelzen übrig bleibt.
       - type: vue-component
         id: fusion-modell
         component: Kernmodell

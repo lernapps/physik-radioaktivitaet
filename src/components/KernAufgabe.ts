@@ -288,7 +288,9 @@ function bilanzAufgabe(seed: number): Task {
   const aA = s.a.p + s.a.n;
   const aB = s.b.p + s.b.n;
   const kaesten: Kasten[] = [
-    { titel: "Uran-235", p: URAN.p, a: URAN.p + URAN.n, zeile: "dazu 1 Neutron von außen" },
+    frage === "neutronen"
+      ? { titel: "Uran-235", p: URAN.p, a: URAN.p + URAN.n, zeile: "dazu 1 Neutron von außen" }
+      : { titel: "Uran-235", a: URAN.p + URAN.n, zeile: "dazu 1 Neutron von außen" },
     frage === "neutronen"
       ? { titel: nuklidName(s.a.p, s.a.n), p: s.a.p, a: aA }
       : { titel: nuklidName(s.a.p, s.a.n), a: aA },

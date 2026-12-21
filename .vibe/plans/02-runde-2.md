@@ -116,6 +116,7 @@ Antworten aus dem Auftrag des Orchestrators (für den Owner, 2026-12-21), gekür
 - Umfang: Issue #2 — `kreuzfeuer-strahlen`, `fusion-bilanz`, `nach-1000-jahren`, `lenas-fehler`, `abklingzeit`, `spaltung-oder-fusion`, `dauerbetrieb`, `bauteile` (Grammatik), teils `regelstaebe`, `roentgen-urteil`, aus Runde 1/2 `strahlung-art`, `kettenreaktion`, `bilanz` sollen schwerer werden.
 - Dazu fünf Punkte für alle Physik-Apps: schwerere Übungen; jede interaktive Komponente beim ersten Einsatz mit einer kleinen Geschichte einführen; Komponenten gleich nutzen, mit einer Liste je Komponente im Leitfaden; nichts Ungenutztes; fremder Laientest und Fachprüfung, Funde in `.vibe/laientest.md`, Abschnitt „Runde 2“.
 - Übungen: naiver Löser je Generator, mindestens 70 % falsch über 67 Seeds; Werte nicht im Text, wenn eine Zeichnung sie zeigt; Zeiger statt Digitalanzeige; Optionen gleich gebaut, richtige an wechselnden Stellen; Rückmeldung ohne Ergebnis; keine Pools unter 67, wo mehr geht; keine trivialen Übungen; Animationen in Echtzeit.
+- Musterseite (Orchestrator, nach Laientest und Fachprüfung): „Ja, die anderen Seiten folgen diesem Muster.“ Dazu: Doppelung „Ein Neutron fliegt …“ weg, Moderator-Aufgabe nicht wiedererkennen lassen (Umkehrung oder anderer Fall), „92 Protonen“ nur, wenn gebraucht.
 - Klassenstufe, Begriffe, Aussehen: unverändert (Klassen 9 und 10, Begriffe des Leitfadens, Aussehen des Explainers).
 
 ## Plan
