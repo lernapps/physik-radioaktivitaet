@@ -3,13 +3,13 @@ import type { Naive } from "./typ.ts";
 const naiv: Record<string, Naive> = {
   kettenreaktion: [
     // „Die Regelstäbe nehmen alles auf, was übrig ist“: die Neutronen für die nächste Generation vergessen
-    (w) => Number(w["f"]) * Number(w["N"]) - Number(w["L"]),
-    // „Frei minus was gebraucht wird“: die Neutronen vergessen, die den Reaktor verlassen
-    (w) => Number(w["f"]) * Number(w["N"]) - Number(w["Z"]),
-    // „Die Regelstäbe nehmen die Hälfte“: geschätzt
-    (w) => (Number(w["f"]) * Number(w["N"])) / 2,
+    (w) => Number(w["N"]) * (2.4 - Number(w["v"])),
+    // „Frei minus was gebraucht wird“: die verlorenen Neutronen vergessen
+    (w) => Number(w["N"]) * 1.4,
     // „Gleich viele wie Spaltungen“: die erste Zahl
     (w) => Number(w["N"]),
+    // „Die Verlorenen nehmen die Regelstäbe“: die Zahl der Verluste
+    (w) => Math.round(Number(w["N"]) * Number(w["v"])),
   ],
   "fusion-bilanz": [
     // „Alles bleibt im neuen Kern“ oder „nur ein Teil gezählt“: die typische Fehlrechnung der Daten

@@ -143,14 +143,19 @@ function zerfallsartAufgabe(seed: number): Task {
 // ---------------------------------------------------------------------------------------------------------------
 // Element: Welche zwei Atome sind dasselbe Element?
 
-/** Je Familie: zwei Isotope desselben Elements und ein Atom mit gleicher Massenzahl, aber anderem Element. */
-const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, number] }[] = [
+/** Familien: zwei Isotope, eine Falle mit gleicher Massenzahl wie eines, eine mit gleicher Neutronenzahl wie eines (lauter echte Kerne). */
+const FAMILIEN: {
+  gleich: [[number, number], [number, number]];
+  falle: [number, number];
+  neutronen: [number, number];
+}[] = [
   {
     gleich: [
       [6, 6],
       [6, 8],
     ],
     falle: [7, 7],
+    neutronen: [5, 6],
   },
   {
     gleich: [
@@ -158,6 +163,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [8, 10],
     ],
     falle: [7, 9],
+    neutronen: [9, 10],
   },
   {
     gleich: [
@@ -165,6 +171,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [3, 4],
     ],
     falle: [2, 4],
+    neutronen: [4, 3],
   },
   {
     gleich: [
@@ -172,6 +179,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [5, 6],
     ],
     falle: [4, 6],
+    neutronen: [6, 6],
   },
   {
     gleich: [
@@ -179,6 +187,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [10, 12],
     ],
     falle: [9, 11],
+    neutronen: [11, 12],
   },
   {
     gleich: [
@@ -186,6 +195,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [4, 6],
     ],
     falle: [5, 5],
+    neutronen: [6, 6],
   },
   {
     gleich: [
@@ -193,6 +203,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [1, 2],
     ],
     falle: [2, 1],
+    neutronen: [2, 2],
   },
   {
     gleich: [
@@ -200,6 +211,7 @@ const FAMILIEN: { gleich: [[number, number], [number, number]]; falle: [number, 
       [7, 8],
     ],
     falle: [6, 8],
+    neutronen: [8, 8],
   },
 ];
 
@@ -210,15 +222,13 @@ function elementAufgabe(seed: number): Task {
   const mitA = f.gleich.findIndex(([p, n]) => p + n === f.falle[0] + f.falle[1]);
   const rollA = mitA === 1 ? "g2" : "g1";
   const rollB = mitA === 1 ? "g1" : "g2";
-  // die zweite Falle hat so viele Neutronen wie das andere Isotop: der Reiz, nach den offenen Kugeln zu urteilen
-  const anderes = f.gleich[mitA === 1 ? 0 : 1];
-  const belegt = [...f.gleich, f.falle].map(([p, n]) => `${p}-${n}`);
-  const pN = [anderes[0] - 1, anderes[0] + 1].find((p) => p >= 1 && !belegt.includes(`${p}-${anderes[1]}`)) as number;
+  // die zweite Falle hat so viele Neutronen wie eines der Isotope: der Reiz, nach den offenen Kugeln zu urteilen
+  const rollN = f.gleich[0][1] === f.neutronen[1] ? "g1" : "g2";
   const reihe = mische(next, [
     { p: f.gleich[0][0], n: f.gleich[0][1], rolle: "g1" },
     { p: f.gleich[1][0], n: f.gleich[1][1], rolle: "g2" },
     { p: f.falle[0], n: f.falle[1], rolle: "falle" },
-    { p: pN, n: anderes[1], rolle: "neutronen" },
+    { p: f.neutronen[0], n: f.neutronen[1], rolle: "neutronen" },
   ]);
   const namen = ["A", "B", "C", "D"];
   const atome = reihe.map((a, i) => ({ name: namen[i] as string, p: a.p, n: a.n }));
@@ -229,14 +239,18 @@ function elementAufgabe(seed: number): Task {
       .join(" und ");
   const richtig = paar(["g1", "g2"]);
   const aehnlich = paar(["falle", rollA]);
-  const gleicheN = paar(["neutronen", rollB]);
-  const fallen = paar(["falle", "neutronen"]);
+  const gleicheN = paar(["neutronen", rollN]);
+  const vierte = [
+    paar(["falle", "neutronen"]),
+    paar(["falle", rollB]),
+    paar(["neutronen", rollN === "g1" ? "g2" : "g1"]),
+  ].find((x) => ![richtig, aehnlich, gleicheN].includes(x)) as string;
   return {
     ...leer,
     art: "element",
     richtig,
     eingabe: "wahl",
-    optionen: [richtig, aehnlich, gleicheN, fallen]
+    optionen: [richtig, aehnlich, gleicheN, vierte]
       .sort()
       .map((w) => ({ wert: w, text: `Die Atome ${w} gehören zum selben Element.` })),
     einheit: "",

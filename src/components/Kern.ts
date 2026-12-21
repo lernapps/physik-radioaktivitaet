@@ -36,8 +36,6 @@ export const ELEMENTE: Record<number, { symbol: string; name: string }> = {
   20: { symbol: "Ca", name: "Calcium" },
   27: { symbol: "Co", name: "Cobalt" },
   28: { symbol: "Ni", name: "Nickel" },
-  33: { symbol: "As", name: "Arsen" },
-  34: { symbol: "Se", name: "Selen" },
   35: { symbol: "Br", name: "Brom" },
   36: { symbol: "Kr", name: "Krypton" },
   37: { symbol: "Rb", name: "Rubidium" },
@@ -54,8 +52,6 @@ export const ELEMENTE: Record<number, { symbol: string; name: string }> = {
   55: { symbol: "Cs", name: "Cäsium" },
   56: { symbol: "Ba", name: "Barium" },
   57: { symbol: "La", name: "Lanthan" },
-  58: { symbol: "Ce", name: "Cer" },
-  59: { symbol: "Pr", name: "Praseodym" },
   82: { symbol: "Pb", name: "Blei" },
   83: { symbol: "Bi", name: "Bismut" },
   84: { symbol: "Po", name: "Polonium" },
@@ -120,7 +116,7 @@ export const SPALTUNGEN: { a: { p: number; n: number }; b: { p: number; n: numbe
   { a: { p: 57, n: 90 }, b: { p: 35, n: 52 }, k: 2 }, // La-147, Br-87
   { a: { p: 50, n: 82 }, b: { p: 42, n: 59 }, k: 3 }, // Sn-132, Mo-101
   { a: { p: 51, n: 82 }, b: { p: 41, n: 60 }, k: 2 }, // Sb-133, Nb-101
-  { a: { p: 58, n: 88 }, b: { p: 34, n: 54 }, k: 2 }, // Ce-146, Se-88
+  { a: { p: 54, n: 85 }, b: { p: 38, n: 56 }, k: 3 }, // Xe-139, Sr-94
   { a: { p: 54, n: 85 }, b: { p: 38, n: 57 }, k: 2 }, // Xe-139, Sr-95
   { a: { p: 56, n: 83 }, b: { p: 36, n: 58 }, k: 3 }, // Ba-139, Kr-94
   { a: { p: 55, n: 82 }, b: { p: 37, n: 59 }, k: 3 }, // Cs-137, Rb-96
@@ -129,7 +125,7 @@ export const SPALTUNGEN: { a: { p: number; n: number }; b: { p: number; n: numbe
   { a: { p: 57, n: 88 }, b: { p: 35, n: 53 }, k: 3 }, // La-145, Br-88
   { a: { p: 50, n: 81 }, b: { p: 42, n: 60 }, k: 3 }, // Sn-131, Mo-102
   { a: { p: 54, n: 83 }, b: { p: 38, n: 58 }, k: 3 }, // Xe-137, Sr-96
-  { a: { p: 59, n: 89 }, b: { p: 33, n: 53 }, k: 2 }, // Pr-148, As-86
+  { a: { p: 53, n: 84 }, b: { p: 39, n: 57 }, k: 3 }, // I-137, Y-96
   { a: { p: 56, n: 86 }, b: { p: 36, n: 55 }, k: 3 }, // Ba-142, Kr-91
   { a: { p: 55, n: 86 }, b: { p: 37, n: 55 }, k: 3 }, // Cs-141, Rb-92
   { a: { p: 54, n: 88 }, b: { p: 38, n: 54 }, k: 2 }, // Xe-142, Sr-92

@@ -1,10 +1,12 @@
 # Laientest und Fachprüfung
 
+## Erste Version
+
 Prüfer: frische Sub-Agenten, die den Code nicht geschrieben haben. Sie spielen Lernende der Klasse 9: Sie kennen den Alltag und die Voraussetzungen der Karte (Kern-Hülle-Modell, Spektrum, Energieumwandlung, Dreisatz, Prozent), sonst nichts. Sie lesen zuerst nur den Abschnitt „Übung“, lösen ohne die Seite (5 Nummern je Generator und Aufgabenkomponente), lesen danach die ganze Seite bei 360 und 1280 px und bedienen jedes Gerät. Jede ohne die Seite gelöste Übung ist ein Fund. Die Prüfer sind Sprachmodelle: Sie wissen mehr, als Lernende wissen, und sollen so tun, als wüssten sie es nicht. Ihre Urteile „mittel“ sind darum eher streng.
 
 Eigene Prüfung bei 360 px: Skript prüft alle 23 Komponentenblöcke mit den Nummern 1 bis 5 und den Zuständen der Anzeigen (jeder Schirm und drei Abstände am Zählrohr, ein Wurf, vier Zeitpunkte jedes Ablaufs) auf überlappende Beschriftungen, Schrift unter 11 px und waagerechtes Scrollen: keine Funde.
 
-## Runde 1: Kapitel 1 bis 3 (8 Lernseiten, 38 Übungen, 23 ohne Seite lösbar)
+### Runde 1: Kapitel 1 bis 3 (8 Lernseiten, 38 Übungen, 23 ohne Seite lösbar)
 
 Rohbericht: Laientest 1 (10 Seiten). Funde und was daraus wurde:
 
@@ -28,7 +30,7 @@ Rohbericht: Laientest 1 (10 Seiten). Funde und was daraus wurde:
 | Meldung am Anschlag „Der Bereich ist zu klein“ löste `messbereich` | Die Meldung sagt nur noch „Der Zeiger steht am Anschlag.“ |
 | Kurve endet bei 0, der Text sagt „bricht nie ab“ | Text sagt: Bei wenigen Würfeln ist irgendwann keiner mehr übrig, bei sehr vielen Kernen bleibt ein Rest sehr lange |
 
-## Runde 2: Kapitel 4 und 5 und Nachprüfung (6 Lernseiten und 1 Recap, 34 Übungen, 17 ohne Seite lösbar, 4 teils)
+### Runde 2: Kapitel 4 und 5 und Nachprüfung (6 Lernseiten und 1 Recap, 34 Übungen, 17 ohne Seite lösbar, 4 teils)
 
 Optionen: Die richtige Option steht in den 13 Einfachauswahlen dieser Seiten nie an erster Stelle und ist nirgends die längste (gleich lang in 3). Das Muster aus Runde 1 ist verschwunden.
 
@@ -51,7 +53,7 @@ Optionen: Die richtige Option steht in den 13 Einfachauswahlen dieser Seiten nie
 | Seite nimmt die Lösung vorweg (Merke und Option bei `dauerbetrieb`) | Merke umformuliert |
 | `drei-wuerfe`: Antwort „ganze Zahl“, Lösung hat Nachkommastellen | Aufgabe sagt „ganze Zahl“, die Prüfung nimmt eine Spanne von 12 % oder 2 Würfeln |
 
-## Bewusst gelassen (je mit Grund)
+### Bewusst gelassen (je mit Grund)
 
 Die Prüfer sind Sprachmodelle mit Fachwissen. Sie lösen vieles durch Überlegen, was Lernende der Klasse 9 so nicht tun. Diese Aufgaben bleiben, weil die Seite das Vorgehen lehrt und die Alternative nur ein schlechterer Text wäre:
 
@@ -68,7 +70,7 @@ Die Prüfer sind Sprachmodelle mit Fachwissen. Sie lösen vieles durch Überlege
 
 Nicht geprüft: der KI-Tutor, die Bedienung nur mit der Tastatur, Übungen jenseits der Nummern 1 bis 5 (außer durch die 67-Seeds-Tests der naiven Löser).
 
-## Fachprüfung (ein weiterer Sub-Agent, Quelltext und Rechenkerne, mit Quellen)
+### Fachprüfung (ein weiterer Sub-Agent, Quelltext und Rechenkerne, mit Quellen)
 
 Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze des Kugelmodells beim Betazerfall; alle 20 echten Zerfälle und 8 echten Spaltungen in `Kern.ts` (Massenzahl, Protonenzahl, Tochterkern); Teilchenzählung in allen Abläufen; Halbwertszeiten; Abklingrechnungen; Dosiswerte gegen die BfS-Seiten; Kalium-40; Endlager-Zahlen (BASE, BGE); 12 g CO₂ je kWh (Median, IPCC AR5).
 
@@ -89,7 +91,7 @@ Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze
 
 Offen gelassen (Vereinfachung, im Bericht genannt): Brachytherapie (Quelle im Körper) und Iod-131 in der Therapie stehen nicht auf der Seite, die Seite beschreibt nur Bildgebung und Bestrahlung von außen; die effektive Halbwertszeit von Tc-99m (Ausscheidung) ist nicht erwähnt; schwach- und mittelradioaktive Abfälle kommen nicht vor (die Seite sagt „hochradioaktive“).
 
-## Runde 3: Nachprüfung der geänderten Übungen (15 Übungen, 8 ohne Seite gelöst, 2 teils, 5 nicht)
+### Runde 3: Nachprüfung der geänderten Übungen (15 Übungen, 8 ohne Seite gelöst, 2 teils, 5 nicht)
 
 Der Prüfer kannte den Bericht der Runde 2; seine Urteile „ohne Seite lösbar“ sind darum eher streng. Gelöst ohne die Seite: `kreuzfeuer-strahlen`, `fusion-bilanz`, `nach-1000-jahren`, `lenas-fehler`, `abklingzeit`, `spaltung-oder-fusion`, `dauerbetrieb`, `bauteile` (über die Grammatik der Optionen). Teils: `regelstaebe`, `roentgen-urteil`. Nicht lösbar oder geraten: `untersuchung-in-tagen`, `elektronenzahl`, `auswertung-fehler`, `natuerliche-quellen`, `drei-wuerfe`.
 
@@ -103,5 +105,9 @@ Der Prüfer kannte den Bericht der Runde 2; seine Urteile „ohne Seite lösbar�
 
 Bewusst gelassen aus Runde 3 (Gründe wie oben): `kreuzfeuer-strahlen`, `fusion-bilanz`, `abklingzeit`, `lenas-fehler`, `dauerbetrieb`, `spaltung-oder-fusion` (Anwendung der Regel der Seite; die Alltagsregel „gleich viel mehr“ löst sie nicht), `regelstaebe` (rät man nur allein).
 
-## Stand
+### Stand
 Wortzahl, Optionen (nie erste, nie längste), 360-px-Prüfung (23 Komponentenblöcke mit den Nummern 1 bis 5 und allen Zuständen, keine Funde), `lernapps check` und die naiven Löser (je Block mindestens 70 % falsch) sind grün. Offen bleiben nur die oben begründeten Aufgaben, die eine fachkundige Prüferin allein durch Nachdenken löst. Ein Test mit echten Lernenden steht aus.
+
+## Runde 2
+
+Auftrag: Issue #2 (Übungen aus dem Laientest der ersten Version schwerer), Komponenten mit Geschichte einführen, gleich nutzen, nichts Ungenutztes. Prüfer: frische Sub-Agenten ohne Kontext (Laientest: nur Adresse, Klassenstufe, Brief aus `lernapps-learner-check`; Fachprüfung: zweiter Sub-Agent). Je Kapitel nach der ersten überarbeiteten Seite.

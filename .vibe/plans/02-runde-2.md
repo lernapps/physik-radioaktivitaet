@@ -39,6 +39,7 @@ Lernende lösen keine Übung mehr ohne die Seite: Die Übungen aus Issue #2 (Lai
 - Nachtrag des Orchestrators: Übungs-IDs bleiben, auch wenn die Art einer Übung wechselt; ein gespeicherter Stand der alten Art darf die Seite nicht brechen (Test oder Browser-Check mit altem localStorage).
 - Nachtrag des Orchestrators: Jede Falle lehrt die Seite vorher. Fehlt der Gedanke auf der Seite, kommt ein kurzer Block dazu, oder die Falle fliegt raus. Mehrere naive Löser je Generator sind erlaubt; jeder liegt einzeln bei mindestens 70 % falsch.
 - Nachtrag des Orchestrators: Zusatztest je Generator: Keine konstante Antwort und nicht „die größte Zahl“ trifft bei mehr als 30 % der 67 Seeds. Aufgaben mit nur zwei Antworten möglichst vermeiden; bleibt eine, Begründung im Bericht.
+- Nachtrag des Orchestrators: Generierte Auswahl braucht mindestens 4 etwa gleich oft richtige Antworten. Bei 2 oder 3 möglichen Antworten wird die Aufgabe eine Zahl, eine Reihenfolge oder eine Auswahl aus mehreren Teilen. Betrifft hier `ZaehlrohrAufgabe` (`quelle`, `messreihe`: Alpha, Beta, Gamma) und `WuerfelAufgabe` (`vergleich`: A, B, gleich); sie werden in ihren Kapiteln umgebaut.
 - `scope`: bleibt (Entscheidung aus Plan 01, wegen `open-task`); jede geänderte Seite passt ihr `scope` an.
 - Bericht: `.vibe/laientest.md` hat schon Abschnitte „Runde 1“ bis „Runde 3“ der ersten Version. Sie werden unter „Erste Version“ zusammengefasst; der neue Abschnitt heißt „Runde 2“. (guess)
 
