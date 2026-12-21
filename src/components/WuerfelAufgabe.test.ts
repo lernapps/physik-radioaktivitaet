@@ -15,6 +15,8 @@ import {
   wrong,
 } from "./WuerfelAufgabe.ts";
 import type { Art } from "./WuerfelAufgabe.ts";
+import * as Modul from "./WuerfelAufgabe.ts";
+import { pruefeNaiv } from "../../test/aufgaben.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = (art: Art) => ({ art, frage: "Frage?" });
@@ -72,9 +74,13 @@ test("ablesen und fehler: der Aufgabentext nennt keine Werte der Kurve", () => {
   }
 });
 
-test("vergleich: alle drei Antworten kommen vor, und die Kurven haben eigene Startwerte", () => {
+test("vergleich: alle fünf Verhältnisse kommen vor, und die Kurven haben eigene Startwerte", () => {
   const lösungen = new Set(seeds.map((s) => solution(generate(s, props("vergleich")))));
-  expect(lösungen).toEqual(new Set(["A", "B", "gleich"]));
+  expect(lösungen).toEqual(new Set(["drittel", "halb", "gleich", "doppelt", "dreifach"]));
+  for (const s of seeds) {
+    const d = generate(s, props("vergleich")).daten;
+    expect(d["nA"]).not.toBe(d["nB"]);
+  }
 });
 
 test("fehler: alle vier Fälle kommen vor und die Optionen sind etwa gleich lang", () => {
@@ -96,3 +102,5 @@ test("prognose: Lösung aus den Punkten der Kurve, auch die wahre Erwartung gilt
   // der Löser „jedes Mal so viele wie zuletzt“ liegt bei kleinen Würfeln deutlich daneben
   expect(check(t, naiv(t))).toBe(false);
 });
+
+for (const art of ARTEN) pruefeNaiv(art, Modul, props(art));

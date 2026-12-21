@@ -49,9 +49,9 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 
 | Muster | Form | Fest | Variabel |
 |---|---|---|---|
-| Prognose Würfel | `WuerfelAufgabe` art `prognose` | Würfelkurve, Regel „gleicher Anteil“, drei Würfe weiter | Zahl der Würfel, Seiten, Würfe |
+| Prognose Würfel | `WuerfelAufgabe` art `prognose` | Würfelkurve, Regel „gleicher Anteil“, drei Würfe weiter | Zahl der Würfel (80 bis 400), Seiten, Würfe |
 | Halbwertszeit ablesen | `WuerfelAufgabe` art `ablesen` | glatte Kurve, Start nie 100 | Start, Halbwertszeit, Zeiteinheit |
-| Proben vergleichen | `WuerfelAufgabe` art `vergleich` | zwei Kurven, eigener Startwert | Start, Halbwertszeit |
+| Proben vergleichen | `WuerfelAufgabe` art `vergleich` | zwei Kurven mit deutlich verschiedenem Startwert (mindestens doppelt); Antwort: Halbwertszeit von B ist ein Drittel, halb, gleich, doppelt oder dreimal die von A | Verhältnis (wechselt mit der Nummer), Paar der Halbwertszeiten, Startwerte, Zeiteinheit |
 | Ablesung prüfen | `WuerfelAufgabe` art `fehler` | Kreuz auf der Kurve | Lage des Kreuzes |
 | Quelle bestimmen | `ZaehlrohrAufgabe` art `quelle` | Versuch mit Schirm, Abstand, Messbereich | verborgene Strahlungsart, Stärke |
 | Messreihe deuten | `ZaehlrohrAufgabe` art `messreihe` | vier Zeiger: ohne, Papier, Aluminium, Blei | Strahlungsart, Stärke |
@@ -91,6 +91,8 @@ Jede Komponente wird beim ersten Einsatz mit einer kleinen Geschichte eingeführ
 | Komponente | Eingeführt auf | Geschichte | Bedienung | Begriffe und Beschriftung |
 |---|---|---|---|---|
 | `Kernmodell` | `atom-kern/atomaufbau` | Atom so groß wie ein Fußballstadion, Kern eine Erbse am Anstoßpunkt | `aufbau`: Auswahl „Atom“ mit Nuklidnamen; Vorgänge: Knöpfe „Ablauf zeigen“ (danach „Noch einmal ablaufen“), „Zurück zum Anfang“ | Kugel mit + = Proton, offene Kugel = Neutron, kleiner Ring mit − = Elektron; Legende nennt nur, was im Bild ist; Text unter dem Bild zählt die Teilchen |
+| `WuerfelZerfall` | `zerfall/spontanzerfall` | 100 Leute würfeln auf dem Schulhof, wer eine 6 hat, setzt sich | Knöpfe „Werfen“ (ein Wurf, 2 s), „Automatisch weiterwerfen“/„Anhalten“, „Neuer Versuch“; mit `stellbar` Auswahl der Zahl der Würfel (50, 100) und der Seiten (3, 6, 12), nur auf `halbwertszeit` | Raster der Würfel, Zerfallene mit gestricheltem Rahmen und Kreuz, danach leerer Platz; Kurve „übrige Würfel“ über „Würfe“; mit `zeigen` gestrichelte Linie „Hälfte“ und die abgelesene Halbwertszeit |
+| `WuerfelAufgabe` | `zerfall/spontanzerfall` (art `prognose`) | jemand hat nur die Kurve aufgeschrieben, nicht die Seitenzahl | Feld „Deine Antwort (Einheit: …)“ oder Auswahl; „Prüfen“, „Neue Aufgabe“ vom Explainer | Kurven mit Achsen „Würfe“/Zeiteinheit und „übrige Würfel“/„Kerne“, „Probe A“, „Probe B“, Kreuz bei `fehler` |
 | `Zaehlrohr` | `messen/aktivitaet-zaehlrate` | im Keller knackt das Zählrohr auch ohne Quelle | Auswahl „Probe“ (Namen aus `beschriftung` oder „Probe 1“ …), Auswahl „Schirm zwischen Quelle und Zählrohr“, Regler „Abstand Quelle–Zählrohr“, Auswahl „Messbereich (Endausschlag in Impulsen je Sekunde)“ 3, 30, 300; je Seite nur, was sie in `stellbar` nennt | Quelle, Rohr, Lineal in cm, Schirmname am Schirm; Zeigerinstrument „Impulse je Sekunde“; Streifen „vor 10 s“ bis „jetzt“, ein Strich je Impuls; Zählrate, Nullrate, Impuls |
 | `ZaehlrohrAufgabe` | `messen/aktivitaet-zaehlrate` (art `netto`) | nur Fotos der Zeiger, keine notierten Werte | Zeigerinstrumente mit Titel („ohne Quelle“, „mit Quelle im ersten Abstand“, Schirmnamen); Feld „Deine Antwort (Einheit: Impulse je Sekunde)“ oder Auswahl der Strahlungsart; bei `quelle` ein Zaehlrohr mit verborgener Probe | Zählrate, Nullrate, Impulse je Sekunde; Strahlungsarten „nur Alpha“, „nur Beta“, „nur Gamma“, „Beta und Gamma“ |
 | `KernAufgabe` | `atom-kern/atomaufbau` (art `element`) | vier nachgebaute Atome ohne Namensschild | Auswahl „Deine Antwort“ oder Feld „Deine Antwort (Einheit: …)“; „Prüfen“ und „Neue Aufgabe“ vom Explainer | Kästen mit Nuklidnamen, „Massenzahl“, „Protonen“, „Neutronen“, „freie Neutronen“, „dazu 1 Neutron von außen“; Pfeil mit Vorgang („Spaltung“, Zerfallsart) |
