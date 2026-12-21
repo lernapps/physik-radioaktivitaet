@@ -1,0 +1,113 @@
+{
+  "format": 1,
+  "strand": "physik/ionisierende-strahlung",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "atom-kern/recap-kern-huelle/",
+      "title": "Das brauchst du hier",
+      "recap": "physik/kern-huelle-modell"
+    },
+    {
+      "path": "atom-kern/atomaufbau/",
+      "title": "Aufbau des Atoms",
+      "competencies": [
+        "atomaufbau"
+      ]
+    },
+    {
+      "path": "atom-kern/radioaktivitaet/",
+      "title": "Radioaktivität",
+      "competencies": [
+        "radioaktivitaet"
+      ]
+    },
+    {
+      "path": "messen/aktivitaet-zaehlrate/",
+      "title": "Aktivität und Zählrate",
+      "competencies": [
+        "aktivitaet-zaehlrate"
+      ]
+    },
+    {
+      "path": "messen/recap-spektrum/",
+      "title": "Das brauchst du hier",
+      "recap": "physik/elektromagnetisches-spektrum"
+    },
+    {
+      "path": "messen/strahlungsarten/",
+      "title": "Strahlungsarten",
+      "competencies": [
+        "strahlungsarten"
+      ]
+    },
+    {
+      "path": "messen/absorption-ionisierender-strahlung/",
+      "title": "Abschirmung ionisierender Strahlung",
+      "competencies": [
+        "absorption-ionisierender-strahlung"
+      ]
+    },
+    {
+      "path": "zerfall/spontanzerfall/",
+      "title": "Zerfall ist Zufall",
+      "competencies": [
+        "spontanzerfall"
+      ]
+    },
+    {
+      "path": "zerfall/halbwertszeit/",
+      "title": "Halbwertszeit",
+      "competencies": [
+        "halbwertszeit"
+      ]
+    },
+    {
+      "path": "zerfall/halbwertszeit-rechnen/",
+      "title": "Rechnen mit der Halbwertszeit",
+      "competencies": [
+        "halbwertszeit-rechnen"
+      ]
+    },
+    {
+      "path": "strahlenschutz/biologische-wirkung/",
+      "title": "Strahlung und Körper",
+      "competencies": [
+        "biologische-wirkung"
+      ]
+    },
+    {
+      "path": "strahlenschutz/medizinische-nutzung/",
+      "title": "Strahlung in der Medizin",
+      "competencies": [
+        "medizinische-nutzung"
+      ]
+    },
+    {
+      "path": "kernenergie/recap-energie/",
+      "title": "Das brauchst du hier",
+      "recap": "physik/energieumwandlung"
+    },
+    {
+      "path": "kernenergie/kernspaltung/",
+      "title": "Kernspaltung",
+      "competencies": [
+        "kernspaltung"
+      ]
+    },
+    {
+      "path": "kernenergie/kernfusion/",
+      "title": "Kernfusion",
+      "competencies": [
+        "kernfusion"
+      ]
+    },
+    {
+      "path": "kernenergie/lagerung-radioaktiver-abfaelle/",
+      "title": "Lagerung radioaktiver Abfälle",
+      "competencies": [
+        "lagerung-radioaktiver-abfaelle"
+      ]
+    }
+  ]
+}
