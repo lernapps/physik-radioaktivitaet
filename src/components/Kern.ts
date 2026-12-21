@@ -309,7 +309,7 @@ export function szene(vorgang: Vorgang, t: number): Szene {
         t < 0.3
           ? `Ein Neutron fliegt auf einen großen Kern zu. Im Bild hat er ${kern.length} Kugeln, ein echter Uran-235-Kern hat 235.`
           : t < 0.55
-            ? "Der Kern nimmt das Neutron auf und schwingt."
+            ? "Der Kern nimmt das Neutron auf und schwingt (gestrichelter Ring)."
             : t < 1
               ? "Der Kern teilt sich in zwei kleinere Kerne. Dabei werden Neutronen frei und viel Energie."
               : `Nachher: zwei kleinere Kerne und ${freie.length} freie Neutronen. Es sind ${ganz.length} Kugeln wie vorher: ${kern.length} im Kern und das eingefangene Neutron.`,

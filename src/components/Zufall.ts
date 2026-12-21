@@ -30,8 +30,19 @@ export function zahl(wert: number, stellen = 1): string {
 export const nahe = (a: number, b: number, relativ = 0.05, absolut = 0.5): boolean =>
   Math.abs(a - b) <= Math.max(absolut, Math.abs(b) * relativ);
 
-/** Eine Zahl aus einem Text mit Komma oder Punkt, sonst NaN. */
-export const lesen = (text: string): number => Number(text.trim().replace(",", "."));
+/**
+ * Eine Zahl aus einem Text, sonst NaN. Versteht Komma und Punkt, „+6“, das Minuszeichen „−“, Leerzeichen als
+ * Tausendertrennung („1 000“) und ein Wort danach als Einheit („6 Neutronen“, „6 e“).
+ */
+export function lesen(text: string): number {
+  const t = text
+    .trim()
+    .replace(/\u2212/g, "-")
+    .replace(/^([+-]?[\d\s\u00a0\u202f]*[\d][.,]?\d*)\s*[A-Za-zÄÖÜäöüß/ ]*$/u, "$1")
+    .replace(/(\d)[\s\u00a0\u202f]+(?=\d{3}\b)/g, "$1")
+    .replace(",", ".");
+  return t === "" ? Number.NaN : Number(t);
+}
 
 /** Ein Element der Liste, das nicht `nicht` ist, nach der Zufallsfolge. */
 export function andere<T>(next: () => number, liste: readonly T[], nicht: T): T {

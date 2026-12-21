@@ -181,7 +181,7 @@ Muster des Leitfadens bleiben (Abschnitte `einstieg`, `erklaerung`, `ausprobiere
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite kernenergie/kernspaltung: bilanz, kettenreaktion, dauerbetrieb, bauteile, regelstaebe schwerer, je mit naivem Löser (67 Seeds, mehrere Löser je mindestens 70 % falsch) und fehlendem Gedanken als kurzer Block; dazu atom-kern/atomaufbau: Geschichte für Kernmodell und KernAufgabe, Komponentenliste im Leitfaden. Selbst, kein Sub-Agent.
-- [ ] Laientest (fremder Sub-Agent, nur Adresse, Klasse, Brief) und Fachprüfung (zweiter Sub-Agent) auf kernspaltung und atomaufbau; Funde beheben, in .vibe/laientest.md Abschnitt Runde 2 (alte Runden unter Erste Version gebündelt).
+- [x] Laientest (fremder Sub-Agent, nur Adresse, Klasse, Brief) und Fachprüfung (zweiter Sub-Agent) auf kernspaltung und atomaufbau; Funde beheben, in .vibe/laientest.md Abschnitt Runde 2 (alte Runden unter Erste Version gebündelt).
 - [ ] Kapitel atom-kern: Rest der Laientest-Funde (radioaktivitaet), Kernmodell ohne Ungenutztes (Legende, Arten), Begriffe gleich. Selbst.
 - [ ] Kapitel messen: Geschichte für Zaehlrohr und ZaehlrohrAufgabe auf aktivitaet-zaehlrate, Liste im Leitfaden, Ungenutztes entfernen (Messbereiche, Schirme, Quellen je Seite), Laientest Kapitel 2 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.
 - [ ] Kapitel zerfall: Geschichte für WuerfelZerfall und WuerfelAufgabe auf spontanzerfall, Liste im Leitfaden, Ungenutztes entfernen (Würfelarten, Anzeigen), Laientest Kapitel 3 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.

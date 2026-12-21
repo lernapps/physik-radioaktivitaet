@@ -305,7 +305,7 @@ function bilanzAufgabe(seed: number): Task {
     richtig: frage === "masse" ? aB : frage === "frei" ? s.k : s.b.n,
     eingabe: "zahl",
     optionen: [],
-    einheit: frage === "masse" ? "Massenzahl" : "Neutronen",
+    einheit: frage === "masse" ? "" : "Neutronen",
     daten: { frage, pA: s.a.p, nA: s.a.n, pB: s.b.p, nB: s.b.n, k: s.k, aA, aB },
     kaesten,
     pfeil: "Spaltung",
@@ -412,10 +412,14 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         return "Du hast das Neutron von außen nicht mitgezählt. Es steckt nach der Spaltung in einem der Bruchstücke oder fliegt frei weg.";
       if (answer === ohneFreie && d["frage"] !== "frei")
         return "Du hast die freien Neutronen nicht mitgezählt. Auch sie gehören zu den Teilchen nach der Spaltung.";
+      if (d["frage"] === "neutronen" && answer === 92 - Number(d["pA"]))
+        return "Das ist die Zahl der Protonen des zweiten Kerns. Gefragt sind seine Neutronen: Die Massenzahl zählt Protonen und Neutronen zusammen.";
       if (d["frage"] === "neutronen")
         return "Bestimme zuerst die Protonen des zweiten Kerns: Die Protonen bleiben erhalten. Die Massenzahl zählt Protonen und Neutronen zusammen.";
-      if (d["frage"] === "frei")
+      if (d["frage"] === "frei" && answer === 1)
         return "Ein Neutron hinein heißt nicht ein Neutron heraus. Vergleiche die Massenzahlen vorher, mit dem Neutron von außen, und nachher.";
+      if (d["frage"] === "frei")
+        return "Vergleiche die Summe der Massenzahlen vorher, mit dem Neutron von außen, und nachher. Was fehlt, sind die freien Neutronen.";
       return "Die Massenzahl zählt alle Protonen und Neutronen. Vorher und nachher ist ihre Summe gleich, wenn du alle Teilchen mitzählst.";
     }
   }

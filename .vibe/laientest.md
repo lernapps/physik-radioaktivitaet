@@ -111,3 +111,36 @@ Wortzahl, Optionen (nie erste, nie längste), 360-px-Prüfung (23 Komponentenbl�
 ## Runde 2
 
 Auftrag: Issue #2 (Übungen aus dem Laientest der ersten Version schwerer), Komponenten mit Geschichte einführen, gleich nutzen, nichts Ungenutztes. Prüfer: frische Sub-Agenten ohne Kontext (Laientest: nur Adresse, Klassenstufe, Brief aus `lernapps-learner-check`; Fachprüfung: zweiter Sub-Agent). Je Kapitel nach der ersten überarbeiteten Seite.
+
+### Musterseiten: `kernenergie/kernspaltung` und `atom-kern/atomaufbau`
+
+Laientest je Seite (Klasse 9, erst die Übungen ohne die Seite, dann die Seite bei 360 und 1280 px), Fachprüfung beider Seiten mit Quellen. Während des Laientests zur Kernspaltung lief schon die Korrektur nach der Fachprüfung; der Prüfer hat den neuen Stand getestet.
+
+| Fund | Behoben |
+|---|---|
+| Fach: Neutronenbilanz falsch, Regelstäbe nahmen über eine Neutron je Spaltung auf; Uran-238 fängt die meisten ein | Seite und `kettenreaktion`: 2,4 Neutronen je Spaltung, Verluste durch andere Kerne (vor allem Uran-238) und Austritt, Regelstäbe nur der kleine Rest |
+| Fach: Merke „wächst sie, gerät sie außer Kontrolle“ zu pauschal | „Wächst sie, steigt die Leistung. Dann müssen die Regelstäbe gegensteuern …“ |
+| Fach: Rückmeldung „Temperatur des Urans entscheidet nicht“ falsch | „Heißes Uran spaltet sich nicht leichter, eher gibt es dann etwas weniger Spaltungen.“ |
+| Fach: „in unseren Kraftwerken“ veraltet | „In den meisten Kernkraftwerken, auch in den früheren deutschen“; Einschränkung auf wassermoderierte Reaktoren |
+| Fach: zwei seltene Spaltungen (Pr-148/As-86, Ce-146/Se-88) | ersetzt durch Xe-139/Sr-94 und I-137/Y-96 |
+| Fach: „Helium-2“ (2 Protonen, 0 Neutronen) und Be-8 in `gleiches-element` | Fallen je Familie fest aus echten Kernen |
+| Fach und Laie: `dauerbetrieb` trivial, Faktoren in den Optionen, „Reaktor C“ in zwei Optionen | Optionen paaren B und C je zweimal mit „tiefer hinein“ und „heraus“; die Seite lehrt, was Regelstäbe tiefer und herausgezogen tun; Tabelle gedreht (passt bei 360 px) |
+| Laie: `gleiches-element` über die Elektronen der Hülle lösbar | Aufgabe zeigt nur die Kerne, größer gezeichnet; Bildschirmleser bekommen die Zahl der Kugeln je Sorte |
+| Laie: `ein-neutron-mehr` durch Ausschluss lösbar | ersetzt (ID bleibt) durch Fehler finden: Mias Angaben zu Cobalt-60, Optionen mit Fehlvorstellungen „Zahl im Namen“, „Kernteilchen = Elektronen“, „Massenzahl plus Protonen“ |
+| Laie: „Symbol: C“, „(C-14)“ und „Nuklid“ auf der Seite nie gebraucht | entfernt (Nuklid wird auf der Seite zur Halbwertszeit eingeführt, wo die Tabelle es braucht) |
+| Laie: „zähle“, obwohl der Text unter dem Bild die Zahlen nennt; „zähle die freien Neutronen“, obwohl die Bildunterschrift sie nennt | Auftrag: vergleichen, was gleich bleibt und was sich ändert; beobachten, wie viele Kerne es danach gibt |
+| Laie: „10 000-mal weiter“ unklar, Umbruch in der Zahl | „etwa 10 000-mal so groß wie der Kern“ mit geschütztem Leerzeichen; „Kohlenstoff‑14“ mit geschütztem Bindestrich |
+| Laie: Generation, Dauerbetrieb, „läuft aus“, Regelstäbe tiefer und heraus, Energieformen im Kraftwerk, warum Uran-238 nicht erklärt | je ein Satz in „Spaltung, Kettenreaktion und Kraftwerk“ |
+| Laie: gestrichelter Ring im Spaltungsbild unerklärt | Bildtext „schwingt (gestrichelter Ring)“ |
+| Laie: „86 Neutronen“ wurde nicht als Zahl gelesen; „Einheit: Massenzahl“ | Zahlenfelder der Komponenten lesen „+6“, „−2“, „6 e“, „137 Neutronen“, „1 000“; bei der Massenzahl keine Einheit |
+| Laie: Rückmeldungen in `bilanz` passten nicht zur Antwort (Protonen statt Neutronen, „ein Neutron hinein“ bei jeder Zahl) | eigene Rückmeldung für die Protonenzahl und für „1“; sonst der Gedanke der Seite |
+| Laie: Auswahl in `bauteile` bei 360 px abgeschnitten | kurze rechte Seiten („zu viele Neutronen“, „Drehung ohne Strom“ …) |
+
+Bewusst gelassen:
+
+| Aufgabe | Grund |
+|---|---|
+| `bilanz` | Der Prüfer löste alle drei Fragen mit „Teilchen bleiben erhalten“ und N = A − Z. Genau das ist der Gedanke der Seite (Kapitel 1 und Kernspaltung). Die naiven Löser ohne die Seite (Neutron von außen vergessen, freie Neutronen vergessen, „235 minus Bruchstück“, Hälfte der Massenzahl) liegen auf 100 % falsch. |
+| `kettenreaktion` | Nur lösbar, weil der Prüfer „Dauerbetrieb“ richtig erraten hat; „alle übrigen“ (der häufigste Fehler) fängt die Rückmeldung. |
+| `bauteile` | Turbine und Generator folgen aus der Energieumwandlung, der Voraussetzung der Seite; Regelstäbe und Moderator brauchen die Seite (Moderator riet der Prüfer 50:50). |
+| `regelstaebe` | Ohne die Seite falsch beantwortet („schnelle Neutronen treffen härter“). |
