@@ -318,3 +318,9 @@ export const about = {
     "Richtig ist, was die Rechnung aus Zaehlen.ts ergibt: welche Schirme die Strahlungsart aufhalten, die Zählrate ohne Nullrate, die Abnahme mit dem Quadrat des Abstands.",
   mistakes: ARTEN.map((a) => ABOUT[a].mistake),
 };
+
+/** Die Meldung, wenn die Antwort fehlt oder keine Zahl ist. */
+export const unanswered = (props: Props, _lang: string): string =>
+  (["netto", "abstand"] as string[]).includes(props.art)
+    ? "Tippe eine Zahl mit Ziffern ein, zum Beispiel 12 oder 2,5."
+    : "Wähle eine der Antworten aus.";

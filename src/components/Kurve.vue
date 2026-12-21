@@ -74,6 +74,18 @@ const zeit = (v: number) => String(Math.round(v * 10) / 10).replace(".", ",");
       <g v-if="kurve.gezaehlt">
         <circle v-for="p in kurve.punkte" :key="p.x" class="punkt" :cx="px(p.x)" :cy="py(p.y)" r="3.4" />
       </g>
+      <g v-if="kurve.alleWerte">
+        <text
+          v-for="p in kurve.punkte.slice(1, -1)"
+          :key="'w' + p.x"
+          class="skala"
+          :x="px(p.x) + 4"
+          :y="py(p.y) - 7"
+          text-anchor="start"
+        >
+          {{ wert(p.y) }}
+        </text>
+      </g>
       <text
         v-if="kurve.letzterWert && letzter"
         class="skala fett"

@@ -95,7 +95,7 @@ test("prognose: Lösung aus den Punkten der Kurve, auch die wahre Erwartung gilt
   const t = generate(4, props("prognose"));
   const d = t.daten;
   const aus = Number(d["rest"]) * (Number(d["rest"]) / Number(d["n0"])) ** (3 / Number(d["k"]));
-  expect(t.richtig).toBeCloseTo(aus, 9);
+  expect(t.richtig).toBe(Math.round(aus));
   const s = Number(d["seiten"]);
   expect(d["wahr"]).toBeCloseTo(Number(d["rest"]) * ((s - 1) / s) ** 3, 9);
   expect(check(t, Number(d["wahr"]))).toBe(true);

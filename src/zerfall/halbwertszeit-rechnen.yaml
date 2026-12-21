@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist. Du weißt schon: Nach jeder Halbwertszeit halbiert sich der Rest.
 
-          Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
+          Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq, also 800 Zerfällen je Sekunde (Becquerel). Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
       - type: table
         caption: Eine Probe Iod-131, Halbwertszeit 8 Tage
         header: ["Zeit", "Halbierungen", "Aktivität"]
@@ -39,7 +39,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
+              Eine Probe Strontium-90 hat die Aktivität 2000 Bq. Die Halbwertszeit ist 29 Jahre. Nach 87 Jahren sind es $n = 87 : 29 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
       - type: text
         text: |
           Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn zehnmal durch 2 teilen heißt durch 1024 teilen. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
@@ -48,7 +48,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal dieselbe Zahl ab. Das Zählrohr zeigt auch bei abgeklungener Quelle noch die Nullrate.
+              Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal dieselbe Zahl ab. Das Zählrohr zeigt die Zählrate der Quelle und die Nullrate zusammen. Nur der Teil der Quelle wird halbiert, die Nullrate bleibt: Aus 8 Impulsen je Sekunde der Quelle und 0,4 Nullrate werden nach einer Halbwertszeit 4 und 0,4, das Rohr zeigt 4,4.
   - type: section
     id: uebung
     title: Übung
@@ -72,7 +72,7 @@ blocks:
             message: Du hast jedes Mal die Hälfte des Anfangswerts abgezogen. Halbiert wird immer der Rest, der gerade noch da ist.
         hint: Wie oft passt die Halbwertszeit in die Zeit? So oft halbierst du.
         steps:
-          - "Die Halbwertszeit passt {{r.n}}-mal in {{r.t}}, es sind {{r.n}} Halbierungen."
+          - "In {{r.t}} vergeht die Halbwertszeit {{r.n}}-mal: Es sind {{r.n}} Halbierungen."
           - "{{A}} Bq, {{r.n}}-mal durch 2 geteilt, ergeben {{answer}} Bq."
       - type: generated
         id: zaehlrate-mit-nullrate
@@ -87,7 +87,7 @@ blocks:
           compare: { number: { format: decimal, decimals: 1, tolerance: 0.05, unit: "Impulse je Sekunde" } }
         mistakes:
           - value: "Z / pow(2, r.n)"
-            message: Du hast die Nullrate vergessen. Das Zählrohr zählt auch ohne Quelle, und diese Impulse kommen dazu.
+            message: Du hast nur an die Quelle gedacht. Überlege, was das Zählrohr ohne Quelle zeigt und ob das mit der Zeit weniger wird.
           - value: "round((Z + nr) / pow(2, r.n), 2)"
             message: Du hast die Nullrate mit halbiert. Die Nullrate hängt nicht an der Probe und bleibt gleich.
         hint: Halbiere nur den Teil, der von der Probe kommt. Was kommt zum Schluss dazu?

@@ -487,3 +487,9 @@ export const about = {
     "Richtig ist, was die Regeln aus Kern.ts ergeben: Alpha nimmt zwei Protonen und zwei Neutronen mit, Beta macht ein Neutron zum Proton, Gamma ändert die Zahlen nicht; das Element hängt an der Protonenzahl; bei der Spaltung bleiben beide Sorten erhalten.",
   mistakes: ARTEN.map((a) => ABOUT[a].mistake),
 };
+
+/** Die Meldung, wenn die Antwort fehlt oder keine Zahl ist. */
+export const unanswered = (props: Props, _lang: string): string =>
+  (["bilanz"] as string[]).includes(props.art)
+    ? "Tippe eine Zahl mit Ziffern ein, zum Beispiel 12 oder 2,5."
+    : "Wähle eine der Antworten aus.";

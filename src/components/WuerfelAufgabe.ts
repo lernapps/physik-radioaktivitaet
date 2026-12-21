@@ -30,11 +30,18 @@ export interface Task {
 const EINHEITEN = ["Tage", "Stunden", "Minuten", "Jahre"] as const;
 
 /** Eine Kurve mit passenden Achsen. */
+/** Ein Schritt der senkrechten Achse, der im Startwert aufgeht: Der Startwert steht dann beschriftet an der Achse. */
+function schrittMitStart(n0: number): number {
+  return (
+    [10, 20, 25, 40, 50, 60, 80, 100].find((t) => n0 % t === 0 && n0 / t >= 3 && n0 / t <= 6) ?? schrittFuer(n0, 5)
+  );
+}
+
 function kurve(teil: Partial<Kurve> & Pick<Kurve, "name" | "punkte" | "xMax" | "yMax">): Kurve {
   return {
     gezaehlt: false,
     xSchritt: teil.xMax > 12 ? 2 : 1,
-    ySchritt: schrittFuer(teil.yMax, 5),
+    ySchritt: schrittMitStart(teil.yMax),
     xEinheit: "Zeit",
     yEinheit: "Anzahl",
     letzterWert: false,
@@ -70,14 +77,23 @@ function prognose(seed: number): Task {
         xEinheit: "Würfe",
         yEinheit: "übrige Würfel",
         letzterWert: true,
+        alleWerte: true,
       }),
     ],
     // die Lösung folgt den Punkten der Kurve (gleichbleibender Anteil, aus Start und Stand nach k Würfen); die wahre Erwartung gilt auch
-    richtig: rest * (rest / n0) ** (VORAUS / k),
+    richtig: Math.round(rest * (rest / n0) ** (VORAUS / k)),
     eingabe: "zahl",
     optionen: [],
     einheit: "Würfel",
-    daten: { n0, seiten, k, rest, davor, wahr: rest * bleibt(seiten) ** VORAUS },
+    daten: {
+      n0,
+      seiten,
+      k,
+      rest,
+      davor,
+      wahr: rest * bleibt(seiten) ** VORAUS,
+      letzter: rest * (rest / davor) ** VORAUS,
+    },
   };
 }
 
@@ -263,7 +279,11 @@ export function check(task: Task, answer: Answer): boolean {
   if (typeof answer !== "number" || !Number.isFinite(answer)) return false;
   if (task.art === "ablesen") return Math.abs(answer - task.richtig) <= 0.35;
   if (task.art === "prognose")
-    return nahe(answer, task.richtig, 0.12, 2) || nahe(answer, Number(task.daten["wahr"]), 0.12, 2);
+    // der Anteil aus allen Würfen, der wahre Anteil und der Anteil des letzten Wurfs zählen
+    return (
+      ["wahr", "letzter"].some((k) => nahe(answer, Number(task.daten[k]), 0.12, 2)) ||
+      nahe(answer, task.richtig, 0.12, 2)
+    );
   return nahe(answer, task.richtig, 0.12, 2);
 }
 
@@ -414,3 +434,9 @@ export const about = {
     "Richtig ist, was die Rechnung aus Zerfall.ts ergibt: der Anteil der übrigen Würfel, die Zeit bis zur Hälfte des Startwerts, der Vergleich der Zeiten bis zur Hälfte, die Lage des Kreuzes.",
   mistakes: ARTEN.map((a) => ABOUT[a].mistake),
 };
+
+/** Die Meldung, wenn die Antwort fehlt oder keine Zahl ist. */
+export const unanswered = (props: Props, _lang: string): string =>
+  (["prognose", "ablesen"] as string[]).includes(props.art)
+    ? "Tippe eine Zahl mit Ziffern ein, zum Beispiel 12 oder 2,5."
+    : "Wähle eine der Antworten aus.";
