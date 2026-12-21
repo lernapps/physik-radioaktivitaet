@@ -57,7 +57,7 @@ blocks:
         header: ["Art", "Was den Kern verlässt", "Der Kern danach"]
         rows:
           - ["Alpha", "2 Protonen und 2 Neutronen als ein Paket", "2 Protonen und 2 Neutronen weniger"]
-          - ["Beta", "ein Elektron", "ein Neutron weniger, ein Proton mehr"]
+          - ["Beta (Beta-minus)", "ein Elektron", "ein Neutron weniger, ein Proton mehr"]
           - ["Gamma", "Strahlung ohne Masse und ohne Ladung", "dieselben Teilchen, weniger Energie"]
       - type: text
         text: |
@@ -67,7 +67,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ein Proton mehr und ein Elektron, das wegfliegt. Wie sich das Neutron umwandelt, zeigt es nicht. Das Elektron steckte vorher nicht im Kern, es entsteht erst bei der Umwandlung.
+              Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ein Proton mehr und ein Elektron, das wegfliegt. Wie sich das Neutron umwandelt, zeigt es nicht. Das Elektron steckte vorher nicht im Kern, es entsteht erst bei der Umwandlung, zusammen mit einem kaum nachweisbaren Teilchen (Antineutrino), das das Modell ebenfalls weglässt.
   - type: section
     id: uebung
     title: Übung

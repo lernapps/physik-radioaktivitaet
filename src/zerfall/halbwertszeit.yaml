@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du erklären, was die Halbwertszeit ist, und sie aus einem Zerfallsdiagramm ablesen. Du weißt schon: Wann ein Kern zerfällt, ist Zufall. Und die Zählrate sinkt, wenn weniger Kerne da sind.
 
-          Hundert Würfel stehen wieder für hundert Kerne. Zerfallen ist, wer die höchste Zahl würfelt. Die gestrichelte Linie in der Kurve zeigt die Hälfte der Würfel. Wirf, bis die Kurve unter ihr liegt. Nach wie vielen Würfen war es so weit? Stelle dann auf 50 Würfel um und wirf noch einmal. Probiere zuletzt die Würfel mit 3 und mit 12 Seiten.
+          Hundert Würfel stehen wieder für hundert Kerne, als Modell des Zufalls und nicht als Messung. Zerfallen ist, wer die höchste Zahl würfelt. Die gestrichelte Linie in der Kurve zeigt die Hälfte der Würfel. Wirf, bis die Kurve unter ihr liegt. Nach wie vielen Würfen war es so weit? Stelle dann auf 50 Würfel um und wirf noch einmal. Probiere zuletzt die Würfel mit 3 und mit 12 Seiten.
       - type: vue-component
         id: haelfte-finden
         component: WuerfelZerfall
@@ -61,7 +61,7 @@ blocks:
         text: |
           Bei gleich vielen Kernen gilt: Je kürzer die Halbwertszeit, desto mehr Kerne zerfallen je Sekunde. Der Stoff strahlt stark, aber nur kurz.
 
-          Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Das „m“ bei Technetium-99m heißt: Der Kern hat zu viel Energie und gibt sie als Gammastrahlung ab. Quellen der Werte: BBC Bitesize, US-Gesundheitsministerium (REMM), Triton College; sie weichen um etwa ein halbes Prozent ab.
+          Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Das „m“ bei Technetium-99m heißt metastabil: Der Kern hat zu viel Energie und gibt sie als Gammastrahlung ab. Werte gerundet nach Nuklidtabellen und BfS; Quellen weichen um etwa ein halbes Prozent ab.
       - type: note
         title: Merke
         blocks:

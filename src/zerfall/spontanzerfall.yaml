@@ -13,7 +13,7 @@ blocks:
         text: |
           Nach dieser Seite kannst du erklären, warum man den Zerfall eines einzelnen Kerns nicht vorhersagen kann, den Zerfall vieler Kerne aber schon. Du weißt schon: In einer radioaktiven Probe wandeln sich instabile Kerne um und senden dabei Strahlung aus.
 
-          Hundert Würfel stehen für hundert gleiche Kerne. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
+          Hundert Würfel stehen für hundert gleiche Kerne. Die Würfel sind ein Modell des Zufalls, keine Messung. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
       - type: vue-component
         id: wuerfeln
         component: WuerfelZerfall

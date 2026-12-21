@@ -36,7 +36,7 @@ blocks:
 
           Die **Aktivität** einer Probe ist etwas anderes: die Zahl ihrer Kernzerfälle je Sekunde, gemessen in Becquerel (Bq). 1 Bq heißt ein Zerfall je Sekunde. Eine Probe sendet Strahlung in alle Richtungen. Das Rohr trifft nur einen Teil davon, darum ist die Zählrate kleiner als die Aktivität. Im größeren Abstand trifft es noch weniger: Im doppelten Abstand ist es ein Viertel, im dreifachen ein Neuntel.
 
-          Auch ohne Quelle zählt das Rohr, etwa 0,3 bis 0,5 Impulse je Sekunde. Das ist die **Nullrate**, sie kommt aus der Umgebung und aus der Höhenstrahlung. Sie steckt in jeder Messung mit Quelle.
+          Auch ohne Quelle zählt das Rohr, etwa 0,3 bis 0,5 Impulse je Sekunde. Das ist die **Nullrate**, sie kommt aus der Umgebung und aus der Höhenstrahlung. Sie steckt in jeder Messung mit Quelle. Der Versuch ist vereinfacht: Alpha-Teilchen kommen in Luft nur 4 cm weit, und näher als 2 cm geht das Rohr nicht heran.
       - type: formula
         formula: 'Z_{\text{netto}} = Z_{\text{mit}} - Z_0'
       - type: text

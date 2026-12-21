@@ -27,3 +27,64 @@ Rohbericht: Laientest 1 (10 Seiten). Funde und was daraus wurde:
 | Zeiger „ohne Quelle“ zeigte zeitweise etwa 1,0 bei Nullrate 0,4 | Der Zeiger mittelt über 5 s statt 3 s |
 | Meldung am Anschlag „Der Bereich ist zu klein“ löste `messbereich` | Die Meldung sagt nur noch „Der Zeiger steht am Anschlag.“ |
 | Kurve endet bei 0, der Text sagt „bricht nie ab“ | Text sagt: Bei wenigen Würfeln ist irgendwann keiner mehr übrig, bei sehr vielen Kernen bleibt ein Rest sehr lange |
+
+## Runde 2: Kapitel 4 und 5 und Nachprüfung (6 Lernseiten und 1 Recap, 34 Übungen, 17 ohne Seite lösbar, 4 teils)
+
+Optionen: Die richtige Option steht in den 13 Einfachauswahlen dieser Seiten nie an erster Stelle und ist nirgends die längste (gleich lang in 3). Das Muster aus Runde 1 ist verschwunden.
+
+| Fund | Behoben |
+|---|---|
+| `untersuchung-in-tagen` (mSv in µSv umrechnen und teilen, Tagesdosis stand in der Aufgabe) | Die Tagesdosis steht nur noch in der Tabelle der Seite (6 µSv, Abschnitt „Nutzen und Risiko abwägen“); die Aufgabe verlangt, sie dort nachzuschlagen |
+| `auswertung-fehler` (Inas Tabelle) war rechnerisch lösbar, die richtige Option nannte die Regel | Inas Werte folgen jetzt der falschen Regel (18 und 12 statt 9 und 4); wer das Quadratgesetz nicht kennt, hält sie für richtig |
+| `kreuzfeuer-strahlen`: 60 : 10 | 60 : 8, abrunden führt zu einer falschen Zahl (7), Rückmeldung nennt die Regel |
+| `energiekette` (Ordnung aus Logik) | ersetzt durch Zuordnung `bauteile` (Regelstäbe, Moderator, Turbine, Generator), die ersten beiden Wörter sind neu |
+| `spaltung-oder-fusion`: richtige Optionen die kürzesten | Texte angeglichen |
+| `fusion-bilanz` hatte nur 3 verschiedene Aufgaben | 6 Aufgaben (Neutronen oder Teilchen des Heliumkerns, drei Reaktionen); Satzanfang groß |
+| Rückmeldungen mit der Lösung (`regelstaebe`, `lenas-fehler`, `strahlt-danach`, `warum-heiss`) | auf Fehler und Weg gekürzt |
+| Tabelle „weiter oben“ steht im Übungsreiter nicht da | Aufgaben nennen den Abschnitt; `nach-1000-jahren` legt die Tabelle als `material` in die Frage |
+| `dosen-ordnen` benutzt Werte, die nicht in der Tabelle der Seite standen | Tabelle der Seite hat alle zehn Werte |
+| `mias-fehler` rechnet mit 1,4 Impulsen je Sekunde, die Seite nennt 0,3 bis 0,5; beide Mia-Aufgaben nannten 3,8 | Zahlen angepasst (4 Impulse in 10 s, netto 4,8) |
+| `abklingzeit`: „2.150“ wurde nicht gelesen | Aufgabe sagt: Zahl ohne Punkte und Leerzeichen schreiben |
+| Zahlen brechen mitten in der Zahl um („1 / 000“) | geschützte schmale Leerzeichen in allen Seiten |
+| „1 Elektronen“, „Zeit (Würfen)“, „Antwort in Jahre“ | umformuliert, Achse „Zeit (Würfe)“ |
+| Hochzahlen in Fließtext und Formeln unter 11 px | bei den Seiten zu Abstand und Halbwertszeit ersetzt (r mal r, „durch 2 teilen“); die Formel N = N₀ / 2ⁿ bleibt, ihre Hochzahl setzt die Laufzeit des Explainers |
+| Seite nimmt die Lösung vorweg (Merke und Option bei `dauerbetrieb`) | Merke umformuliert |
+| `drei-wuerfe`: Antwort „ganze Zahl“, Lösung hat Nachkommastellen | Aufgabe sagt „ganze Zahl“, die Prüfung nimmt eine Spanne von 12 % oder 2 Würfeln |
+
+## Bewusst gelassen (je mit Grund)
+
+Die Prüfer sind Sprachmodelle mit Fachwissen. Sie lösen vieles durch Überlegen, was Lernende der Klasse 9 so nicht tun. Diese Aufgaben bleiben, weil die Seite das Vorgehen lehrt und die Alternative nur ein schlechterer Text wäre:
+
+| Aufgabe | Grund |
+|---|---|
+| `strahlung-art` (Zuordnung Bestrahlung, Kontamination, Aufnahme) | Die Seite lehrt diese drei Wörter. Wer sie aus den Nachrichten kennt, hat sie gelernt. |
+| `kettenreaktion` (k hoch g minus 1) | Die Seite lehrt das Vervielfachen je Generation. Der Fehlschluss „je Generation dasselbe dazu“ ist der Fehler, den die Rückmeldung fängt, 100 % der naiven Löser liegen falsch. |
+| `bilanz` (Spaltung) | Die Seite lehrt die Erhaltung der Teilchen. Die Rechnung selbst ist Subtraktion; das einfallende Neutron muss man mitzählen (der Kasten sagt es in einer Zeile). |
+| `fusion-bilanz`, `abklingzeit`, `rest-nach-zeit`, `zaehlrate-mit-nullrate` | Baustein ist das Rechnen mit der Halbwertszeit. Die Aufgaben prüfen, ob man die Zahl der Halbierungen aus der Zeit bestimmt und die Nullrate nicht mit halbiert. Reines Halbieren kann man, wenn man das Wort „Halbwertszeit“ versteht. |
+| `warum-heiss`, `fusion-strom` | Fusion ist ein Vergleich und eine Anwendung der Voraussetzung (Ladungen stoßen sich ab); das ist der Zweck der Wiederholung davor. |
+| `netto-ablesen`, `mias-messung`, `messbereich` | Baustein ist Ablesen und Deuten von Zählraten; der Baustein selbst ist die Fähigkeit (Zeiger lesen, Nullrate abziehen, Bereich wählen). `abstand-vorhersagen` und die Quellenaufgaben sind ohne die Seite nicht lösbar. |
+| `alpha-innen-aussen`, `nuklid-waehlen`, `strahlt-danach` | Fehlvorstellungen als Optionen; die Prüfer rieten und trafen nur mit Begründung aus Wortlaut oder Ausschluss. |
+| `kalium-anteil`, `radon-anteil` | Tatsachen der Seite. Ohne sie ist nur zu raten; mit Wortlaut-Suche löst man sie nach dem Lesen. |
+
+Nicht geprüft: der KI-Tutor, die Bedienung nur mit der Tastatur, Übungen jenseits der Nummern 1 bis 5 (außer durch die 67-Seeds-Tests der naiven Löser).
+
+## Fachprüfung (ein weiterer Sub-Agent, Quelltext und Rechenkerne, mit Quellen)
+
+Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze des Kugelmodells beim Betazerfall; alle 20 echten Zerfälle und 8 echten Spaltungen in `Kern.ts` (Massenzahl, Protonenzahl, Tochterkern); Teilchenzählung in allen Abläufen; Halbwertszeiten; Abklingrechnungen; Dosiswerte gegen die BfS-Seiten; Kalium-40; Endlager-Zahlen (BASE, BGE); 12 g CO₂ je kWh (Median, IPCC AR5).
+
+| Befund | Behoben |
+|---|---|
+| Radon „etwa 40 Prozent“, BfS: 1,1 von 2,1 mSv, also etwa die Hälfte | an drei Stellen geändert |
+| Text „3 mm Aluminium: nur noch die Nullrate“, Modell ließ 3 % durch | Modell: Aluminium hält Beta ganz auf (vereinfacht, genannt) |
+| „ab etwa 500 mSv sofort“, BfS-Seiten nennen 500 bis 1000 und Stunden bis Tage | „ab einigen hundert mSv (je nach Quelle 500 bis 1000), innerhalb von Stunden bis Tagen“ |
+| Sonne „einige Millionen Grad“ | „etwa 15 Millionen Grad“; Hinweis, dass die Sonne einen anderen Weg als im Bild nimmt |
+| Fusion: Brennstoff „Wasserstoff“, Tritium radioaktiv und aus Lithium | Deuterium und Tritium genannt, Tritium schwach radioaktiv, aus Lithium hergestellt |
+| „Würfel sind ein Modell“ steht erst nach der Komponente | steht im Einstieg vor den Würfeln (beide Seiten) |
+| Betazerfall: Antineutrino, Beta-minus | in „Merke“ und Tabelle ergänzt |
+| Tc-99m: „m“ nicht erklärt; Quellen BBC Bitesize | „metastabil“, Quelle jetzt „Nuklidtabellen und BfS“ |
+| Zählrohr: Vereinfachungen nur im Feld `scope` | sichtbarer Satz auf der Seite (Alpha bis 4 cm, nicht näher als 2 cm) |
+| Röntgen-Urteil: Fall macht Röntgen fast zwingend, nur ein Musterurteil | neuer Fall (Nackenschmerzen, 0,2 mSv, Ultraschall morgen), Musterlösung mit zwei Urteilen |
+| Kernenergie: nur ein Kriterium mit Zahl | CO₂: Median, Spanne und Vergleich Kohle |
+| Endlager: „nichts sicher vorhersagen“ stärker als die Rechtslage; Stand fehlt | „nur mit großer Unsicherheit“; „Stand Oktober 2026“ |
+
+Offen gelassen (Vereinfachung, im Bericht genannt): Brachytherapie (Quelle im Körper) und Iod-131 in der Therapie stehen nicht auf der Seite, die Seite beschreibt nur Bildgebung und Bestrahlung von außen; die effektive Halbwertszeit von Tc-99m (Ausscheidung) ist nicht erwähnt; schwach- und mittelradioaktive Abfälle kommen nicht vor (die Seite sagt „hochradioaktive“).

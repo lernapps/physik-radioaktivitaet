@@ -32,7 +32,7 @@ export const BASIS: Record<Strahlung, number> = { alpha: 60, beta: 80, gamma: 25
 /** Der Anteil, der durch den Schirm kommt, je Strahlungsart. Gerundete, vereinfachte Werte. */
 const DURCH: Record<"alpha" | "beta" | "gamma", Record<Schirm, number>> = {
   alpha: { ohne: 1, papier: 0, alu: 0, blei1: 0, blei2: 0 },
-  beta: { ohne: 1, papier: 0.9, alu: 0.03, blei1: 0.01, blei2: 0 },
+  beta: { ohne: 1, papier: 0.9, alu: 0, blei1: 0, blei2: 0 },
   gamma: { ohne: 1, papier: 1, alu: 0.97, blei1: 0.35, blei2: 0.12 },
 };
 /** Bei Beta und Gamma gemeinsam kommen vier Fünftel der Impulse von Beta, ein Fünftel von Gamma. */

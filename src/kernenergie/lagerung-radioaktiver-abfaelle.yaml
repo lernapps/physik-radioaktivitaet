@@ -31,7 +31,7 @@ blocks:
         text: |
           Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
 
-          In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
+          Nach dem Stand von Oktober 2026 geht es in Deutschland um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
       - type: note
         title: Offene Fragen
         blocks:
@@ -44,7 +44,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kriterien und musst sie gewichten. Mögliche Kriterien sind: der Ausstoß von Kohlendioxid über die ganze Kette (etwa 12 Gramm je Kilowattstunde laut Weltklimarat, 2014), das Risiko schwerer Unfälle wie Tschernobyl 1986 und Fukushima 2011, der Abfall und seine Lagerung, die Kosten, die Versorgungssicherheit und die Frage, wer die Lasten trägt. Zwei Menschen können mit denselben Fakten zu verschiedenen Urteilen kommen, weil sie die Kriterien verschieden gewichten.
+          Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kriterien und musst sie gewichten. Mögliche Kriterien sind: der Ausstoß von Kohlendioxid über die ganze Kette (Kernenergie im Median etwa 12 Gramm je Kilowattstunde, Spanne 4 bis 110, Kohle etwa 820; Weltklimarat 2014), das Risiko schwerer Unfälle wie Tschernobyl 1986 und Fukushima 2011, der Abfall und seine Lagerung, die Kosten, die Versorgungssicherheit und die Frage, wer die Lasten trägt. Zwei Menschen können mit denselben Fakten zu verschiedenen Urteilen kommen, weil sie die Kriterien verschieden gewichten.
   - type: section
     id: uebung
     title: Übung
@@ -105,7 +105,7 @@ blocks:
             info: Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
           - text: Plutonium-239
             correct: true
-            info: Seine Halbwertszeit ist 24 000 Jahre. In 1 000 Jahren ist erst ein kleiner Teil zerfallen.
+            info: Seine Halbwertszeit ist 24 000 Jahre. Bis dahin ist wenig zerfallen.
           - text: Strontium-90
             correct: false
             info: Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
@@ -119,10 +119,10 @@ blocks:
         options:
           - text: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.
             correct: true
-            info: So lange lässt sich nichts sicher vorhersagen.
+            info: So lange lässt sich nur mit großer Unsicherheit vorhersagen.
           - text: Ob Cäsium-137 überhaupt radioaktive Strahlung aussendet.
             correct: false
-            info: Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
+            info: Das ist sicher. Cäsium-137 strahlt.
           - text: Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt.
             correct: false
             info: Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.
