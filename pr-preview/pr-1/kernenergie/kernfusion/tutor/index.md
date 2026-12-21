@@ -45,7 +45,7 @@ Die Kernfusion beschreiben und mit der Kernspaltung vergleichen.
 
 ### Kerne verschmelzen
 
-Nach dieser Seite kannst du die Kernfusion beschreiben und mit der Kernspaltung vergleichen. Du kennst die Spaltung und weißt: Gleiche Ladungen stoßen sich ab.
+Nach dieser Seite kannst du die Kernfusion beschreiben und mit der Kernspaltung vergleichen. Du kennst die Spaltung.
 
 Starte den Ablauf. Zwei kleine Kerne kommen zusammen. Beobachte, was nach dem Verschmelzen übrig bleibt.
 
@@ -78,22 +78,25 @@ Bei beiden werden Protonen und Neutronen nicht vernichtet, sondern anders vertei
 
 ### Aufgabe fusion-bilanz
 
-- Aufgabe: „{r.links} verschmelzen. Es entstehen ein Heliumkern mit 2 Protonen und {r.frei}. Wie viele Neutronen hat der Heliumkern?“
+- Aufgabe: „{r.links} verschmelzen. Es entstehen ein Heliumkern mit 2 Protonen und {r.frei}. {r.frage}“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Zähle zuerst alle Neutronen vor der Fusion. Wie viele davon fliegen als freie Teilchen weg?“
 - Lösungsweg:
-  - Vorher stecken {r.summe} Neutronen in den beiden Kernen.
-  - Die freien Neutronen fliegen weg. Im Heliumkern bleiben {answer} Neutronen.
+  - Zähle erst alles vor der Fusion. Die freien Teilchen gehören nicht zum Heliumkern.
+  - Im Heliumkern bleiben {answer}.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast alle Neutronen der beiden Ausgangskerne dem Heliumkern zugerechnet. Die freien Neutronen fliegen weg und gehören nicht mehr dazu.“
+  - F1: „Du hast alle Teilchen der beiden Ausgangskerne dem Heliumkern zugerechnet. Die freien Teilchen fliegen weg und gehören nicht mehr dazu.“
 - Link zu Nummer n: `../?fusion-bilanz=n&via=tutor#fusion-bilanz`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | r.links | r.frei | r.summe | Lösung | F1
-1 | zwei Kerne Deuterium (je 1 Proton, 1 Neutron) | ein freies Neutron | 2 | 1 | 2
-2 | zwei Kerne Tritium (je 1 Proton, 2 Neutronen) | zwei freie Neutronen | 4 | 2 | 4
-3 | Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) | ein freies Neutron | 3 | 2 | 3
+Nr. | r.links | r.frei | r.frage | Lösung | F1
+1 | Zwei Kerne Deuterium (je 1 Proton, 1 Neutron) | ein freies Neutron | Wie viele Neutronen hat der Heliumkern? | 1 | 2
+2 | Zwei Kerne Tritium (je 1 Proton, 2 Neutronen) | zwei freie Neutronen | Wie viele Neutronen hat der Heliumkern? | 2 | 4
+3 | Zwei Kerne Deuterium (je 1 Proton, 1 Neutron) | ein freies Neutron | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 3 | 4
+4 | Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) | ein freies Neutron | Wie viele Neutronen hat der Heliumkern? | 2 | 3
+5 | Zwei Kerne Tritium (je 1 Proton, 2 Neutronen) | zwei freie Neutronen | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 4 | 6
+6 | Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) | ein freies Neutron | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 4 | 5
 ```
 
 ### Aufgabe warum-heiss
@@ -101,7 +104,7 @@ Nr. | r.links | r.frei | r.summe | Lösung | F1
 - Aufgabe: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Neutronen schmelzen erst bei sehr hoher Temperatur. – Neutronen schmelzen nicht. Es geht um die Abstoßung der positiven Kerne.
+  - ✗ Die Neutronen schmelzen erst bei sehr hoher Temperatur. – Neutronen schmelzen nicht, das ist nicht der Grund.
   - ✗ Helium kann nur bei sehr hoher Temperatur entstehen. – Helium ist stabil, aber der Weg dahin braucht erst die Annäherung der Kerne.
   - ✓ Die positiven Kerne stoßen sich ab und müssen sich schnell genug nähern. – Nur bei sehr hoher Geschwindigkeit, also Temperatur, überwinden die Kerne ihre Abstoßung.
   - ✗ Die Hüllen der Atome müssen erst verdampfen, damit Strahlung entweichen kann. – Es geht um die Kerne, nicht um die Hülle. Die Hüllen sind bei diesen Temperaturen längst abgetrennt.
@@ -114,11 +117,11 @@ Nr. | r.links | r.frei | r.summe | Lösung | F1
 - Aufgabe: Welche Aussagen gelten für die Kernfusion, nicht für die Kernspaltung? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen. – Das ist die Spaltung.
-  - ✗ Es entstehen radioaktive Spaltprodukte mit langen Halbwertszeiten. – Spaltprodukte gehören zur Spaltung.
-  - ✓ Leichte Kerne verschmelzen. – Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
-  - ✓ Es gibt keine Kettenreaktion. – Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
-- Lösung: Leichte Kerne verschmelzen.; Es gibt keine Kettenreaktion.
+  - ✗ Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen und teilt sich. – Das ist die Spaltung.
+  - ✗ Es entstehen radioaktive Spaltprodukte, die lange strahlen. – Spaltprodukte gehören zur Spaltung.
+  - ✓ Zwei leichte Kerne verschmelzen zu einem schwereren Kern. – Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.
+  - ✓ Es gibt keine Kettenreaktion, die sich selbst verstärkt. – Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.
+- Lösung: Zwei leichte Kerne verschmelzen zu einem schwereren Kern.; Es gibt keine Kettenreaktion, die sich selbst verstärkt.
 - Erklärung: Fusion verschmilzt leichte Kerne und hat keine Kettenreaktion. Spaltung teilt schwere Kerne.
 - Link: [../?via=tutor#spaltung-oder-fusion](../?via=tutor#spaltung-oder-fusion)
 

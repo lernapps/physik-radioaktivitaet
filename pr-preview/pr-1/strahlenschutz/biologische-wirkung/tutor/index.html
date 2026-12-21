@@ -59,18 +59,24 @@
 <p>Dosen, gerundet, nach dem Bundesamt für Strahlenschutz (BfS, Stand 2023 bis 2026). Je nach Person, Gerät und Ort liegen sie höher oder niedriger.:</p>
 <ul>
 <li>Beispiel | Dosis (etwa)</li>
+<li>Gepäckkontrolle am Flughafen | höchstens 0,2 µSv</li>
 <li>Zahnröntgenaufnahme | 10 µSv</li>
+<li>Natürliche Strahlung, ein Tag | 6 µSv</li>
 <li>Flug Frankfurt–New York und zurück | 120 µSv (60 bis 150 µSv)</li>
+<li>Röntgenaufnahme der Halswirbelsäule | 0,2 mSv</li>
+<li>Mammografie, beide Brüste | 0,4 mSv</li>
+<li>Röntgenaufnahme des Brustkorbs | 0,04 mSv</li>
 <li>Natürliche Strahlung in Deutschland, ein Jahr | 2,1 mSv (je nach Wohnort 1 bis 10 mSv)</li>
 <li>CT des Bauchraums | 10 mSv</li>
+<li>Grenzwert für Beschäftigte, ein Jahr | 20 mSv</li>
 </ul>
 <p>Eine hohe Dosis in kurzer Zeit schädigt Gewebe sofort, ab etwa 500 mSv. Bei kleinen Dosen gibt es keine sofortigen Schäden. Das Risiko für Spätfolgen ist klein, aber nicht null. Darum gilt: so wenig Strahlung wie vernünftig möglich.</p>
 <h4>Drei Regeln gegen die Dosis</h4>
 <p>Du senkst die Dosis einer Quelle mit <strong>Abstand</strong>, <strong>Abschirmung</strong> und <strong>kurzer Zeit</strong>. Die <strong>Dosisleistung</strong> $P$ ist die Dosis je Stunde, zum Beispiel in µSv/h. Die Dosis ist Dosisleistung mal Zeit $t$:</p>
 <p>$D = P \cdot t$</p>
 <p>Eine kleine Quelle sendet nach allen Seiten. Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands $r$ wächst. $P_1$ ist die Dosisleistung in 1 m Abstand. Ohne Abschirmung gilt:</p>
-<p>$P(r) = \frac{P_1}{r^2}$</p>
-<p>Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Beispiel mit $P_1 = 40$ µSv/h: In 2 m sind es $\frac{40}{2^2} = 10$ µSv/h, in 4 m nur 2,5 µSv/h.</p>
+<p>$P(r) = \frac{P_1}{r \cdot r}$</p>
+<p>Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Beispiel mit $P_1 = 40$ µSv/h: In 2 m sind es $\frac{40}{2 \cdot 2} = 10$ µSv/h, in 4 m nur 2,5 µSv/h.</p>
 <h4>Von außen und von innen</h4>
 <p><strong>Bestrahlung</strong>: Die Quelle bleibt draußen, die Strahlung trifft dich von außen. <strong>Kontamination</strong>: Radioaktive Stoffe liegen auf Haut oder Kleidung. Du wäschst sie ab. <strong>Aufnahme in den Körper</strong>: Du atmest oder isst die Stoffe, oder sie dringen durch eine Wunde ein. Dann hilft kein Abstand mehr.</p>
 <p>Ein Blatt Papier stoppt Alphastrahlung, von außen ist sie harmlos. Im Körper gibt sie ihre ganze Energie auf kleinem Raum an wenig Gewebe ab. Dort schädigt sie viele Zellen besonders stark.</p>
@@ -287,17 +293,17 @@
 </code></pre>
 <h3>Aufgabe auswertung-fehler</h3>
 <ul>
-<li>Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen und zweifelt an ihrem Gerät. Was ist falsch an ihrem Zweifel?</li>
+<li>Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen. Sie sagt: „Die Werte sind in Ordnung, denn die Dosisleistung sinkt gleichmäßig mit dem Abstand.“ Was stimmt?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Bei dreifachem Abstand müssten es 12 µSv/h sein, die Messung ist also zu niedrig. – Das wäre die Regel „je Meter gleich viel weniger“. Die Strahlung verteilt sich aber auf eine Kugelfläche.</li>
-<li>✓ Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. – 36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel.</li>
-<li>✗ Die Messwerte stimmen nur für Alphastrahlung, denn sie nimmt mit dem Abstand schneller ab. – Die Regel gilt für jede kleine Quelle, die nach allen Seiten strahlt.</li>
-<li>✗ Ina hat die Zeit vergessen, denn ohne Zeit lässt sich keine Dosisleistung messen. – Die Zeit steckt schon in der Dosisleistung. Erst die Dosis braucht die Aufenthaltsdauer.</li>
+<li>✗ Die Werte sind in Ordnung, denn bei doppeltem Abstand ist die Hälfte zu erwarten. – Die Hälfte gälte, wenn die Dosisleistung gleichmäßig mit dem Abstand sänke. Das tut sie nicht.</li>
+<li>✓ Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam. – Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands wächst.</li>
+<li>✗ Die Werte sind in Ordnung, nur muss die Einheit µSv statt µSv/h heißen. – Eine Dosisleistung hat die Einheit je Stunde. Der Fehler liegt woanders.</li>
+<li>✗ Bei doppeltem Abstand ist nur ein Drittel zu erwarten, Inas Werte sinken zu langsam. – Ein Drittel wäre der Wert bei dreifachem Abstand, wenn sie gleichmäßig sänke. Sie sinkt schneller.</li>
 </ul>
 </li>
-<li>Lösung: Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel.</li>
-<li>Erklärung: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Das Gerät misst richtig, Inas Erwartung war falsch.</li>
+<li>Lösung: Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam.</li>
+<li>Erklärung: Die Dosisleistung sinkt mit dem Quadrat des Abstands. Inas Werte folgen einer anderen Regel.</li>
 <li>Link: <a href="../?via=tutor#auswertung-fehler">../?via=tutor#auswertung-fehler</a></li>
 </ul>
 </main>

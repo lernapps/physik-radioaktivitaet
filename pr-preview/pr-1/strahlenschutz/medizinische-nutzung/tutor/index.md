@@ -100,7 +100,7 @@ Beispiel: Eine Röntgenaufnahme des Brustkorbs hat etwa 0,04 mSv, das sind 40 µ
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Beide, denn die Strahlung bleibt nach jeder Untersuchung im Körper zurück. – Röntgenstrahlung gibt es nur, solange die Röhre läuft.
-  - ✗ Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen. – Technetium-99m braucht etwa 6 Stunden, um auf die Hälfte zu sinken.
+  - ✗ Keiner, denn nach so langer Zeit ist jede Strahlung längst abgeklungen. – Der Stoff zerfällt nach und nach. Von der Halbwertszeit hängt ab, wie viel noch da ist.
   - ✗ Nur Anna, denn Röntgenstrahlen wirken im Körper noch lange nach der Aufnahme nach. – Nach dem Ausschalten der Röhre bleibt nichts im Körper zurück.
   - ✓ Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn. – 10 bis 16 Uhr sind eine Halbwertszeit, also ist noch halb so viel Stoff da.
 - Lösung: Nur Ben, denn sein Stoff strahlt weiter, etwa halb so stark wie zu Beginn.
@@ -122,12 +122,12 @@ Beispiel: Eine Röntgenaufnahme des Brustkorbs hat etwa 0,04 mSv, das sind 40 µ
 
 ### Aufgabe untersuchung-in-tagen
 
-- Aufgabe: „Bei der Untersuchung „{u.name}“ erhält ein Erwachsener etwa {u.anzeige}. Am Wohnort beträgt die natürliche Strahlung etwa {d} µSv pro Tag. Wie vielen Tagen natürlicher Strahlung entspricht die Dosis? Runde auf ganze Tage.“
+- Aufgabe: „Bei der Untersuchung „{u.name}“ erhält ein Erwachsener etwa {u.anzeige}. Wie vielen Tagen natürlicher Strahlung entspricht die Dosis? Rechne mit dem Tagesmittel aus der Tabelle im Abschnitt „Nutzen und Risiko abwägen“ und runde auf ganze Tage.“
 - Antwortformat: eine Zahl eintippen (Tage)
 - Tipp der App: „Rechne die Dosis in µSv um.“
 - Lösungsweg:
   - {u.anzeige} sind {u.mikro} µSv.
-  - {u.mikro} µSv geteilt durch {d} µSv pro Tag sind {answer} Tage.
+  - {u.mikro} µSv geteilt durch 6 µSv pro Tag sind {answer} Tage.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast mSv durch µSv geteilt. 1 mSv sind 1000 µSv.“
   - F2: „Du hast malgenommen. Frage, wie oft die Tagesdosis in die Dosis passt.“
@@ -135,90 +135,37 @@ Beispiel: Eine Röntgenaufnahme des Brustkorbs hat etwa 0,04 mSv, das sind 40 µ
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | u.name | u.anzeige | d | u.mikro | Lösung | F1 | F2
-1 | Zahnröntgenaufnahme | 0,01 mSv | 3 | 10 | 3 Tage | 0 | 30
-2 | Mammografie | 0,4 mSv | 4 | 400 | 100 Tage | 0 | 1600
-3 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 4 | 10 | 3 Tage | 0 | 40
-4 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 4 | 40 | 10 Tage | 0 | 160
-5 | Skelettszintigrafie | 2,8 mSv | 6 | 2800 | 467 Tage | 0 | 16 800
-6 | Zahnröntgenaufnahme | 0,01 mSv | 8 | 10 | 1 Tage | 0 | 80
-7 | Nierenszintigrafie | 0,4 mSv | 4 | 400 | 100 Tage | 0 | 1600
-8 | Nierenszintigrafie | 0,4 mSv | 10 | 400 | 40 Tage | 0 | 4000
-9 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 8 | 40 | 5 Tage | 0 | 320
-10 | Schilddrüsenszintigrafie | 0,7 mSv | 3 | 700 | 233 Tage | 0 | 2100
-11 | Skelettszintigrafie | 2,8 mSv | 8 | 2800 | 350 Tage | 0 | 22 400
-12 | CT des Kopfes | 2 mSv | 10 | 2000 | 200 Tage | 0 | 20 000
-13 | CT des Kopfes | 2 mSv | 6 | 2000 | 333 Tage | 0 | 12 000
-14 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 10 | 10 | 1 Tage | 0 | 100
-15 | Röntgenaufnahme der Halswirbelsäule | 0,2 mSv | 4 | 200 | 50 Tage | 0 | 800
-16 | Röntgenaufnahme der Halswirbelsäule | 0,2 mSv | 3 | 200 | 67 Tage | 0 | 600
-17 | Nierenszintigrafie | 0,4 mSv | 6 | 400 | 67 Tage | 0 | 2400
-18 | Röntgenaufnahme des Beckens | 0,3 mSv | 10 | 300 | 30 Tage | 0 | 3000
-19 | Röntgenaufnahme des Schädels | 0,02 mSv | 4 | 20 | 5 Tage | 0 | 80
-20 | Nierenszintigrafie | 0,4 mSv | 8 | 400 | 50 Tage | 0 | 3200
-21 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 8 | 600 | 75 Tage | 0 | 4800
-22 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 8 | 400 | 50 Tage | 0 | 3200
-23 | Röntgenaufnahme der Halswirbelsäule | 0,2 mSv | 6 | 200 | 33 Tage | 0 | 1200
-24 | Zahnröntgenaufnahme | 0,01 mSv | 6 | 10 | 2 Tage | 0 | 60
-25 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 6 | 10 | 2 Tage | 0 | 60
-26 | Skelettszintigrafie | 2,8 mSv | 3 | 2800 | 933 Tage | 1 | 8400
-27 | Röntgenaufnahme der Brustwirbelsäule | 0,3 mSv | 8 | 300 | 38 Tage | 0 | 2400
-28 | CT des Kopfes | 2 mSv | 3 | 2000 | 667 Tage | 1 | 6000
-29 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 10 | 40 | 4 Tage | 0 | 400
-30 | Röntgenaufnahme der Brustwirbelsäule | 0,3 mSv | 6 | 300 | 50 Tage | 0 | 1800
-31 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 3 | 400 | 133 Tage | 0 | 1200
-32 | Röntgenaufnahme des Beckens | 0,3 mSv | 6 | 300 | 50 Tage | 0 | 1800
-33 | Röntgenaufnahme der Brustwirbelsäule | 0,3 mSv | 10 | 300 | 30 Tage | 0 | 3000
-34 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 8 | 10 | 1 Tage | 0 | 80
-35 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 10 | 400 | 40 Tage | 0 | 4000
-36 | Skelettszintigrafie | 2,8 mSv | 4 | 2800 | 700 Tage | 1 | 11 200
-37 | Zahnröntgenaufnahme | 0,01 mSv | 10 | 10 | 1 Tage | 0 | 100
-38 | Mammografie | 0,4 mSv | 6 | 400 | 67 Tage | 0 | 2400
-39 | Skelettszintigrafie | 2,8 mSv | 10 | 2800 | 280 Tage | 0 | 28 000
-40 | Röntgenaufnahme des Beckens | 0,3 mSv | 4 | 300 | 75 Tage | 0 | 1200
-41 | Zahnröntgenaufnahme | 0,01 mSv | 4 | 10 | 3 Tage | 0 | 40
-42 | Schilddrüsenszintigrafie | 0,7 mSv | 10 | 700 | 70 Tage | 0 | 7000
-43 | Röntgenaufnahme des Schädels | 0,02 mSv | 10 | 20 | 2 Tage | 0 | 200
-44 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 6 | 40 | 7 Tage | 0 | 240
-45 | Mammografie | 0,4 mSv | 10 | 400 | 40 Tage | 0 | 4000
-46 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 3 | 600 | 200 Tage | 0 | 1800
-47 | Schilddrüsenszintigrafie | 0,7 mSv | 8 | 700 | 88 Tage | 0 | 5600
-48 | Mammografie | 0,4 mSv | 3 | 400 | 133 Tage | 0 | 1200
-49 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 6 | 400 | 67 Tage | 0 | 2400
-50 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 4 | 600 | 150 Tage | 0 | 2400
-51 | Röntgenaufnahme des Schädels | 0,02 mSv | 6 | 20 | 3 Tage | 0 | 120
-52 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 4 | 400 | 100 Tage | 0 | 1600
-53 | Röntgenaufnahme des Schädels | 0,02 mSv | 3 | 20 | 7 Tage | 0 | 60
-54 | Röntgenaufnahme des Beckens | 0,3 mSv | 8 | 300 | 38 Tage | 0 | 2400
-55 | Röntgenaufnahme des Beckens | 0,3 mSv | 3 | 300 | 100 Tage | 0 | 900
-56 | Röntgenaufnahme der Halswirbelsäule | 0,2 mSv | 10 | 200 | 20 Tage | 0 | 2000
-57 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 6 | 600 | 100 Tage | 0 | 3600
-58 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 10 | 600 | 60 Tage | 0 | 6000
-59 | Mammografie | 0,4 mSv | 8 | 400 | 50 Tage | 0 | 3200
-60 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 3 | 40 | 13 Tage | 0 | 120
-61 | Röntgenaufnahme des Schädels | 0,02 mSv | 8 | 20 | 3 Tage | 0 | 160
-62 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 3 | 10 | 3 Tage | 0 | 30
-63 | Röntgenaufnahme der Brustwirbelsäule | 0,3 mSv | 3 | 300 | 100 Tage | 0 | 900
-64 | Schilddrüsenszintigrafie | 0,7 mSv | 6 | 700 | 117 Tage | 0 | 4200
-65 | Nierenszintigrafie | 0,4 mSv | 3 | 400 | 133 Tage | 0 | 1200
-66 | CT des Kopfes | 2 mSv | 4 | 2000 | 500 Tage | 1 | 8000
-67 | CT des Kopfes | 2 mSv | 8 | 2000 | 250 Tage | 0 | 16 000
+Nr. | u.name | u.anzeige | u.mikro | Lösung | F1 | F2
+1 | Zahnröntgenaufnahme | 0,01 mSv | 10 | 2 Tage | 0 | 60
+2 | Mammografie | 0,4 mSv | 400 | 67 Tage | 0 | 2400
+3 | Röntgenaufnahme der Gliedmaßen | 0,01 mSv | 10 | 2 Tage | 0 | 60
+4 | Röntgenaufnahme des Brustkorbs | 0,04 mSv | 40 | 7 Tage | 0 | 240
+5 | Skelettszintigrafie | 2,8 mSv | 2800 | 467 Tage | 0 | 16 800
+6 | Nierenszintigrafie | 0,4 mSv | 400 | 67 Tage | 0 | 2400
+7 | Schilddrüsenszintigrafie | 0,7 mSv | 700 | 117 Tage | 0 | 4200
+8 | CT des Kopfes | 2 mSv | 2000 | 333 Tage | 0 | 12 000
+9 | Röntgenaufnahme der Halswirbelsäule | 0,2 mSv | 200 | 33 Tage | 0 | 1200
+10 | Röntgenaufnahme des Beckens | 0,3 mSv | 300 | 50 Tage | 0 | 1800
+11 | Röntgenaufnahme des Schädels | 0,02 mSv | 20 | 3 Tage | 0 | 120
+12 | Röntgenaufnahme der Lendenwirbelsäule | 0,6 mSv | 600 | 100 Tage | 0 | 3600
+13 | Röntgenaufnahme des Bauchraums | 0,4 mSv | 400 | 67 Tage | 0 | 2400
+14 | Röntgenaufnahme der Brustwirbelsäule | 0,3 mSv | 300 | 50 Tage | 0 | 1800
 ```
 
 ### Aufgabe kreuzfeuer-strahlen
 
-- Aufgabe: Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten, das Gewebe auf dem Weg eines Strahls höchstens 10. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?
+- Aufgabe: Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?
 - Antwortformat: eine Zahl eintippen (Strahlen)
-- Lösung: 6 Strahlen
-- Erklärung: Mit 6 Strahlen trägt jeder 10 Einheiten. Im Tumor sind es 60, auf dem Weg nur 10.
+- Lösung: 8 Strahlen
+- Erklärung: Mit 8 Strahlen trägt jeder höchstens 8 Einheiten bei. Im Tumor sind es mindestens 60, auf dem Weg nur 8.
 - Typische Fehler und was die App sagt:
-  - 50: Du hast 10 von 60 abgezogen. Im Tumor addieren sich die Anteile.
-  - 5: Bei 5 Strahlen bekäme das Gewebe auf dem Weg 12 Einheiten, mehr als erlaubt.
+  - 7: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht, runde nicht ab.
+  - 52: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
 - Link: [../?via=tutor#kreuzfeuer-strahlen](../?via=tutor#kreuzfeuer-strahlen)
 
 ### Aufgabe roentgen-urteil
 
-- Aufgabe: Ein Junge (12 Jahre) ist beim Basketball auf die Hand gefallen. Das Handgelenk ist geschwollen. Die Hausärztin schlägt eine Röntgenaufnahme vor, Dosis etwa 0,01 mSv. Ultraschall oder Kernspintomografie wären erst in einigen Tagen möglich. Beurteile, ob er geröntgt werden soll. Nutze mindestens drei der vier Kriterien.
+- Aufgabe: Ein Junge (12 Jahre) ist beim Basketball auf die Hand gefallen. Das Handgelenk ist geschwollen. Die Hausärztin schlägt eine Röntgenaufnahme vor, Dosis etwa 0,01 mSv. Ultraschall oder Kernspintomografie wären erst in einigen Tagen möglich. Beurteile, ob er geröntgt werden soll. Nutze mindestens drei der vier Kriterien aus dem Abschnitt „Nutzen und Risiko abwägen“.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Nutzen ist genannt, zum Beispiel ob ein Bruch vorliegt und wie behandelt wird. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)

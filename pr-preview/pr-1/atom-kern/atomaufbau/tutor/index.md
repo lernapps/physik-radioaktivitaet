@@ -164,7 +164,7 @@ Nr. | angaben | Lösung | F3
 
 ### Aufgabe neutronenzahl
 
-- Aufgabe: „Ein Atom {e.name}-{e.a} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite.“
+- Aufgabe: „Ein Atom {e.name}-{e.a} hat einen Kern. Wie viele Neutronen sind im Kern? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Die Massenzahl ist die Zahl aller Teilchen im Kern. Welche davon sind keine Neutronen?“
 - Lösungsweg:
@@ -214,12 +214,12 @@ Nr. | e.name | e.a | e.z | Lösung | F1 | F2 | F3
 
 ### Aufgabe elektronenzahl
 
-- Aufgabe: „Ein neutrales Atom {e.name}-{e.a} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle weiter oben auf dieser Seite.“
+- Aufgabe: „Ein neutrales Atom {e.name}-{e.a} hat eine Hülle. Wie viele Elektronen sind in der Hülle? Die Protonenzahl steht in der Tabelle im Abschnitt „Was im Atom steckt“.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Ein neutrales Atom hat nach außen keine Ladung. Was muss dann für die Zahl der Elektronen gelten?“
 - Lösungsweg:
   - Die Protonenzahl steht in der Tabelle: {e.z}.
-  - Neutral heißt gleich viele Elektronen wie Protonen: {answer} Elektronen.
+  - Neutral heißt: gleich viele Elektronen wie Protonen. Das ergibt {answer}.
 - Typische Fehler und was die App sagt:
   - F1: „Das ist die Massenzahl, also Protonen und Neutronen zusammen. Die Elektronen sind keine Teilchen des Kerns.“
   - F2: „Das ist die Zahl der Neutronen. Neutronen haben keine Ladung und gleichen nichts aus.“

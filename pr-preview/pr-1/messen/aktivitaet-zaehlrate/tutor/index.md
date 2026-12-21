@@ -172,13 +172,13 @@ Nr. | angaben | Lösung | F4
 
 ### Aufgabe mias-fehler
 
-- Aufgabe: Mia misst mit dem Zählrohr 14 Impulse in 10 s ohne Quelle und 52 Impulse in 10 s mit Quelle. Sie schreibt: Die Aktivität der Quelle ist 5,2 Bq. Welche Fehler hat Mia gemacht? Wähle alle richtigen.
+- Aufgabe: Mia misst mit dem Zählrohr 4 Impulse in 10 s ohne Quelle und 52 Impulse in 10 s mit Quelle. Sie schreibt: Die Aktivität der Quelle ist 5,2 Bq. Welche Fehler hat Mia gemacht? Wähle alle richtigen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie hat die Impulse durch die Zeit geteilt. – Das ist richtig. Eine Rate ist eine Zahl je Sekunde.
-  - ✓ Sie hat die Nullrate nicht abgezogen. – In den 52 Impulsen stecken die 14 Impulse der Umgebung. Sie gehören nicht zur Quelle.
+  - ✓ Sie hat die Nullrate nicht abgezogen. – In den 52 Impulsen stecken die 4 Impulse der Umgebung. Sie gehören nicht zur Quelle.
   - ✗ Sie hat zu wenige Impulse gezählt, die Messung ist darum wertlos. – Eine Messung von 10 s ist kurz, aber brauchbar. Der Fehler liegt in der Deutung.
   - ✓ Sie hat Zählrate und Aktivität gleichgesetzt. – Das Rohr zählt nur einen Teil der Zerfälle. Die Aktivität ist größer als die Zählrate.
 - Lösung: Sie hat die Nullrate nicht abgezogen.; Sie hat Zählrate und Aktivität gleichgesetzt.
-- Erklärung: Die Nettozählrate ist 3,8 Impulse je Sekunde. Die Aktivität ist größer als diese Zählrate.
+- Erklärung: Die Nettozählrate ist 4,8 Impulse je Sekunde. Die Aktivität ist größer als diese Zählrate.
 - Link: [../?via=tutor#mias-fehler](../?via=tutor#mias-fehler)

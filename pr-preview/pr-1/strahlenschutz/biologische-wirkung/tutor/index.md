@@ -57,10 +57,16 @@ Ionisierende Strahlung hat so viel Energie, dass sie Elektronen aus Atomen und M
 
 Dosen, gerundet, nach dem Bundesamt für Strahlenschutz (BfS, Stand 2023 bis 2026). Je nach Person, Gerät und Ort liegen sie höher oder niedriger.:
 - Beispiel | Dosis (etwa)
+- Gepäckkontrolle am Flughafen | höchstens 0,2 µSv
 - Zahnröntgenaufnahme | 10 µSv
+- Natürliche Strahlung, ein Tag | 6 µSv
 - Flug Frankfurt–New York und zurück | 120 µSv (60 bis 150 µSv)
+- Röntgenaufnahme der Halswirbelsäule | 0,2 mSv
+- Mammografie, beide Brüste | 0,4 mSv
+- Röntgenaufnahme des Brustkorbs | 0,04 mSv
 - Natürliche Strahlung in Deutschland, ein Jahr | 2,1 mSv (je nach Wohnort 1 bis 10 mSv)
 - CT des Bauchraums | 10 mSv
+- Grenzwert für Beschäftigte, ein Jahr | 20 mSv
 
 Eine hohe Dosis in kurzer Zeit schädigt Gewebe sofort, ab etwa 500 mSv. Bei kleinen Dosen gibt es keine sofortigen Schäden. Das Risiko für Spätfolgen ist klein, aber nicht null. Darum gilt: so wenig Strahlung wie vernünftig möglich.
 
@@ -72,9 +78,9 @@ $D = P \cdot t$
 
 Eine kleine Quelle sendet nach allen Seiten. Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands $r$ wächst. $P_1$ ist die Dosisleistung in 1 m Abstand. Ohne Abschirmung gilt:
 
-$P(r) = \frac{P_1}{r^2}$
+$P(r) = \frac{P_1}{r \cdot r}$
 
-Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Beispiel mit $P_1 = 40$ µSv/h: In 2 m sind es $\frac{40}{2^2} = 10$ µSv/h, in 4 m nur 2,5 µSv/h.
+Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Beispiel mit $P_1 = 40$ µSv/h: In 2 m sind es $\frac{40}{2 \cdot 2} = 10$ µSv/h, in 4 m nur 2,5 µSv/h.
 
 #### Von außen und von innen
 
@@ -288,13 +294,13 @@ Nr. | Lösung | F1 | F2
 
 ### Aufgabe auswertung-fehler
 
-- Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen und zweifelt an ihrem Gerät. Was ist falsch an ihrem Zweifel?
+- Aufgabe: Ina misst an einer kleinen Gamma-Quelle die Dosisleistung in drei Abständen. Sie sagt: „Die Werte sind in Ordnung, denn die Dosisleistung sinkt gleichmäßig mit dem Abstand.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei dreifachem Abstand müssten es 12 µSv/h sein, die Messung ist also zu niedrig. – Das wäre die Regel „je Meter gleich viel weniger“. Die Strahlung verteilt sich aber auf eine Kugelfläche.
-  - ✓ Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. – 36 geteilt durch 4 sind 9, 36 geteilt durch 9 sind 4. Die Messung passt zur Regel.
-  - ✗ Die Messwerte stimmen nur für Alphastrahlung, denn sie nimmt mit dem Abstand schneller ab. – Die Regel gilt für jede kleine Quelle, die nach allen Seiten strahlt.
-  - ✗ Ina hat die Zeit vergessen, denn ohne Zeit lässt sich keine Dosisleistung messen. – Die Zeit steckt schon in der Dosisleistung. Erst die Dosis braucht die Aufenthaltsdauer.
-- Lösung: Die Werte stimmen: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel.
-- Erklärung: Doppelter Abstand gibt ein Viertel, dreifacher ein Neuntel. Das Gerät misst richtig, Inas Erwartung war falsch.
+  - ✗ Die Werte sind in Ordnung, denn bei doppeltem Abstand ist die Hälfte zu erwarten. – Die Hälfte gälte, wenn die Dosisleistung gleichmäßig mit dem Abstand sänke. Das tut sie nicht.
+  - ✓ Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam. – Die Strahlung verteilt sich auf eine Kugelfläche, die mit dem Quadrat des Abstands wächst.
+  - ✗ Die Werte sind in Ordnung, nur muss die Einheit µSv statt µSv/h heißen. – Eine Dosisleistung hat die Einheit je Stunde. Der Fehler liegt woanders.
+  - ✗ Bei doppeltem Abstand ist nur ein Drittel zu erwarten, Inas Werte sinken zu langsam. – Ein Drittel wäre der Wert bei dreifachem Abstand, wenn sie gleichmäßig sänke. Sie sinkt schneller.
+- Lösung: Bei doppeltem Abstand ist nur ein Viertel zu erwarten, Inas Werte sinken zu langsam.
+- Erklärung: Die Dosisleistung sinkt mit dem Quadrat des Abstands. Inas Werte folgen einer anderen Regel.
 - Link: [../?via=tutor#auswertung-fehler](../?via=tutor#auswertung-fehler)

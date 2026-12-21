@@ -102,73 +102,73 @@ Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt
 
 ```
 Nr. | angaben | Lösung | F1
-1 | 120 Würfel, nach 4 Würfen sind 32 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,5 Würfel | 0 Würfel
-2 | 200 Würfel, nach 4 Würfen sind 71 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,95 Würfel | 23 Würfel
-3 | 150 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,27 Würfel | 19 Würfel
-4 | 240 Würfel, nach 3 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,81 Würfel | 0 Würfel
-5 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,63 Würfel | 0 Würfel
-6 | 200 Würfel, nach 3 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,52 Würfel | 0 Würfel
-7 | 150 Würfel, nach 3 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,81 Würfel | 0 Würfel
-8 | 200 Würfel, nach 4 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 23,2 Würfel | 16 Würfel
-9 | 200 Würfel, nach 4 Würfen sind 57 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,05 Würfel | 0 Würfel
-10 | 120 Würfel, nach 5 Würfen sind 37 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,94 Würfel | 0 Würfel
-11 | 150 Würfel, nach 5 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 1 Würfel
-12 | 150 Würfel, nach 3 Würfen sind 60 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
-13 | 100 Würfel, nach 4 Würfen sind 36 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,19 Würfel | –
-14 | 240 Würfel, nach 5 Würfen sind 74 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 37,89 Würfel | 32 Würfel
-15 | 200 Würfel, nach 4 Würfen sind 63 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,58 Würfel | 0 Würfel
-16 | 240 Würfel, nach 3 Würfen sind 75 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,22 Würfel | 0 Würfel
-17 | 100 Würfel, nach 3 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 2 Würfel
-18 | 200 Würfel, nach 5 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 28,16 Würfel | 13 Würfel
-19 | 100 Würfel, nach 4 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | 0 Würfel
-20 | 240 Würfel, nach 4 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 8 Würfel
-21 | 240 Würfel, nach 4 Würfen sind 89 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 45,57 Würfel | 11 Würfel
-22 | 150 Würfel, nach 5 Würfen sind 44 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 22,53 Würfel | 8 Würfel
-23 | 240 Würfel, nach 3 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,37 Würfel | 0 Würfel
-24 | 100 Würfel, nach 3 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 9,19 Würfel | 0 Würfel
-25 | 150 Würfel, nach 4 Würfen sind 47 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,83 Würfel | 0 Würfel
-26 | 240 Würfel, nach 3 Würfen sind 64 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 18,96 Würfel | 0 Würfel
-27 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 5 Würfel
-28 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,41 Würfel | 0 Würfel
-29 | 200 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
-30 | 240 Würfel, nach 3 Würfen sind 98 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 41,34 Würfel | 17 Würfel
-31 | 240 Würfel, nach 3 Würfen sind 54 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16 Würfel | 0 Würfel
-32 | 100 Würfel, nach 3 Würfen sind 27 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 8 Würfel | 0 Würfel
-33 | 100 Würfel, nach 3 Würfen sind 40 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16,88 Würfel | 0 Würfel
-34 | 100 Würfel, nach 4 Würfen sind 42 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 12 Würfel
-35 | 150 Würfel, nach 3 Würfen sind 51 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,11 Würfel | 0 Würfel
-36 | 240 Würfel, nach 3 Würfen sind 84 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,89 Würfel | 0 Würfel
-37 | 120 Würfel, nach 3 Würfen sind 41 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,15 Würfel | 0 Würfel
-38 | 240 Würfel, nach 4 Würfen sind 105 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 53,76 Würfel | 30 Würfel
-39 | 100 Würfel, nach 4 Würfen sind 30 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 12,66 Würfel | 3 Würfel
-40 | 240 Würfel, nach 3 Würfen sind 105 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 44,3 Würfel | 6 Würfel
-41 | 100 Würfel, nach 4 Würfen sind 34 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 14,34 Würfel | 7 Würfel
-42 | 240 Würfel, nach 4 Würfen sind 72 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 30,38 Würfel | 0 Würfel
-43 | 100 Würfel, nach 3 Würfen sind 42 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 0 Würfel
-44 | 100 Würfel, nach 3 Würfen sind 48 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 20,25 Würfel | 6 Würfel
-45 | 200 Würfel, nach 3 Würfen sind 107 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 54,78 Würfel | 32 Würfel
-46 | 120 Würfel, nach 4 Würfen sind 49 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 10 Würfel
-47 | 150 Würfel, nach 3 Würfen sind 62 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 26,16 Würfel | 0 Würfel
-48 | 240 Würfel, nach 3 Würfen sind 96 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,5 Würfel | 21 Würfel
-49 | 150 Würfel, nach 5 Würfen sind 50 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,6 Würfel | 5 Würfel
-50 | 100 Würfel, nach 4 Würfen sind 21 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 8,86 Würfel | 0 Würfel
-51 | 150 Würfel, nach 4 Würfen sind 57 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 29,18 Würfel | 18 Würfel
-52 | 200 Würfel, nach 4 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 39,42 Würfel | 20 Würfel
-53 | 100 Würfel, nach 5 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | –
-54 | 100 Würfel, nach 5 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,87 Würfel | 19 Würfel
-55 | 150 Würfel, nach 3 Würfen sind 38 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 0 Würfel
-56 | 100 Würfel, nach 4 Würfen sind 28 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 11,81 Würfel | 7 Würfel
-57 | 200 Würfel, nach 3 Würfen sind 77 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 0 Würfel
-58 | 150 Würfel, nach 3 Würfen sind 79 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,45 Würfel | 13 Würfel
-59 | 200 Würfel, nach 3 Würfen sind 55 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 16,3 Würfel | 0 Würfel
-60 | 120 Würfel, nach 4 Würfen sind 31 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 13,08 Würfel | 1 Würfel
-61 | 240 Würfel, nach 3 Würfen sind 67 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
-62 | 100 Würfel, nach 4 Würfen sind 37 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 15,61 Würfel | 13 Würfel
-63 | 240 Würfel, nach 3 Würfen sind 71 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 21,04 Würfel | 0 Würfel
-64 | 200 Würfel, nach 4 Würfen sind 60 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
-65 | 150 Würfel, nach 5 Würfen sind 48 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 24,58 Würfel | 18 Würfel
-66 | 120 Würfel, nach 3 Würfen sind 35 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 10,37 Würfel | 0 Würfel
-67 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht: die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 11 Würfel
+1 | 120 Würfel, nach 4 Würfen sind 32 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 13,5 Würfel | 0 Würfel
+2 | 200 Würfel, nach 4 Würfen sind 71 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 29,95 Würfel | 23 Würfel
+3 | 150 Würfel, nach 3 Würfen sind 67 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 28,27 Würfel | 19 Würfel
+4 | 240 Würfel, nach 3 Würfen sind 77 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 22,81 Würfel | 0 Würfel
+5 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 13,63 Würfel | 0 Würfel
+6 | 200 Würfel, nach 3 Würfen sind 49 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 14,52 Würfel | 0 Würfel
+7 | 150 Würfel, nach 3 Würfen sind 50 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 14,81 Würfel | 0 Würfel
+8 | 200 Würfel, nach 4 Würfen sind 55 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 23,2 Würfel | 16 Würfel
+9 | 200 Würfel, nach 4 Würfen sind 57 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 24,05 Würfel | 0 Würfel
+10 | 120 Würfel, nach 5 Würfen sind 37 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 18,94 Würfel | 0 Würfel
+11 | 150 Würfel, nach 5 Würfen sind 49 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 1 Würfel
+12 | 150 Würfel, nach 3 Würfen sind 60 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
+13 | 100 Würfel, nach 4 Würfen sind 36 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 15,19 Würfel | –
+14 | 240 Würfel, nach 5 Würfen sind 74 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 37,89 Würfel | 32 Würfel
+15 | 200 Würfel, nach 4 Würfen sind 63 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 26,58 Würfel | 0 Würfel
+16 | 240 Würfel, nach 3 Würfen sind 75 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 22,22 Würfel | 0 Würfel
+17 | 100 Würfel, nach 3 Würfen sind 38 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 2 Würfel
+18 | 200 Würfel, nach 5 Würfen sind 55 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 28,16 Würfel | 13 Würfel
+19 | 100 Würfel, nach 4 Würfen sind 38 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | 0 Würfel
+20 | 240 Würfel, nach 4 Würfen sind 77 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 8 Würfel
+21 | 240 Würfel, nach 4 Würfen sind 89 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 45,57 Würfel | 11 Würfel
+22 | 150 Würfel, nach 5 Würfen sind 44 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 22,53 Würfel | 8 Würfel
+23 | 240 Würfel, nach 3 Würfen sind 62 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 18,37 Würfel | 0 Würfel
+24 | 100 Würfel, nach 3 Würfen sind 31 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 9,19 Würfel | 0 Würfel
+25 | 150 Würfel, nach 4 Würfen sind 47 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,83 Würfel | 0 Würfel
+26 | 240 Würfel, nach 3 Würfen sind 64 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 18,96 Würfel | 0 Würfel
+27 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 5 Würfel
+28 | 120 Würfel, nach 3 Würfen sind 46 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,41 Würfel | 0 Würfel
+29 | 200 Würfel, nach 3 Würfen sind 67 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
+30 | 240 Würfel, nach 3 Würfen sind 98 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 41,34 Würfel | 17 Würfel
+31 | 240 Würfel, nach 3 Würfen sind 54 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 16 Würfel | 0 Würfel
+32 | 100 Würfel, nach 3 Würfen sind 27 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 8 Würfel | 0 Würfel
+33 | 100 Würfel, nach 3 Würfen sind 40 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 16,88 Würfel | 0 Würfel
+34 | 100 Würfel, nach 4 Würfen sind 42 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 12 Würfel
+35 | 150 Würfel, nach 3 Würfen sind 51 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 15,11 Würfel | 0 Würfel
+36 | 240 Würfel, nach 3 Würfen sind 84 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 24,89 Würfel | 0 Würfel
+37 | 120 Würfel, nach 3 Würfen sind 41 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 12,15 Würfel | 0 Würfel
+38 | 240 Würfel, nach 4 Würfen sind 105 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 53,76 Würfel | 30 Würfel
+39 | 100 Würfel, nach 4 Würfen sind 30 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 12,66 Würfel | 3 Würfel
+40 | 240 Würfel, nach 3 Würfen sind 105 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 44,3 Würfel | 6 Würfel
+41 | 100 Würfel, nach 4 Würfen sind 34 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 14,34 Würfel | 7 Würfel
+42 | 240 Würfel, nach 4 Würfen sind 72 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 30,38 Würfel | 0 Würfel
+43 | 100 Würfel, nach 3 Würfen sind 42 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 21,5 Würfel | 0 Würfel
+44 | 100 Würfel, nach 3 Würfen sind 48 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 20,25 Würfel | 6 Würfel
+45 | 200 Würfel, nach 3 Würfen sind 107 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 54,78 Würfel | 32 Würfel
+46 | 120 Würfel, nach 4 Würfen sind 49 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 25,09 Würfel | 10 Würfel
+47 | 150 Würfel, nach 3 Würfen sind 62 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 26,16 Würfel | 0 Würfel
+48 | 240 Würfel, nach 3 Würfen sind 96 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 40,5 Würfel | 21 Würfel
+49 | 150 Würfel, nach 5 Würfen sind 50 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 25,6 Würfel | 5 Würfel
+50 | 100 Würfel, nach 4 Würfen sind 21 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 8,86 Würfel | 0 Würfel
+51 | 150 Würfel, nach 4 Würfen sind 57 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 29,18 Würfel | 18 Würfel
+52 | 200 Würfel, nach 4 Würfen sind 77 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 39,42 Würfel | 20 Würfel
+53 | 100 Würfel, nach 5 Würfen sind 38 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,46 Würfel | –
+54 | 100 Würfel, nach 5 Würfen sind 31 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 15,87 Würfel | 19 Würfel
+55 | 150 Würfel, nach 3 Würfen sind 38 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 11,26 Würfel | 0 Würfel
+56 | 100 Würfel, nach 4 Würfen sind 28 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 11,81 Würfel | 7 Würfel
+57 | 200 Würfel, nach 3 Würfen sind 77 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 32,48 Würfel | 0 Würfel
+58 | 150 Würfel, nach 3 Würfen sind 79 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 40,45 Würfel | 13 Würfel
+59 | 200 Würfel, nach 3 Würfen sind 55 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 16,3 Würfel | 0 Würfel
+60 | 120 Würfel, nach 4 Würfen sind 31 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 13,08 Würfel | 1 Würfel
+61 | 240 Würfel, nach 3 Würfen sind 67 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 19,85 Würfel | 0 Würfel
+62 | 100 Würfel, nach 4 Würfen sind 37 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 15,61 Würfel | 13 Würfel
+63 | 240 Würfel, nach 3 Würfen sind 71 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 21,04 Würfel | 0 Würfel
+64 | 200 Würfel, nach 4 Würfen sind 60 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 25,31 Würfel | 0 Würfel
+65 | 150 Würfel, nach 5 Würfen sind 48 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 24,58 Würfel | 18 Würfel
+66 | 120 Würfel, nach 3 Würfen sind 35 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 10,37 Würfel | 0 Würfel
+67 | 240 Würfel, nach 3 Würfen sind 95 übrig. Gesucht (ganze Zahl): die Zahl nach 3 weiteren Würfen. | 40,08 Würfel | 11 Würfel
 ```
 
 ### Aufgabe einzelner-kern

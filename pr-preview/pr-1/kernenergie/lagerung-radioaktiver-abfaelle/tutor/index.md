@@ -59,9 +59,9 @@ Stoffe in radioaktiven Abfällen, Halbwertszeit in Jahren (gerundet):
 
 ### Warum so lange?
 
-Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
+Nach einer Halbwertszeit ist die Hälfte der Aktivität übrig, nach zehn Halbwertszeiten weniger als ein Tausendstel. Cäsium-137 ist darum nach etwa 300 Jahren fast abgeklungen. Plutonium-239 hat nach 1 000 Jahren noch fast seine ganze Aktivität. Die Stoffe mit langer Halbwertszeit bestimmen, wie lange man den Abfall von Mensch und Umwelt fernhalten muss.
 
-In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
+In Deutschland geht es um rund 27 000 Kubikmeter hochradioaktive Abfälle in etwa 1 750 Behältern (Quelle: Bundesamt für die Sicherheit der nuklearen Entsorgung, base.bund.de). Sie stehen heute in Zwischenlagern. Ein Endlager soll sie tief im Untergrund einschließen. Das Standortauswahlgesetz verlangt die bestmögliche Sicherheit für eine Million Jahre. Der Standort ist noch nicht gefunden. Die Bundesgesellschaft für Endlagerung will Ende 2027 mögliche Standortregionen vorschlagen. Der Zeitplan ist unsicher.
 
 **Merke: Offene Fragen**
 
@@ -85,7 +85,7 @@ Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kr
 
 ### Aufgabe abklingzeit
 
-- Aufgabe: „{s.name} hat eine Halbwertszeit von {s.t} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {b.text} gesunken?“
+- Aufgabe: „{s.name} hat eine Halbwertszeit von {s.t} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {b.text} gesunken? Schreibe die Zahl ohne Punkte und Leerzeichen.“
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Tipp der App: „Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.“
 - Lösungsweg:
@@ -127,8 +127,8 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Aufgabe: Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt. – Nach 30 Jahren ist die Hälfte übrig. Nach 60 Jahren wurde zweimal halbiert.
-  - ✗ Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben. – Die Angabe stimmt. Nach 60 Jahren ist aber noch ein Viertel da.
+  - ✗ Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt. – Nach 30 Jahren ist die Hälfte übrig. Zähle, wie oft in 60 Jahren halbiert wird.
+  - ✗ Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben. – Die Angabe stimmt. Prüfe, was nach 60 Jahren noch da ist.
   - ✓ Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig. – Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
   - ✗ Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen. – Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.
 - Lösung: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
@@ -154,7 +154,7 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Wie sicher sich etwas für eine Million Jahre vorhersagen lässt. – So lange lässt sich nichts sicher vorhersagen.
-  - ✗ Ob Cäsium-137 radioaktiv ist. – Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
+  - ✗ Ob Cäsium-137 überhaupt radioaktive Strahlung aussendet. – Das ist physikalisch sicher. Cäsium-137 sendet Strahlung aus.
   - ✗ Ob die Halbwertszeit von Plutonium-239 auch in Zukunft gleich bleibt. – Die Halbwertszeit eines Kerns ist eine Naturkonstante. Sie ändert sich nicht.
   - ✓ Welcher Standort die beste Sicherheit für eine Million Jahre bietet. – Der Standort ist noch nicht gefunden, die Suche läuft.
 - Lösung: Wie sicher sich etwas für eine Million Jahre vorhersagen lässt.; Welcher Standort die beste Sicherheit für eine Million Jahre bietet.
@@ -163,7 +163,7 @@ Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
 
 ### Aufgabe urteil-kernenergie
 
-- Aufgabe: Beurteile: Soll ein Land seinen Strom auch mit Kernkraftwerken erzeugen? Nenne mindestens drei Kriterien aus dem Abschnitt „Kriterien für ein Urteil“, wäge sie ab und entscheide dich. Schreibe vier bis acht Sätze.
+- Aufgabe: Beurteile: Soll ein Land seinen Strom auch mit Kernkraftwerken erzeugen? Nenne mindestens drei Kriterien aus dem Abschnitt „Kriterien für ein Urteil“ dieser Seite, wäge sie ab und entscheide dich. Schreibe vier bis acht Sätze.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Mindestens drei Kriterien sind genannt, zum Beispiel Kohlendioxid, Unfallrisiko, Abfall, Kosten, Versorgung. Quelle: [/kernenergie/lagerung-radioaktiver-abfaelle/#kriterien](../../../kernenergie/lagerung-radioaktiver-abfaelle/#kriterien)

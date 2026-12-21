@@ -63,7 +63,7 @@ Im Kernkraftwerk löst jede Spaltung im Mittel genau eine weitere aus. **Regelst
 
 **Merke: Merke**
 
-Im Reaktor löst jede Spaltung im Mittel genau eine weitere aus. Mehr hieße: Die Reaktion wächst von Generation zu Generation.
+Im Reaktor soll die Zahl der Spaltungen weder wachsen noch sinken. Wächst sie, gerät die Reaktion außer Kontrolle.
 
 ### Übung
 
@@ -73,7 +73,7 @@ Im Reaktor löst jede Spaltung im Mittel genau eine weitere aus. Mehr hieße: Di
 
 - Aufgabe `dauerbetrieb` (unten)
 
-- Aufgabe `energiekette` (unten)
+- Aufgabe `bauteile` (unten)
 
 - Aufgabe `regelstaebe` (unten)
 
@@ -157,13 +157,13 @@ Nr. | k | g | Lösung | F1 | F2 | F3
 - Erklärung: Im Reaktor bleibt die Kettenreaktion stabil, wenn jede Spaltung im Mittel genau eine weitere auslöst.
 - Link: [../?via=tutor#dauerbetrieb](../?via=tutor#dauerbetrieb)
 
-### Aufgabe energiekette
+### Aufgabe bauteile
 
-- Aufgabe: Bringe die Schritte im Kernkraftwerk in die richtige Reihenfolge, vom Anfang der Energiekette bis zum Strom.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Schwere Kerne werden gespalten, Wärme wird frei, 2. Die Wärme erhitzt Wasser zu Dampf, 3. Der Dampf treibt eine Turbine an, 4. Ein Generator erzeugt elektrische Energie
-- Erklärung: Die Energie geht von der Kernenergie über Wärme und Bewegung zur elektrischen Energie.
-- Link: [../?via=tutor#energiekette](../?via=tutor#energiekette)
+- Aufgabe: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Regelstäbe – Sie nehmen Neutronen auf; Moderator – Er bremst die Neutronen ab; Dampfturbine – Sie wird vom Dampf angetrieben; Generator – Er wandelt Bewegung in elektrische Energie
+- Erklärung: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
+- Link: [../?via=tutor#bauteile](../?via=tutor#bauteile)
 
 ### Aufgabe regelstaebe
 
