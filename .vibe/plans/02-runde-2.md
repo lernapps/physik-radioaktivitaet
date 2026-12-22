@@ -41,6 +41,7 @@ Lernende lösen keine Übung mehr ohne die Seite: Die Übungen aus Issue #2 (Lai
 - Nachtrag des Orchestrators: Zusatztest je Generator: Keine konstante Antwort und nicht „die größte Zahl“ trifft bei mehr als 30 % der 67 Seeds. Aufgaben mit nur zwei Antworten möglichst vermeiden; bleibt eine, Begründung im Bericht.
 - Nachtrag des Orchestrators: Generierte Auswahl braucht mindestens 4 etwa gleich oft richtige Antworten. Bei 2 oder 3 möglichen Antworten wird die Aufgabe eine Zahl, eine Reihenfolge oder eine Auswahl aus mehreren Teilen. Betrifft hier `ZaehlrohrAufgabe` (`quelle`, `messreihe`: Alpha, Beta, Gamma) und `WuerfelAufgabe` (`vergleich`: A, B, gleich); sie werden in ihren Kapiteln umgebaut.
 - Nachtrag des Orchestrators: Die Rückmeldung verrät das Ergebnis auch verdeckt nicht (bei wenigen Antworten nicht die Gegenantwort nennen); sie nennt den Gedanken der Seite.
+- Keine Selbsteinschätzung in Runde 2: Auftrag sind schwerere Übungen und Komponenten; die Entscheidung aus Plan 01 (Folgeversion) bleibt. (guess)
 - `scope`: bleibt (Entscheidung aus Plan 01, wegen `open-task`); jede geänderte Seite passt ihr `scope` an.
 - Bericht: `.vibe/laientest.md` hat schon Abschnitte „Runde 1“ bis „Runde 3“ der ersten Version. Sie werden unter „Erste Version“ zusammengefasst; der neue Abschnitt heißt „Runde 2“. (guess)
 
@@ -208,7 +209,7 @@ Muster des Leitfadens bleiben (Abschnitte `einstieg`, `erklaerung`, `ausprobiere
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] (skipped: Keine Selbsteinschätzung in der App (Plan 01), Runde 2 ändert das nicht; Grund unter Key decisions) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
