@@ -147,7 +147,7 @@ function abstandFaelle(): AbstandFall[] {
       for (const nullrate of NULL_WERTE)
         for (const net of NET1) {
           const brutto1 = Math.round((nullrate + net) * 10) / 10;
-          const antwort = Math.round((nullrate + net / f ** 2) * 100) / 100;
+          const antwort = Math.round((nullrate + net / f ** 2) * 10) / 10;
           if (abstandNahe(brutto1 / f, antwort) || abstandNahe(brutto1 / f ** 2, antwort)) continue;
           liste.push({ d1, d2: d1 * f, nullrate, brutto1, antwort });
         }
