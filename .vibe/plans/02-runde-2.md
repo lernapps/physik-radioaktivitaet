@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -183,20 +183,21 @@ Muster des Leitfadens bleiben (Abschnitte `einstieg`, `erklaerung`, `ausprobiere
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite kernenergie/kernspaltung: bilanz, kettenreaktion, dauerbetrieb, bauteile, regelstaebe schwerer, je mit naivem Löser (67 Seeds, mehrere Löser je mindestens 70 % falsch) und fehlendem Gedanken als kurzer Block; dazu atom-kern/atomaufbau: Geschichte für Kernmodell und KernAufgabe, Komponentenliste im Leitfaden. Selbst, kein Sub-Agent.
 - [x] Laientest (fremder Sub-Agent, nur Adresse, Klasse, Brief) und Fachprüfung (zweiter Sub-Agent) auf kernspaltung und atomaufbau; Funde beheben, in .vibe/laientest.md Abschnitt Runde 2 (alte Runden unter Erste Version gebündelt).
-- [ ] Kapitel atom-kern: Rest der Laientest-Funde (radioaktivitaet), Kernmodell ohne Ungenutztes (Legende, Arten), Begriffe gleich. Selbst.
-- [ ] Kapitel messen: Geschichte für Zaehlrohr und ZaehlrohrAufgabe auf aktivitaet-zaehlrate, Liste im Leitfaden, Ungenutztes entfernen (Messbereiche, Schirme, Quellen je Seite), Laientest Kapitel 2 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.
-- [ ] Kapitel zerfall: Geschichte für WuerfelZerfall und WuerfelAufgabe auf spontanzerfall, Liste im Leitfaden, Ungenutztes entfernen (Würfelarten, Anzeigen), Laientest Kapitel 3 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.
-- [ ] Kapitel strahlenschutz: kreuzfeuer-strahlen, roentgen-urteil, strahlung-art schwerer (Gedanke der Seite nötig), naive Löser, Laientest nach medizinische-nutzung, Funde beheben. Selbst, Laientest als Sub-Agent.
-- [ ] Kapitel kernenergie Rest: kernfusion (fusion-bilanz, spaltung-oder-fusion) und lagerung (abklingzeit, lenas-fehler, nach-1000-jahren) schwerer, naive Löser, Laientest, Funde beheben. Selbst, Laientest als Sub-Agent.
-- [ ] Alle naiven Löser ohne Seite (Alltag, erste/größte Zahl, geratene Richtung), mehrere je Generator; alter gespeicherter Stand (localStorage) bricht keine Seite mit geänderter Übungsart; 360 px mit 5 Seeds je geänderter Komponente.
+- [x] Kapitel atom-kern: Rest der Laientest-Funde (radioaktivitaet), Kernmodell ohne Ungenutztes (Legende, Arten), Begriffe gleich. Selbst.
+- [x] Kapitel messen: Geschichte für Zaehlrohr und ZaehlrohrAufgabe auf aktivitaet-zaehlrate, Liste im Leitfaden, Ungenutztes entfernen (Messbereiche, Schirme, Quellen je Seite), Laientest Kapitel 2 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.
+- [x] Kapitel zerfall: Geschichte für WuerfelZerfall und WuerfelAufgabe auf spontanzerfall, Liste im Leitfaden, Ungenutztes entfernen (Würfelarten, Anzeigen), Laientest Kapitel 3 nach der ersten Seite, Funde beheben. Selbst, Laientest als Sub-Agent.
+- [x] Kapitel strahlenschutz: kreuzfeuer-strahlen, roentgen-urteil, strahlung-art schwerer (Gedanke der Seite nötig), naive Löser, Laientest nach medizinische-nutzung, Funde beheben. Selbst, Laientest als Sub-Agent.
+- [x] Kapitel kernenergie Rest: kernfusion (fusion-bilanz, spaltung-oder-fusion) und lagerung (abklingzeit, lenas-fehler, nach-1000-jahren) schwerer, naive Löser, Laientest, Funde beheben. Selbst, Laientest als Sub-Agent.
+- [x] Alle naiven Löser ohne Seite (Alltag, erste/größte Zahl, geratene Richtung), mehrere je Generator; alter gespeicherter Stand (localStorage) bricht keine Seite mit geänderter Übungsart; 360 px mit 5 Seeds je geänderter Komponente.
 <!-- tasks: slices (8 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Musterseite: Ja, die anderen Seiten folgen diesem Muster. Doppelung im Einstieg weg, Moderator-Aufgabe als anderer Fall, Uran-Protonen nur wenn gebraucht. (Orchestrator)
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 

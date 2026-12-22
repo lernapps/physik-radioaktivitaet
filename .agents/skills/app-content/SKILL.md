@@ -66,11 +66,14 @@ Harte Bedingung des Owners (Regel `exercise-needs-the-page` wie ein Fehler): Kei
 | Neutronen verteilen | `generated` `kettenreaktion` | frei werdende Neutronen = Neutronen je Spaltung mal Spaltungen; sie verlassen den Reaktor, werden von Regelstäben aufgenommen oder spalten je einen Kern | Spaltungen, Neutronen je Spaltung (2,4 oder 2,5), Verlust, Ziel der nächsten Generation |
 | Dauerbetrieb | `single-choice` `dauerbetrieb` mit Tabelle als `material` | drei Reaktoren, Spaltungen je Generation | – |
 | Fusionsbilanz | `generated` `fusion-bilanz` | Aufbau der Kerne nur in der Tabelle „Kerne für die Fusion“ der Seite; Reaktion nennt nur Namen; mal der Zahl der Fusionen | Reaktion und Frage aus `src/data/fusionen.yaml`, Zahl der Fusionen |
-| Abklingzeit | `generated` `abklingzeit` | Zeit bis zu einem Bruchteil, `abfallstoffe.yaml`, `bruchteile.yaml` | Stoff, Bruchteil |
+| Halbwertszeit zurückrechnen | `generated` `abklingzeit` | Zeit und übriger Bruchteil gegeben, Halbwertszeit gesucht (Zahl der Halbierungen zählen), `src/data/abklingfaelle.yaml` (Stoff der Tabelle × Bruchteil) | Stoff, Bruchteil |
+| Kreuzfeuer umverteilen | `generated` `kreuzfeuer-strahlen` | gleiche Tumordosis aus einer anderen Zahl von Strahlen: Dosis auf einem Weg umgekehrt verhältnisgleich | Strahlen vorher und nachher, Dosis je Weg |
+| Auswertung mit Fehler | `single-choice` mit Tabelle als `material` (`lenas-fehler`, `dauerbetrieb`) | Tabelle eines Lernenden oder einer Messung; gefragt ist die erste falsche Zeile oder die Deutung | – |
+| Fehlvorstellung als Fall | `single-choice` (`was-im-kern`: bestrahlter Apfel; `ein-neutron-mehr`: Mias Angaben zu Cobalt-60; `regelstaebe`: dichteres Wasser) | ein neuer Fall statt des Satzes der Seite | – |
 | Urteil | `open-task` | Kriterien offen, mehr als ein Ergebnis | Fall |
 | Fehlvorstellung | `single-choice`, `multiple-choice`, `true-false`, `matching`, `ordering` | Frage der Stufe | Optionen mit `info` |
 
-Die Seiten zu Halbwertszeit (Kapitel 3) und zu Strahlenschutz und Medizin (Kapitel 4) haben weitere `generated`-Blöcke; ihre Löser stehen in `test/naiv/zerfall.ts` und `test/naiv/strahlenschutz.ts`, die Daten in `src/data/nuklide.yaml`, `dosen.yaml` und `untersuchungen.yaml`.
+Die Seiten zu Halbwertszeit (Kapitel 3) und zu Strahlenschutz und Medizin (Kapitel 4) haben weitere `generated`-Blöcke; ihre Löser stehen in `test/naiv/zerfall.ts` und `test/naiv/strahlenschutz.ts`, die Daten in `src/data/zerfallsfaelle.yaml`, `dosen.yaml` und `untersuchungen.yaml`. Die gemeinsamen Prüfungen der Aufgabenkomponenten stehen in `test/aufgaben.ts` (`pruefeNaiv`).
 
 ## Figures
 
@@ -110,6 +113,14 @@ Karte `map/physik.yaml`; Bundesamt für Strahlenschutz (BfS) für Dosiswerte und
 5. Test mit naivem Löser für jeden neuen `generated`-Block, dann `npx --no -- lernapps check`, Laientest, Commit.
 
 ## Rules learned from mistakes
+
+- Runde 2 (Laientest durch fremde Sub-Agenten): Werte nur in einer Tabelle der Seite reichen nicht, die Aufgabe braucht einen Gedanken der Seite. Eine Aufgabe darf die Lösung einer anderen auf derselben Seite nicht zeigen (Lenas Tabelle, Haken-Punkte im Urteil). Optionen und Rückmeldungen nennen den Gedanken, nicht die Gegenantwort.
+- Elektronen der Hülle verraten das Element: Bei „dasselbe Element“ nur Kerne zeigen.
+- Achsen der Kurven: Die Schrittweite geht im Startwert auf, damit der Startwert beschriftet ist; gezählte Würfelpunkte tragen ihren Wert.
+- Zeichnungen und Lineale: Das Fenster des Zählrohrs (linke Kante) steht über dem Abstand, Striche je Zentimeter.
+- Bildschirmleser bekommen dieselben Werte wie Sehende: Zeigerstand, Abstände, Werte der Kurve, Zahl der Kugeln.
+- Zahlenfelder der Komponenten lesen „+6“, „−2“, „6 e“, „1 000“ (`lesen` in `Zufall.ts`); `unanswered` sagt, was fehlt.
+- Generierte Auswahl hat mindestens vier etwa gleich oft richtige Antworten; keine feste Zahl trifft (mit Toleranz) mehr als 30 %.
 
 - Optionen: Die richtige steht nie an erster Stelle und ist nicht die längste (Skript im Laientest-Bericht); neue Fragen mischen die Optionen.
 - Aufgaben nennen die Einheit des Antwortfeldes als „(Einheit: …)“, damit kein falscher Fall entsteht („in Jahre“). Daten tragen Nominativ und Dativ getrennt (`hwz`, `t`).

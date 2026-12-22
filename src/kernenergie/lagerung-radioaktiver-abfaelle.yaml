@@ -83,17 +83,17 @@ blocks:
         options:
           - text: In der Zeile mit 58 Jahren.
             correct: false
-            info: Nach 58 Jahren, zwei Halbwertszeiten, wurde zweimal halbiert. Prüfe, was nach zweimal Halbieren übrig ist.
+            info: 58 Jahre sind zwei Halbwertszeiten.
           - text: In der Zeile mit 29 Jahren.
             correct: false
-            info: 29 Jahre sind genau eine Halbwertszeit von Strontium-90. Prüfe, was nach einer Halbierung übrig ist.
+            info: 29 Jahre sind eine Halbwertszeit von Strontium-90.
           - text: In der Zeile mit 87 Jahren.
             correct: true
             info: Von einem Viertel bleibt nach einer weiteren Halbwertszeit wieder die Hälfte. Lena hat im Nenner nur 2 dazugezählt.
           - text: In der Zeile mit 116 Jahren.
             correct: false
-            info: Zähle, wie viele Halbwertszeiten bis dahin vergangen sind, und halbiere so oft.
-        explanation: Jede Halbwertszeit halbiert den Rest. Der Nenner verdoppelt sich, er wächst nicht um 2.
+            info: Zähle die Halbwertszeiten bis dahin.
+        explanation: Jede Halbwertszeit halbiert den Rest, der Nenner verdoppelt sich.
       - type: single-choice
         id: nach-1000-jahren
         text: Von welchem Stoff aus der Tabelle „Stoffe in radioaktiven Abfällen“ ist nach 1 000 Jahren noch etwa ein Fünftel der Aktivität übrig?
@@ -110,7 +110,7 @@ blocks:
           - text: Von Americium-241
             correct: true
             info: 1 000 Jahre sind gut zwei Halbwertszeiten. Nach zwei Halbierungen ist ein Viertel übrig, danach etwas weniger.
-        explanation: Zähle für jeden Stoff, wie viele Halbwertszeiten in 1 000 Jahre passen. Etwas mehr als zwei Halbierungen ergeben etwa ein Fünftel.
+        explanation: Etwas mehr als zwei Halbierungen ergeben etwa ein Fünftel.
       - type: multiple-choice
         id: offene-fragen
         text: Welche Fragen sind bei der Endlagerung bis heute offen? Wähle alle richtigen.

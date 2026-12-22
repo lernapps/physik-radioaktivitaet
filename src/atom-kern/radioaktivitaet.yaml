@@ -73,7 +73,7 @@ blocks:
           - text: Nein, seine Kerne bleiben stabil, er sendet nichts aus.
             correct: true
             info: Strahlung kommt aus instabilen Kernen. Die Kerne im Apfel ändern sich durch die Bestrahlung nicht.
-        explanation: Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Wer oder was bestrahlt wird, strahlt danach nicht selbst.
+        explanation: Wer oder was bestrahlt wird, strahlt danach nicht selbst.
       - type: multiple-choice
         id: natuerliche-quellen
         text: Welche dieser Dinge senden radioaktive Strahlung aus? Wähle alle richtigen.

@@ -11,11 +11,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt schon, dass radioaktive Strahlung aus instabilen Kernen kommt.
+          Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt, dass Strahlung aus instabilen Kernen kommt.
 
-          Stell dir vor, du stehst mit einem Zählrohr in einem Keller. Es knackt ab und zu, obwohl keine Strahlungsquelle da ist. Woher kommt das? Und wie viel mehr knackt es, wenn eine Quelle daneben liegt?
+          Stell dir vor, du stehst mit einem Zählrohr in einem Keller. Es knackt ab und zu, obwohl keine Strahlungsquelle da ist. Woher kommt das?
 
-          Das Zählrohr misst Strahlung. Oben siehst du die Quelle, das Rohr und ein Lineal in cm. Der Zeiger zeigt die **Zählrate**: wie viele Impulse, also kurze Stromstöße, das Rohr je Sekunde meldet. Jeder Strich im Streifen darunter ist ein Impuls, die letzten 10 Sekunden sind zu sehen. Unter „Probe“ wählst du „ohne Quelle“ oder die Strahlungsquelle, mit dem Regler den Abstand, unter „Messbereich“ das Ende der Skala. Der Zeiger mittelt über etwa 5 Sekunden und braucht darum Zeit, bis er steht. Starte mit „ohne Quelle“.
+          Oben siehst du Quelle, Rohr und Lineal. Der Zeiger zeigt die **Zählrate**: wie viele Impulse, also kurze Stromstöße, das Rohr je Sekunde meldet. Jeder Strich im Streifen ist ein Impuls der letzten 10 Sekunden. Unter „Probe“ wählst du „ohne Quelle“ oder die Strahlungsquelle, mit dem Regler den Abstand, unter „Messbereich“ das Ende der Skala. Der Zeiger braucht etwa 5 Sekunden, bis er steht. Starte mit „ohne Quelle“.
       - type: vue-component
         id: zaehlrohr-ausprobieren
         component: Zaehlrohr
@@ -59,7 +59,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Stell dir vor, du hast dir die Werte nicht notiert, nur Fotos von den Zeigern gemacht. In diesen Aufgaben liest du die Zählrate an Zeigerinstrumenten ab, wie beim Zählrohr im Abschnitt „Zählrohr ausprobieren“. Über jedem Instrument steht, was es gemessen hat. „Neue Aufgabe“ gibt dir andere Zeigerstellungen.
+          Stell dir vor, du hast nur Fotos von den Zeigern gemacht. Hier liest du die Zählrate an Zeigerinstrumenten ab, wie beim Zählrohr im Abschnitt „Zählrohr ausprobieren“. Über jedem Instrument steht, was es gemessen hat. „Neue Aufgabe“ gibt dir andere Zeigerstellungen.
       - type: vue-component
         id: netto-ablesen
         component: ZaehlrohrAufgabe
