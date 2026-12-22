@@ -8,7 +8,7 @@ import Zaehlrohr from "./Zaehlrohr.vue";
 import Zeiger from "./Zeiger.vue";
 import { generate } from "./ZaehlrohrAufgabe.ts";
 import type { Answer } from "./ZaehlrohrAufgabe.ts";
-import { lesen } from "./Zufall.ts";
+import { lesen, zahl } from "./Zufall.ts";
 
 // jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
 const gruppe = useId();
@@ -47,7 +47,7 @@ function eingabe(e: Event): void {
 
 // Der Aufbau mit den Abständen: Quelle links, Zählrohr im ersten Abstand, gestrichelt im zweiten
 const X0 = 34;
-const PRO_CM = 22;
+const PRO_CM = 20;
 const xAufbau = (d: number) => X0 + d * PRO_CM;
 </script>
 
@@ -74,7 +74,7 @@ const xAufbau = (d: number) => X0 + d * PRO_CM;
           :wert="a.wert"
           :bereich="a.bereich"
           titel="Impulse je Sekunde"
-          :beschreibung="`Zählratenmesser, Endausschlag ${a.bereich} Impulse je Sekunde, ${a.titel}. Den Wert liest du am Zeiger ab.`"
+          :beschreibung="`Zählratenmesser, Endausschlag ${a.bereich} Impulse je Sekunde, ${a.titel}. Der Zeiger steht bei etwa ${zahl(a.wert, 1)}.`"
         />
       </figure>
     </div>
@@ -83,29 +83,26 @@ const xAufbau = (d: number) => X0 + d * PRO_CM;
       v-if="task.art === 'abstand' && task.aufbau"
       viewBox="0 0 320 96"
       role="img"
-      aria-label="Aufbau mit der Quelle links, dem Zählrohr im ersten Abstand und gestrichelt im zweiten Abstand, mit Lineal in Zentimetern"
+      :aria-label="`Aufbau mit der Quelle links bei 0 cm, dem Zählrohr im ersten Abstand bei ${task.aufbau.d1} cm und gestrichelt im zweiten Abstand bei ${task.aufbau.d2} cm, mit Lineal in Zentimetern`"
       class="aufbau"
     >
       <line :x1="X0" :x2="X0 + 12 * PRO_CM" y1="76" y2="76" class="achse" />
-      <g v-for="c in [0, 2, 4, 6, 8, 10, 12]" :key="c">
-        <line :x1="xAufbau(c)" :x2="xAufbau(c)" y1="72" y2="80" class="achse" />
-        <text :x="xAufbau(c)" y="94" text-anchor="middle" class="skala">{{ c }}</text>
+      <g v-for="c in 13" :key="c">
+        <line :x1="xAufbau(c - 1)" :x2="xAufbau(c - 1)" :y1="(c - 1) % 2 ? 74 : 72" y2="80" class="achse" />
+        <text v-if="(c - 1) % 2 === 0" :x="xAufbau(c - 1)" y="94" text-anchor="middle" class="skala">{{ c - 1 }}</text>
       </g>
       <text x="2" y="94" text-anchor="start" class="skala">cm</text>
       <circle :cx="X0" cy="46" r="9" class="quelle" />
       <text x="2" y="22" class="skala">Quelle</text>
-      <rect :x="xAufbau(task.aufbau.d1) - 4" y="32" width="26" height="28" rx="8" class="rohr" />
-      <text :x="xAufbau(task.aufbau.d1) + 9" y="51" text-anchor="middle" class="skala">1</text>
-      <rect
-        v-if="task.aufbau.d2"
-        :x="xAufbau(task.aufbau.d2) - 4"
-        y="32"
-        width="26"
-        height="28"
-        rx="8"
-        class="rohr gestrichelt"
-      />
-      <text v-if="task.aufbau.d2" :x="xAufbau(task.aufbau.d2) + 9" y="51" text-anchor="middle" class="skala">2</text>
+      <!-- das Fenster des Rohrs (linke Kante) steht genau über dem Abstand, wie im Versuch -->
+      <rect :x="xAufbau(task.aufbau.d1)" y="32" width="26" height="28" rx="8" class="rohr" />
+      <line :x1="xAufbau(task.aufbau.d1)" :x2="xAufbau(task.aufbau.d1)" y1="60" y2="76" class="achse" />
+      <text :x="xAufbau(task.aufbau.d1) + 13" y="51" text-anchor="middle" class="skala">1</text>
+      <template v-if="task.aufbau.d2">
+        <rect :x="xAufbau(task.aufbau.d2)" y="32" width="26" height="28" rx="8" class="rohr gestrichelt" />
+        <line :x1="xAufbau(task.aufbau.d2)" :x2="xAufbau(task.aufbau.d2)" y1="60" y2="76" class="achse" />
+        <text :x="xAufbau(task.aufbau.d2) + 13" y="51" text-anchor="middle" class="skala">2</text>
+      </template>
     </svg>
 
     <fieldset v-if="task.eingabe === 'wahl'" class="wahl">

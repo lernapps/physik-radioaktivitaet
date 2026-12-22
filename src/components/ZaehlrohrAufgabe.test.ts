@@ -15,6 +15,8 @@ import {
   wrong,
 } from "./ZaehlrohrAufgabe.ts";
 import type { Art } from "./ZaehlrohrAufgabe.ts";
+import * as Modul from "./ZaehlrohrAufgabe.ts";
+import { pruefeNaiv } from "../../test/aufgaben.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = (art: Art) => ({ art, frage: "Frage?" });
@@ -87,3 +89,5 @@ test("abstand: die Antwort rechnet Nullrate ab, durch das Quadrat und Nullrate d
   expect(t.richtig).toBeCloseTo(Number(d["nullrate"]) + (Number(d["brutto1"]) - Number(d["nullrate"])) / f ** 2, 1);
   expect(check(t, naiv(t))).toBe(false);
 });
+
+for (const art of ARTEN) pruefeNaiv(art, Modul, props(art));

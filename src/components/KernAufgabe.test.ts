@@ -15,6 +15,8 @@ import {
   wrong,
 } from "./KernAufgabe.ts";
 import type { Art } from "./KernAufgabe.ts";
+import * as Modul from "./KernAufgabe.ts";
+import { pruefeNaiv } from "../../test/aufgaben.ts";
 
 const seeds = Array.from({ length: 67 }, (_, i) => i + 1);
 const props = (art: Art) => ({ art, frage: "Frage?" });
@@ -102,8 +104,22 @@ test("element: das Paar hat dieselbe Protonenzahl, das ähnliche dieselbe Massen
     expect(a.p).toBe(b.p);
     expect(a.n).not.toBe(b.n);
     expect(t.richtig).not.toBe(t.daten["aehnlich"]);
-    expect(new Set(t.optionen.map((o) => o.wert)).size).toBe(3);
+    expect(t.richtig).not.toBe(t.daten["gleicheN"]);
+    expect(new Set(t.atome.map((q) => `${q.p}-${q.n}`)).size).toBe(4);
+    expect(new Set(t.optionen.map((o) => o.wert)).size).toBe(4);
   }
+});
+
+for (const art of ARTEN) pruefeNaiv(art, Modul, props(art));
+
+test("bilanz: Massenzahlen, Protonen und Neutronen bleiben erhalten, alle drei Fragen kommen vor", () => {
+  for (const seed of seeds) {
+    const t = generate(seed, props("bilanz"));
+    const d = t.daten;
+    expect(Number(d["aA"]) + Number(d["aB"]) + Number(d["k"])).toBe(236);
+  }
+  const verschieden = new Set(seeds.map((s) => JSON.stringify(generate(s, props("bilanz")).kaesten)));
+  expect(verschieden.size).toBeGreaterThanOrEqual(60);
 });
 
 test("bilanz: Protonen und Neutronen bleiben erhalten", () => {
@@ -114,5 +130,5 @@ test("bilanz: Protonen und Neutronen bleiben erhalten", () => {
     expect(Number(d["nA"]) + Number(d["nB"]) + Number(d["k"])).toBe(144);
   }
   const fragen = new Set(seeds.map((s) => generate(s, props("bilanz")).daten["frage"]));
-  expect(fragen).toEqual(new Set(["frei", "protonen", "neutronen"]));
+  expect(fragen).toEqual(new Set(["masse", "frei", "neutronen"]));
 });

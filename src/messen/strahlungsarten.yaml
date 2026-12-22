@@ -11,7 +11,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du Alpha-, Beta- und Gammastrahlung unterscheiden. Du kennst den Kern aus Kugeln und das Zählrohr. Bei jedem Zerfall ändert sich der Kern, oder er gibt Energie ab. Starte jeden Ablauf und beobachte: Was verlässt den Kern, und wie viele Protonen und Neutronen bleiben? Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln.
+          Nach dieser Seite kannst du Alpha-, Beta- und Gammastrahlung unterscheiden. Du kennst den Kern aus Kugeln und das Zählrohr. Bei jedem Zerfall ändert sich der Kern, oder er gibt Energie ab. Starte jeden Ablauf und beobachte: Was verlässt den Kern, und wie viele Protonen und Neutronen bleiben? Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln, und er ist ausgedacht. Ein echter Kern zerfällt nur auf eine bestimmte Art, nicht auf alle drei.
       - type: section
         id: alpha
         title: Alpha
@@ -113,7 +113,7 @@ blocks:
         explanation: Gammastrahlung ist Strahlung ohne Masse und ohne Ladung, die ein Kern abgibt, um Energie loszuwerden.
       - type: single-choice
         id: beta-grenze
-        text: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Was zeigt das Modell dabei nicht?
+        text: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Welche richtige Aussage über den Betazerfall zeigt das Modell dabei nicht?
         options:
           - text: Dass der Kern ein ganzes Neutron verliert, das als Teilchen herausfliegt.
             correct: false

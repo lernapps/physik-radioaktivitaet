@@ -9,7 +9,7 @@ import { VORAUS, check, generate } from "./WuerfelAufgabe.ts";
 import type { Answer } from "./WuerfelAufgabe.ts";
 import { TAKT_MS, versuch } from "./Zerfall.ts";
 import type { Kurve as KurveDaten } from "./Zerfall.ts";
-import { lesen } from "./Zufall.ts";
+import { lesen, zahl } from "./Zufall.ts";
 
 // jede Gruppe von Auswahlknöpfen hat einen Namen je Komponente, damit mehrere Aufgaben auf einer Seite sich nicht stören
 const gruppe = useId();
@@ -86,7 +86,17 @@ const kurven = computed<KurveDaten[]>(() =>
     return daten;
   }),
 );
-const beschreibung = (k: KurveDaten): string => `${k.name}. Achsen: Zeit in ${k.xEinheit}, ${k.yEinheit}.`;
+// Für Bildschirmleser: die Werte der Kurve an den ganzen Zeitpunkten, und wo das Kreuz liegt
+const beschreibung = (k: KurveDaten): string => {
+  const werte = k.punkte
+    .filter((p) => Number.isInteger(p.x))
+    .map((p) => `bei ${p.x}: ${Math.round(p.y)}`)
+    .join("; ");
+  const kreuz = k.kreuz
+    ? ` Ein Kreuz liegt bei ${zahl(k.kreuz.x, 1)} ${k.xEinheit} und ${Math.round(k.kreuz.y)} ${k.yEinheit}.`
+    : "";
+  return `${k.name}. Waagerecht: ${k.xEinheit}, senkrecht: ${k.yEinheit}. Werte der Kurve, gerundet: ${werte}.${kreuz}`;
+};
 
 const auswahl = (a: string) => {
   wahl.value = a;

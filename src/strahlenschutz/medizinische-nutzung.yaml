@@ -126,18 +126,27 @@ blocks:
         steps:
           - "{{u.anzeige}} sind {{u.mikro}} µSv."
           - "{{u.mikro}} µSv geteilt durch 6 µSv pro Tag sind {{answer}} Tage."
-      - type: number
+      - type: generated
         id: kreuzfeuer-strahlen
-        text: "Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?"
-        answer: 8
-        tolerance: 0
-        unit: Strahlen
+        given:
+          n1: { oneOf: [2, 3, 4, 5, 6, 8, 10] }
+          n2: { oneOf: [2, 3, 4, 5, 6, 8, 10] }
+          e: { int: [3, 24] }
+        where: ["n1 != n2", "decimals(e * n1 / n2) <= 1"]
+        task:
+          text: "Ein Tumor wird mit {{n1}} gleich starken Strahlen bestrahlt, die sich im Tumor kreuzen. Das gesunde Gewebe auf dem Weg eines Strahls erhält dabei {{e}} Einheiten Dosis. Der Tumor soll nun dieselbe Dosis aus {{n2}} gleich starken Strahlen bekommen. Wie viele Einheiten erhält dann das gesunde Gewebe auf dem Weg eines Strahls?"
+        answer:
+          value: "e * n1 / n2"
+          compare: { number: { format: decimal, decimals: 1, unit: "Einheiten" } }
         mistakes:
-          - answer: 7
-            message: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht.
-          - answer: 52
-            message: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
-        explanation: Mit 8 Strahlen sind es im Tumor mindestens 60, auf dem Weg nur 8.
+          - value: "e * n2 / n1"
+            message: Mit mehr Strahlen trägt jeder einzelne weniger. Überlege, wie sich die Dosis im Tumor auf die Strahlen verteilt.
+          - value: "e * n1"
+            message: Das ist die Dosis im Tumor, wo sich alle Strahlen addieren. Gefragt ist ein einzelner Weg.
+        hint: Rechne zuerst aus, wie viel Dosis der Tumor bekommt. Verteile sie dann auf die neuen Strahlen.
+        steps:
+          - "Im Tumor addieren sich die Anteile: {{n1}} mal {{e}} Einheiten."
+          - "Diese Dosis verteilt sich auf {{n2}} Strahlen. Jeder Weg erhält {{answer}} Einheiten."
       - type: open-task
         id: roentgen-urteil
         task: |
@@ -147,7 +156,7 @@ blocks:
         points:
           - text: Der Nutzen ist genannt, zum Beispiel ob das Bild die Behandlung ändert oder eine seltene schwere Ursache ausschließt.
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
-          - text: Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 33 Tage).
+          - text: Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung, mit der Rechnung dazu.
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen
           - text: Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze (Wartezeit).
             source: /strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen

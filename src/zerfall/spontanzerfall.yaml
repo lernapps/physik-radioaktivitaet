@@ -13,7 +13,9 @@ blocks:
         text: |
           Nach dieser Seite kannst du erklären, warum man den Zerfall eines einzelnen Kerns nicht vorhersagen kann, den Zerfall vieler Kerne aber schon. Du weißt schon: In einer radioaktiven Probe wandeln sich instabile Kerne um und senden dabei Strahlung aus.
 
-          Hundert Würfel stehen für hundert gleiche Kerne. Die Würfel sind ein Modell des Zufalls, keine Messung. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
+          Stell dir vor, 100 Leute stehen auf dem Schulhof und würfeln gleichzeitig. Wer eine 6 würfelt, setzt sich hin. Wer sich zuerst setzt, ist Zufall. Wie viele noch stehen, kannst du aber vorhersagen.
+
+          Hier stehen hundert Würfel für hundert gleiche Kerne. Die Würfel sind ein Modell des Zufalls, keine Messung. Wer eine 6 würfelt, zerfällt und wird aussortiert. „Werfen“ wirft einmal, ein Wurf dauert 2 Sekunden. „Automatisch weiterwerfen“ wirft weiter, bis du „Anhalten“ drückst. „Neuer Versuch“ legt die Würfel neu hin. Die Kurve unter dem Raster zeigt, wie viele Würfel nach jedem Wurf übrig sind. Sage zuerst vorher, wie viele von 100 im ersten Wurf zerfallen, und wirf dann.
       - type: vue-component
         id: wuerfeln
         component: WuerfelZerfall
@@ -42,7 +44,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt nicht. Echte Proben haben sehr viele Kerne, ein Gramm Stoff etwa 10²¹. Darum sind echte Kurven glatter als die der Würfel.
+              Die Würfel sind ein Modell des Zufalls, keine Messung. Ein echter Kern würfelt nicht. Echte Proben haben sehr viele Kerne, ein Gramm Stoff etwa 10²¹ bis 10²³. Darum sind echte Kurven glatter als die der Würfel.
   - type: section
     id: uebung
     title: Übung
@@ -64,6 +66,9 @@ blocks:
             correct: true
             info: Ein Kern altert nicht und hat kein Gedächtnis. Jede Stunde hat für ihn dieselbe Chance, wie jeder Wurf für einen Würfel.
         explanation: Der Zerfall hat kein Gedächtnis. Für einen Kern bleibt die Wahrscheinlichkeit je Zeitspanne immer gleich.
+      - type: text
+        text: |
+          Stell dir vor, jemand hat gewürfelt und nur die Kurve aufgeschrieben, nicht, wie viele Seiten die Würfel hatten. Du liest an der Kurve ab und sagst voraus, wie es weitergeht.
       - type: vue-component
         id: drei-wuerfe
         component: WuerfelAufgabe
@@ -72,8 +77,8 @@ blocks:
           frage: Die Kurve zeigt, wie viele Würfel nach jedem Wurf übrig sind. Wie viele Würfel sind nach drei weiteren Würfen noch übrig? Gib eine ganze Zahl an.
         examples:
           accepted:
-            - { answer: 14, seed: 1 }
-            - { answer: 30, seed: 2 }
+            - { answer: 11, seed: 1 }
+            - { answer: 41, seed: 2 }
           rejected:
             - { answer: 0, seed: 1 }
             - { answer: 60, seed: 2 }

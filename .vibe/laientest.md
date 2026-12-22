@@ -1,10 +1,12 @@
 # Laientest und Fachprüfung
 
+## Erste Version
+
 Prüfer: frische Sub-Agenten, die den Code nicht geschrieben haben. Sie spielen Lernende der Klasse 9: Sie kennen den Alltag und die Voraussetzungen der Karte (Kern-Hülle-Modell, Spektrum, Energieumwandlung, Dreisatz, Prozent), sonst nichts. Sie lesen zuerst nur den Abschnitt „Übung“, lösen ohne die Seite (5 Nummern je Generator und Aufgabenkomponente), lesen danach die ganze Seite bei 360 und 1280 px und bedienen jedes Gerät. Jede ohne die Seite gelöste Übung ist ein Fund. Die Prüfer sind Sprachmodelle: Sie wissen mehr, als Lernende wissen, und sollen so tun, als wüssten sie es nicht. Ihre Urteile „mittel“ sind darum eher streng.
 
 Eigene Prüfung bei 360 px: Skript prüft alle 23 Komponentenblöcke mit den Nummern 1 bis 5 und den Zuständen der Anzeigen (jeder Schirm und drei Abstände am Zählrohr, ein Wurf, vier Zeitpunkte jedes Ablaufs) auf überlappende Beschriftungen, Schrift unter 11 px und waagerechtes Scrollen: keine Funde.
 
-## Runde 1: Kapitel 1 bis 3 (8 Lernseiten, 38 Übungen, 23 ohne Seite lösbar)
+### Runde 1: Kapitel 1 bis 3 (8 Lernseiten, 38 Übungen, 23 ohne Seite lösbar)
 
 Rohbericht: Laientest 1 (10 Seiten). Funde und was daraus wurde:
 
@@ -28,7 +30,7 @@ Rohbericht: Laientest 1 (10 Seiten). Funde und was daraus wurde:
 | Meldung am Anschlag „Der Bereich ist zu klein“ löste `messbereich` | Die Meldung sagt nur noch „Der Zeiger steht am Anschlag.“ |
 | Kurve endet bei 0, der Text sagt „bricht nie ab“ | Text sagt: Bei wenigen Würfeln ist irgendwann keiner mehr übrig, bei sehr vielen Kernen bleibt ein Rest sehr lange |
 
-## Runde 2: Kapitel 4 und 5 und Nachprüfung (6 Lernseiten und 1 Recap, 34 Übungen, 17 ohne Seite lösbar, 4 teils)
+### Runde 2: Kapitel 4 und 5 und Nachprüfung (6 Lernseiten und 1 Recap, 34 Übungen, 17 ohne Seite lösbar, 4 teils)
 
 Optionen: Die richtige Option steht in den 13 Einfachauswahlen dieser Seiten nie an erster Stelle und ist nirgends die längste (gleich lang in 3). Das Muster aus Runde 1 ist verschwunden.
 
@@ -51,7 +53,7 @@ Optionen: Die richtige Option steht in den 13 Einfachauswahlen dieser Seiten nie
 | Seite nimmt die Lösung vorweg (Merke und Option bei `dauerbetrieb`) | Merke umformuliert |
 | `drei-wuerfe`: Antwort „ganze Zahl“, Lösung hat Nachkommastellen | Aufgabe sagt „ganze Zahl“, die Prüfung nimmt eine Spanne von 12 % oder 2 Würfeln |
 
-## Bewusst gelassen (je mit Grund)
+### Bewusst gelassen (je mit Grund)
 
 Die Prüfer sind Sprachmodelle mit Fachwissen. Sie lösen vieles durch Überlegen, was Lernende der Klasse 9 so nicht tun. Diese Aufgaben bleiben, weil die Seite das Vorgehen lehrt und die Alternative nur ein schlechterer Text wäre:
 
@@ -68,7 +70,7 @@ Die Prüfer sind Sprachmodelle mit Fachwissen. Sie lösen vieles durch Überlege
 
 Nicht geprüft: der KI-Tutor, die Bedienung nur mit der Tastatur, Übungen jenseits der Nummern 1 bis 5 (außer durch die 67-Seeds-Tests der naiven Löser).
 
-## Fachprüfung (ein weiterer Sub-Agent, Quelltext und Rechenkerne, mit Quellen)
+### Fachprüfung (ein weiterer Sub-Agent, Quelltext und Rechenkerne, mit Quellen)
 
 Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze des Kugelmodells beim Betazerfall; alle 20 echten Zerfälle und 8 echten Spaltungen in `Kern.ts` (Massenzahl, Protonenzahl, Tochterkern); Teilchenzählung in allen Abläufen; Halbwertszeiten; Abklingrechnungen; Dosiswerte gegen die BfS-Seiten; Kalium-40; Endlager-Zahlen (BASE, BGE); 12 g CO₂ je kWh (Median, IPCC AR5).
 
@@ -89,7 +91,7 @@ Geprüft und in Ordnung: Gamma überall „ohne Masse und ohne Ladung“; Grenze
 
 Offen gelassen (Vereinfachung, im Bericht genannt): Brachytherapie (Quelle im Körper) und Iod-131 in der Therapie stehen nicht auf der Seite, die Seite beschreibt nur Bildgebung und Bestrahlung von außen; die effektive Halbwertszeit von Tc-99m (Ausscheidung) ist nicht erwähnt; schwach- und mittelradioaktive Abfälle kommen nicht vor (die Seite sagt „hochradioaktive“).
 
-## Runde 3: Nachprüfung der geänderten Übungen (15 Übungen, 8 ohne Seite gelöst, 2 teils, 5 nicht)
+### Runde 3: Nachprüfung der geänderten Übungen (15 Übungen, 8 ohne Seite gelöst, 2 teils, 5 nicht)
 
 Der Prüfer kannte den Bericht der Runde 2; seine Urteile „ohne Seite lösbar“ sind darum eher streng. Gelöst ohne die Seite: `kreuzfeuer-strahlen`, `fusion-bilanz`, `nach-1000-jahren`, `lenas-fehler`, `abklingzeit`, `spaltung-oder-fusion`, `dauerbetrieb`, `bauteile` (über die Grammatik der Optionen). Teils: `regelstaebe`, `roentgen-urteil`. Nicht lösbar oder geraten: `untersuchung-in-tagen`, `elektronenzahl`, `auswertung-fehler`, `natuerliche-quellen`, `drei-wuerfe`.
 
@@ -103,5 +105,84 @@ Der Prüfer kannte den Bericht der Runde 2; seine Urteile „ohne Seite lösbar�
 
 Bewusst gelassen aus Runde 3 (Gründe wie oben): `kreuzfeuer-strahlen`, `fusion-bilanz`, `abklingzeit`, `lenas-fehler`, `dauerbetrieb`, `spaltung-oder-fusion` (Anwendung der Regel der Seite; die Alltagsregel „gleich viel mehr“ löst sie nicht), `regelstaebe` (rät man nur allein).
 
-## Stand
+### Stand
 Wortzahl, Optionen (nie erste, nie längste), 360-px-Prüfung (23 Komponentenblöcke mit den Nummern 1 bis 5 und allen Zuständen, keine Funde), `lernapps check` und die naiven Löser (je Block mindestens 70 % falsch) sind grün. Offen bleiben nur die oben begründeten Aufgaben, die eine fachkundige Prüferin allein durch Nachdenken löst. Ein Test mit echten Lernenden steht aus.
+
+## Runde 2
+
+Auftrag: Issue #2 (Übungen aus dem Laientest der ersten Version schwerer), Komponenten mit Geschichte einführen, gleich nutzen, nichts Ungenutztes. Prüfer: frische Sub-Agenten ohne Kontext (Laientest: nur Adresse, Klassenstufe, Brief aus `lernapps-learner-check`; Fachprüfung: zweiter Sub-Agent). Je Kapitel nach der ersten überarbeiteten Seite.
+
+### Musterseiten: `kernenergie/kernspaltung` und `atom-kern/atomaufbau`
+
+Laientest je Seite (Klasse 9, erst die Übungen ohne die Seite, dann die Seite bei 360 und 1280 px), Fachprüfung beider Seiten mit Quellen. Während des Laientests zur Kernspaltung lief schon die Korrektur nach der Fachprüfung; der Prüfer hat den neuen Stand getestet.
+
+| Fund | Behoben |
+|---|---|
+| Fach: Neutronenbilanz falsch, Regelstäbe nahmen über eine Neutron je Spaltung auf; Uran-238 fängt die meisten ein | Seite und `kettenreaktion`: 2,4 Neutronen je Spaltung, Verluste durch andere Kerne (vor allem Uran-238) und Austritt, Regelstäbe nur der kleine Rest |
+| Fach: Merke „wächst sie, gerät sie außer Kontrolle“ zu pauschal | „Wächst sie, steigt die Leistung. Dann müssen die Regelstäbe gegensteuern …“ |
+| Fach: Rückmeldung „Temperatur des Urans entscheidet nicht“ falsch | „Heißes Uran spaltet sich nicht leichter, eher gibt es dann etwas weniger Spaltungen.“ |
+| Fach: „in unseren Kraftwerken“ veraltet | „In den meisten Kernkraftwerken, auch in den früheren deutschen“; Einschränkung auf wassermoderierte Reaktoren |
+| Fach: zwei seltene Spaltungen (Pr-148/As-86, Ce-146/Se-88) | ersetzt durch Xe-139/Sr-94 und I-137/Y-96 |
+| Fach: „Helium-2“ (2 Protonen, 0 Neutronen) und Be-8 in `gleiches-element` | Fallen je Familie fest aus echten Kernen |
+| Fach und Laie: `dauerbetrieb` trivial, Faktoren in den Optionen, „Reaktor C“ in zwei Optionen | Optionen paaren B und C je zweimal mit „tiefer hinein“ und „heraus“; die Seite lehrt, was Regelstäbe tiefer und herausgezogen tun; Tabelle gedreht (passt bei 360 px) |
+| Laie: `gleiches-element` über die Elektronen der Hülle lösbar | Aufgabe zeigt nur die Kerne, größer gezeichnet; Bildschirmleser bekommen die Zahl der Kugeln je Sorte |
+| Laie: `ein-neutron-mehr` durch Ausschluss lösbar | ersetzt (ID bleibt) durch Fehler finden: Mias Angaben zu Cobalt-60, Optionen mit Fehlvorstellungen „Zahl im Namen“, „Kernteilchen = Elektronen“, „Massenzahl plus Protonen“ |
+| Laie: „Symbol: C“, „(C-14)“ und „Nuklid“ auf der Seite nie gebraucht | entfernt (Nuklid wird auf der Seite zur Halbwertszeit eingeführt, wo die Tabelle es braucht) |
+| Laie: „zähle“, obwohl der Text unter dem Bild die Zahlen nennt; „zähle die freien Neutronen“, obwohl die Bildunterschrift sie nennt | Auftrag: vergleichen, was gleich bleibt und was sich ändert; beobachten, wie viele Kerne es danach gibt |
+| Laie: „10 000-mal weiter“ unklar, Umbruch in der Zahl | „etwa 10 000-mal so groß wie der Kern“ mit geschütztem Leerzeichen; „Kohlenstoff‑14“ mit geschütztem Bindestrich |
+| Laie: Generation, Dauerbetrieb, „läuft aus“, Regelstäbe tiefer und heraus, Energieformen im Kraftwerk, warum Uran-238 nicht erklärt | je ein Satz in „Spaltung, Kettenreaktion und Kraftwerk“ |
+| Laie: gestrichelter Ring im Spaltungsbild unerklärt | Bildtext „schwingt (gestrichelter Ring)“ |
+| Laie: „86 Neutronen“ wurde nicht als Zahl gelesen; „Einheit: Massenzahl“ | Zahlenfelder der Komponenten lesen „+6“, „−2“, „6 e“, „137 Neutronen“, „1 000“; bei der Massenzahl keine Einheit |
+| Laie: Rückmeldungen in `bilanz` passten nicht zur Antwort (Protonen statt Neutronen, „ein Neutron hinein“ bei jeder Zahl) | eigene Rückmeldung für die Protonenzahl und für „1“; sonst der Gedanke der Seite |
+| Laie: Auswahl in `bauteile` bei 360 px abgeschnitten | kurze rechte Seiten („zu viele Neutronen“, „Drehung ohne Strom“ …) |
+
+Bewusst gelassen:
+
+| Aufgabe | Grund |
+|---|---|
+| `bilanz` | Der Prüfer löste alle drei Fragen mit „Teilchen bleiben erhalten“ und N = A − Z. Genau das ist der Gedanke der Seite (Kapitel 1 und Kernspaltung). Die naiven Löser ohne die Seite (Neutron von außen vergessen, freie Neutronen vergessen, „235 minus Bruchstück“, Hälfte der Massenzahl) liegen auf 100 % falsch. |
+| `kettenreaktion` | Nur lösbar, weil der Prüfer „Dauerbetrieb“ richtig erraten hat; „alle übrigen“ (der häufigste Fehler) fängt die Rückmeldung. |
+| `bauteile` | Turbine und Generator folgen aus der Energieumwandlung, der Voraussetzung der Seite; Regelstäbe und Moderator brauchen die Seite (Moderator riet der Prüfer 50:50). |
+| `regelstaebe` | Ohne die Seite falsch beantwortet („schnelle Neutronen treffen härter“). |
+
+### Kapitel 1 bis 5: übrige Seiten
+
+Laientests je Kapitel (fremde Sub-Agenten, Klasse 9/10, erst die Übungen ohne die Seite, dann die Seite bei 360 und 1280 px) und eine Fachprüfung der Kapitel 1 bis 3. Zwei frühe Läufe brachen am Nutzungslimit ab und wurden neu gestartet.
+
+| Fund | Behoben |
+|---|---|
+| Fach: Höhenstrahlung in „Natürliche radioaktive Quellen“, kommt nicht aus instabilen Kernen | Tabelle „Natürliche Strahlungsquellen“, Satz zur Höhenstrahlung |
+| Fach: „Wer bestrahlt wird, strahlt nicht“ stand nur im `scope` | Satz im Merke; `was-im-kern` (trivial) ersetzt durch den bestrahlten Apfel (ID bleibt) |
+| Fach und Laie: `kalium-anteil` war Abschreiben aus der Tabelle | Anteil anwenden: Kalium-40 in 140 g Kalium des Körpers, in mg |
+| Fach: Beta und Gamma „hinter Aluminium noch etwas, hinter Blei kaum“ gilt auch für reines Gamma | Aluminium senkt deutlich, aber nicht bis zur Nullrate; bei reinem Gamma kaum |
+| Fach: Kugelmodell zeigt alle drei Zerfälle an einem Kern | „ausgedacht, ein echter Kern zerfällt nur auf eine Art“ |
+| Fach: `beta-grenze` mehrdeutig | „Welche richtige Aussage … zeigt das Modell nicht?“ |
+| Fach: Cobalt-60 „etwa 5 Jahre“ gegen 5,3 in der Tabelle; „tausend Halbwertszeiten“; „10²¹ Kerne je Gramm“ | Beispiel mit Strontium-90 (29 Jahre); „zehn Halbwertszeiten“; „10²¹ bis 10²³“ |
+| Laie: Lineal der Abstandsaufgabe passte nicht zur Lösung (Kästen nicht über dem Abstand) | Fenster des Rohrs (linke Kante) über dem Abstand, Striche je cm, Lösung auf eine Nachkommastelle |
+| Laie: Startwert der Kurven oft über der obersten Zahl der Achse, unbeschriftet | Schrittweite der Achse geht im Startwert auf |
+| Laie: `drei-wuerfe` streut, Lösung nahm nur den mittleren Anteil, Werte schwer abzulesen | Würfelpunkte mit Wert; Anteil aus allen Würfen, aus dem letzten Wurf und der wahre Anteil zählen; Lösung ganzzahlig |
+| Laie: Lenas Tabelle (Americium) verriet `nach-1000-jahren` | Lenas Tabelle mit Strontium-90 |
+| Laie: Haken-Punkt im Röntgen-Urteil nannte „33 Tage“, die Lösung einer Rechenaufgabe | Zahl gestrichen |
+| Laie: Rückmeldungen nannten das Ergebnis (`nach-zwei-halbwertszeiten`, `zwei-stoffe`, `zaehlrate-mit-nullrate`, `radon-anteil`, `mias-fehler` „Das ist richtig“) | auf den Gedanken der Seite gekürzt |
+| Laie: Nullrate in der Rechnung nur als Satz | Beispiel 8 + 0,4 → 4 + 0,4 |
+| Laie: „abc“ oder leeres Feld gab „Bearbeite zuerst die Aufgabe.“ | `unanswered` der Komponenten: „Tippe eine Zahl mit Ziffern ein …“ oder „Wähle eine der Antworten aus.“ |
+| Laie: Technetium-99 (Abfall) gegen Technetium-99m (Medizin); „Bq“; „Nuklid“ vor der Erklärung; „wie oben“ im Übungsreiter | abgegrenzt; „Becquerel, Zerfälle je Sekunde“; „Nuklide (Atomsorten)“; Abschnitt beim Namen genannt |
+| Orchestrator: Werte nur in der Zeichnung sperren Blinde aus | Bildschirmleser bekommen Zeigerstand, Abstände, Werte der Kurven, Zahl der Kugeln |
+
+Bewusst gelassen (Runde 2):
+
+| Aufgabe | Grund |
+|---|---|
+| `kreuzfeuer-strahlen` | Löst der Prüfer mit Dreisatz, setzt dabei aber den Gedanken der Seite voraus (Anteile addieren sich im Tumor, je Weg ein Strahl). Naive Löser („mehr Strahlen, mehr Dosis“, „bleibt gleich“, „Tumordosis“) liegen auf 100 % falsch. |
+| `abklingzeit`, `lenas-fehler`, `nach-1000-jahren`, `rest-nach-zeit`, `unter-ein-prozent` | Halbieren ist die Voraussetzung aus Kapitel 3; die Aufgaben verlangen, die Zahl der Halbierungen aus Zeit oder Bruchteil zu bestimmen. |
+| `netto-ablesen` | Baustein ist das Ablesen; die Nullrate abzuziehen ist der Gedanke der Seite, „mit Quelle“ (naiv) liegt auf 100 % falsch. |
+| `strahlung-art`, `alpha-innen-aussen`, `warum-heiss`, `fusion-strom`, `offene-fragen`, `spaltung-oder-fusion` | Fehlvorstellungen als Optionen; der Prüfer löste sie mit Weltwissen eines Sprachmodells oder durch Ausschluss. |
+| `roentgen-urteil` | Urteil mit offenen Kriterien; mehr als ein Ergebnis ist richtig. |
+| `verbraucht`, `zehn-halbierungen`, `fusion-strom` (richtig/falsch) | nur zwei Antworten; sie bleiben als kurze Prüfung eines Satzes der Seite neben den Aufgaben mit Zahlen. |
+| `untersuchung-in-tagen` (weniger als 67 Aufgaben) | Der Vorrat ist die Liste der Untersuchungen mit BfS-Werten; mehr gibt die Quelle nicht her. |
+
+Für alle Apps gemeldet (Vorlage): Wörter brechen im Kästchen einer Reihenfolge bei 360 px mitten im Wort; „210.000“ mit Tausenderpunkt gilt in Zahlenfeldern von `generated` als falsch ohne Hinweis; Nummern über dem Vorrat springen ohne Hinweis an den Anfang.
+
+### Stand Runde 2
+
+Naive Löser: je `generated`-Block und je Art der Aufgabenkomponenten mehrere, jeder einzeln mindestens 70 % falsch auf den Nummern 1 bis 67; keine feste Antwort und nicht die größte Zahl trifft mehr als 30 %. Alter gespeicherter Stand: Der Explainer speichert keine Antworten der Übungen (nur Tutor-Wahl, Videos, Selbsteinschätzung), Übungen mit neuer Art brechen also nichts. 360 px mit fünf Nummern je geänderter Aufgabenkomponente: keine Überlappung, kein waagerechtes Scrollen.

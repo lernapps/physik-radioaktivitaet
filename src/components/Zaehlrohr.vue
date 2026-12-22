@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { zahl } from "./Zufall.ts";
 // Zählrohr: ein virtueller Versuch mit Quelle, Abschirmung und Abstand. Ein Zeigerinstrument zeigt die Zählrate in
 // Impulsen je Sekunde (gemittelt über etwa 5 s, der Zeiger braucht Zeit), ein Streifen zeigt jeden Impuls der letzten
 // 10 s an der Stelle, an der er kam. Die Impulse kommen zufällig, in Echtzeit nach der Uhr. Unter
@@ -165,7 +166,7 @@ const schirmBreite = (s: Schirm) => ({ ohne: 0, papier: 2, alu: 6, blei1: 10, bl
       :wert="wert"
       :bereich="bereich"
       titel="Impulse je Sekunde"
-      :beschreibung="`Zählratenmesser, Endausschlag ${bereich} Impulse je Sekunde. ${anschlag ? 'Der Zeiger steht am Anschlag.' : ''}`"
+      :beschreibung="`Zählratenmesser, Endausschlag ${bereich} Impulse je Sekunde. ${anschlag ? 'Der Zeiger steht am Anschlag.' : `Der Zeiger steht jetzt bei etwa ${zahl(wert, 1)}.`}`"
     />
     <p v-if="anschlag" class="hinweis" aria-live="polite">Der Zeiger steht am Anschlag.</p>
 

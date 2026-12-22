@@ -4,7 +4,7 @@
 // „Neue Aufgabe“ kommen vom Explainer. Sie zeigt nach „Prüfen“ nichts, was die Lösung verrät.
 import { computed, ref, watch, useId } from "vue";
 import Kugelbild from "./Kugelbild.vue";
-import { atomBild } from "./Kern.ts";
+import { haufen } from "./Kern.ts";
 import { generate } from "./KernAufgabe.ts";
 import type { Answer, Kasten } from "./KernAufgabe.ts";
 import { lesen } from "./Zufall.ts";
@@ -44,14 +44,16 @@ function eingabe(e: Event): void {
   emit("answer", wahl.value);
 }
 
+// Nur die Kerne, ohne Hülle: Das Element liest man an den Protonen ab, nicht an den Elektronen
 const atome = computed(() =>
   task.value.atome.map((a) => ({
     ...a,
-    bild: atomBild(a.p, a.n, { x: 100, y: 100 }, [56, 84]),
+    bild: haufen(a.p, a.n).map((k) => ({ ...k, x: 50 + k.x, y: 50 + k.y })),
   })),
 );
 const zeilen = (k: Kasten): string[] => {
   const z: string[] = [];
+  if (k.a !== undefined) z.push(`Massenzahl ${k.a}`);
   if (k.p !== undefined) z.push(`${k.p} Protonen`);
   if (k.n !== undefined) z.push(`${k.n} Neutronen`);
   if (k.zeile) z.push(k.zeile);
@@ -69,16 +71,15 @@ const beschreibung = computed(
 
     <div v-if="task.art === 'element'" class="atome">
       <figure v-for="a in atome" :key="a.name" class="atom">
-        <figcaption>Atom {{ a.name }}</figcaption>
+        <figcaption>Kern {{ a.name }}</figcaption>
         <Kugelbild
-          :kugeln="a.bild.kugeln"
-          :ringe="a.bild.ringe"
-          :breite="200"
-          :hoehe="200"
-          :beschreibung="`Atom ${a.name} aus Kugeln: Kern mit Protonen und Neutronen, Hülle mit Elektronen. Zähle die Kugeln im Bild.`"
+          :kugeln="a.bild"
+          :breite="100"
+          :hoehe="100"
+          :beschreibung="`Kern ${a.name} aus Kugeln: ${a.p} Kugeln mit Pluszeichen und ${a.n} offene Kugeln.`"
         />
       </figure>
-      <p class="legende">Kugel mit + ist ein Proton, offene Kugel ein Neutron, kleiner Ring mit − ein Elektron.</p>
+      <p class="legende">Kugel mit + ist ein Proton, offene Kugel ein Neutron.</p>
     </div>
 
     <ul v-else class="kaesten" :aria-label="beschreibung">
@@ -99,7 +100,7 @@ const beschreibung = computed(
       </label>
     </fieldset>
     <label v-else class="zahl">
-      <span>Deine Antwort (Einheit: {{ task.einheit }})</span>
+      <span>Deine Antwort{{ task.einheit ? ` (Einheit: ${task.einheit})` : "" }}</span>
       <input type="text" inputmode="numeric" autocomplete="off" :value="text" @input="eingabe" />
     </label>
   </div>

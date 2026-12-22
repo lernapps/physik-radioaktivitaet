@@ -101,6 +101,8 @@ export interface Kurve {
   linieY?: number;
   /** Nur den letzten Punkt mit seinem Wert beschriften. */
   letzterWert: boolean;
+  /** Jeden Punkt mit seinem Wert beschriften (gezählte Würfel). */
+  alleWerte?: boolean;
 }
 
 /** Die glatte Kurve N0 · 2^(−t/T) als Punkte. */

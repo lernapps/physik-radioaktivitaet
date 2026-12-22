@@ -43,7 +43,7 @@ blocks:
 
           So liest du die Halbwertszeit ab: Suche auf der senkrechten Achse die Hälfte des **Startwerts**. Das ist nicht immer die Zahl 50. Geh waagerecht zur Kurve und von dort senkrecht nach unten zur Zeitachse.
       - type: table
-        caption: Halbwertszeiten einiger Nuklide, gerundet (Quellen unter der Tabelle)
+        caption: Halbwertszeiten einiger Nuklide (Atomsorten), gerundet (Quellen unter der Tabelle)
         header: ["Nuklid", "Halbwertszeit"]
         rowHeaders: true
         rows:
@@ -67,7 +67,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Sekunde zerfallen oder erst nach tausend Halbwertszeiten. Die Würfel sind ein Modell des Zufalls, keine Messung.
+              Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Sekunde zerfallen oder erst nach zehn Halbwertszeiten. Die Würfel sind ein Modell des Zufalls, keine Messung.
   - type: section
     id: uebung
     title: Übung
@@ -95,7 +95,7 @@ blocks:
           - answer: 0
             message: Die zweite Halbwertszeit halbiert den Rest, nicht den Start. Von der Hälfte bleibt wieder die Hälfte.
           - answer: 50
-            message: Die Hälfte war schon nach einer Halbwertszeit da. Nach der zweiten wird dieser Rest noch einmal halbiert.
+            message: Das ist der Rest nach einer Halbwertszeit. Überlege, was in der zweiten Halbwertszeit mit diesem Rest geschieht.
           - answer: 33
             message: Zähle die Halbierungen, nicht die Hälften. Zwei Halbierungen geben ein Viertel.
         explanation: Nach jeder Halbwertszeit wird der Rest halbiert. Nach zwei Halbwertszeiten ist ein Viertel übrig.
@@ -104,14 +104,14 @@ blocks:
         component: WuerfelAufgabe
         props:
           art: vergleich
-          frage: Zwei Proben zerfallen. Welche hat die größere Halbwertszeit?
+          frage: Zwei Proben zerfallen. Wie groß ist die Halbwertszeit von Probe B im Vergleich zu der von Probe A?
         examples:
           accepted:
-            - { answer: gleich, seed: 1 }
-            - { answer: A, seed: 2 }
+            - { answer: drittel, seed: 1 }
+            - { answer: halb, seed: 2 }
           rejected:
-            - { answer: A, seed: 1 }
-            - { answer: B, seed: 2 }
+            - { answer: halb, seed: 1 }
+            - { answer: gleich, seed: 2 }
       - type: single-choice
         id: groessere-probe
         text: Du hast 1 g und 100 g Iod-131. Wie sind ihre Halbwertszeiten?
@@ -161,7 +161,7 @@ blocks:
         options:
           - text: Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten.
             correct: false
-            info: Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
+            info: Wie lange ein Stoff strahlt, ist nicht dasselbe wie seine Strahlung je Sekunde. Vergleiche die Halbwertszeiten in der Tabelle.
           - text: Beide gleich stark, denn beide Proben haben gleich viele Kerne.
             correct: false
             info: Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.

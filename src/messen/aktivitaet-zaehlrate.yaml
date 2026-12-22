@@ -11,9 +11,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt schon, dass radioaktive Strahlung aus instabilen Kernen kommt.
+          Nach dieser Seite kannst du Aktivität und Zählrate unterscheiden und Zählraten mit einem Zählrohr deuten. Du weißt, dass Strahlung aus instabilen Kernen kommt.
 
-          Das Zählrohr misst Strahlung. Der Zeiger zeigt die **Zählrate**: wie viele Impulse, also kurze Stromstöße, das Rohr je Sekunde meldet. Jeder Strich im Streifen darunter ist ein Impuls, die letzten 10 Sekunden sind zu sehen. Starte mit „ohne Quelle“. Wechsle dann zur Strahlungsquelle. Ändere den Abstand mit dem Regler und den Messbereich mit den Knöpfen. Der Zeiger mittelt über etwa 5 Sekunden und braucht darum Zeit, bis er steht.
+          Stell dir vor, du stehst mit einem Zählrohr in einem Keller. Es knackt ab und zu, obwohl keine Strahlungsquelle da ist. Woher kommt das?
+
+          Oben siehst du Quelle, Rohr und Lineal. Der Zeiger zeigt die **Zählrate**: wie viele Impulse, also kurze Stromstöße, das Rohr je Sekunde meldet. Jeder Strich im Streifen ist ein Impuls der letzten 10 Sekunden. Unter „Probe“ wählst du „ohne Quelle“ oder die Strahlungsquelle, mit dem Regler den Abstand, unter „Messbereich“ das Ende der Skala. Der Zeiger braucht etwa 5 Sekunden, bis er steht. Starte mit „ohne Quelle“.
       - type: vue-component
         id: zaehlrohr-ausprobieren
         component: Zaehlrohr
@@ -36,7 +38,7 @@ blocks:
 
           Die **Aktivität** einer Probe ist etwas anderes: die Zahl ihrer Kernzerfälle je Sekunde, gemessen in Becquerel (Bq). 1 Bq heißt ein Zerfall je Sekunde. Eine Probe sendet Strahlung in alle Richtungen. Das Rohr trifft nur einen Teil davon, darum ist die Zählrate kleiner als die Aktivität. Im größeren Abstand trifft es noch weniger: Im doppelten Abstand ist es ein Viertel, im dreifachen ein Neuntel.
 
-          Auch ohne Quelle zählt das Rohr, etwa 0,3 bis 0,5 Impulse je Sekunde. Das ist die **Nullrate**, sie kommt aus der Umgebung und aus der Höhenstrahlung. Sie steckt in jeder Messung mit Quelle. Der Versuch ist vereinfacht: Alpha-Teilchen kommen in Luft nur 4 cm weit, und näher als 2 cm geht das Rohr nicht heran.
+          Auch ohne Quelle zählt das Rohr, etwa 0,3 bis 0,5 Impulse je Sekunde. Das ist die **Nullrate**, sie kommt aus der Umgebung und aus der Höhenstrahlung. Sie steckt in jeder Messung mit Quelle. Der Versuch ist vereinfacht: Näher als 2 cm geht das Rohr nicht heran.
       - type: formula
         formula: 'Z_{\text{netto}} = Z_{\text{mit}} - Z_0'
       - type: text
@@ -55,6 +57,9 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: text
+        text: |
+          Stell dir vor, du hast nur Fotos von den Zeigern gemacht. Hier liest du die Zählrate an Zeigerinstrumenten ab, wie beim Zählrohr im Abschnitt „Zählrohr ausprobieren“. Über jedem Instrument steht, was es gemessen hat. „Neue Aufgabe“ gibt dir andere Zeigerstellungen.
       - type: vue-component
         id: netto-ablesen
         component: ZaehlrohrAufgabe
@@ -74,9 +79,10 @@ blocks:
           frage: Das Zählrohr wird von der Quelle weiter weggerückt, vom ersten zum zweiten Abstand der Zeichnung. Was zeigt es dann? Gib die Zählrate in Impulsen je Sekunde an, ungefähr und auf eine Nachkommastelle.
         examples:
           accepted:
-            - { answer: 1.1, seed: 1 }
+            - { answer: 1.5, seed: 1 }
           rejected:
-            - { answer: 3, seed: 1 }
+            - { answer: 3.8, seed: 1 }
+            - { answer: 1.25, seed: 1 }
       - type: single-choice
         id: mias-messung
         text: "Mia misst mit dem Zählrohr an ihrer Probe netto 3,8 Impulse je Sekunde. Sie sagt: Die Aktivität der Probe ist 3,8 Bq. Was stimmt nicht?"
@@ -100,7 +106,7 @@ blocks:
         options:
           - text: Sie hat die Impulse durch die Zeit geteilt.
             correct: false
-            info: Das ist richtig. Eine Rate ist eine Zahl je Sekunde.
+            info: Durch die Zeit zu teilen war kein Fehler. Eine Rate ist eine Zahl je Sekunde.
           - text: Sie hat die Nullrate nicht abgezogen.
             correct: true
             info: In den 52 Impulsen stecken die 4 Impulse der Umgebung. Sie gehören nicht zur Quelle.

@@ -1,0 +1,21 @@
+# Fälle für abklingzeit: ein Stoff aus der Tabelle der Seite (Halbwertszeit t in Jahren, auf zwei Stellen gerundet, Quelle: Nuklidtabellen), ein Bruchteil (text, n = Zahl der Halbierungen, nenner), jahre = n mal t.
+- { name: Strontium-90, t: 29, text: ein Achtel, n: 3, nenner: 8, jahre: 87 }
+- { name: Strontium-90, t: 29, text: ein Sechzehntel, n: 4, nenner: 16, jahre: 116 }
+- { name: Strontium-90, t: 29, text: ein Zweiunddreißigstel, n: 5, nenner: 32, jahre: 145 }
+- { name: Strontium-90, t: 29, text: ein Vierundsechzigstel, n: 6, nenner: 64, jahre: 174 }
+- { name: Cäsium-137, t: 30, text: ein Achtel, n: 3, nenner: 8, jahre: 90 }
+- { name: Cäsium-137, t: 30, text: ein Sechzehntel, n: 4, nenner: 16, jahre: 120 }
+- { name: Cäsium-137, t: 30, text: ein Zweiunddreißigstel, n: 5, nenner: 32, jahre: 150 }
+- { name: Cäsium-137, t: 30, text: ein Vierundsechzigstel, n: 6, nenner: 64, jahre: 180 }
+- { name: Americium-241, t: 430, text: ein Achtel, n: 3, nenner: 8, jahre: 1290 }
+- { name: Americium-241, t: 430, text: ein Sechzehntel, n: 4, nenner: 16, jahre: 1720 }
+- { name: Americium-241, t: 430, text: ein Zweiunddreißigstel, n: 5, nenner: 32, jahre: 2150 }
+- { name: Americium-241, t: 430, text: ein Vierundsechzigstel, n: 6, nenner: 64, jahre: 2580 }
+- { name: Plutonium-239, t: 24000, text: ein Achtel, n: 3, nenner: 8, jahre: 72000 }
+- { name: Plutonium-239, t: 24000, text: ein Sechzehntel, n: 4, nenner: 16, jahre: 96000 }
+- { name: Plutonium-239, t: 24000, text: ein Zweiunddreißigstel, n: 5, nenner: 32, jahre: 120000 }
+- { name: Plutonium-239, t: 24000, text: ein Vierundsechzigstel, n: 6, nenner: 64, jahre: 144000 }
+- { name: Technetium-99, t: 210000, text: ein Achtel, n: 3, nenner: 8, jahre: 630000 }
+- { name: Technetium-99, t: 210000, text: ein Sechzehntel, n: 4, nenner: 16, jahre: 840000 }
+- { name: Technetium-99, t: 210000, text: ein Zweiunddreißigstel, n: 5, nenner: 32, jahre: 1050000 }
+- { name: Technetium-99, t: 210000, text: ein Vierundsechzigstel, n: 6, nenner: 64, jahre: 1260000 }

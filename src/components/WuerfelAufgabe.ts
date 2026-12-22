@@ -30,11 +30,18 @@ export interface Task {
 const EINHEITEN = ["Tage", "Stunden", "Minuten", "Jahre"] as const;
 
 /** Eine Kurve mit passenden Achsen. */
+/** Ein Schritt der senkrechten Achse, der im Startwert aufgeht: Der Startwert steht dann beschriftet an der Achse. */
+function schrittMitStart(n0: number): number {
+  return (
+    [10, 20, 25, 40, 50, 60, 80, 100].find((t) => n0 % t === 0 && n0 / t >= 3 && n0 / t <= 6) ?? schrittFuer(n0, 5)
+  );
+}
+
 function kurve(teil: Partial<Kurve> & Pick<Kurve, "name" | "punkte" | "xMax" | "yMax">): Kurve {
   return {
     gezaehlt: false,
     xSchritt: teil.xMax > 12 ? 2 : 1,
-    ySchritt: schrittFuer(teil.yMax, 5),
+    ySchritt: schrittMitStart(teil.yMax),
     xEinheit: "Zeit",
     yEinheit: "Anzahl",
     letzterWert: false,
@@ -50,7 +57,7 @@ export const VORAUS = 3;
 
 function prognose(seed: number): Task {
   const next = zufall(seed);
-  const n0 = wahl(next, [100, 120, 150, 200, 240]);
+  const n0 = wahl(next, [80, 100, 150, 200, 300, 400]);
   const seiten = wahl(next, [3, 4, 5]);
   const t = halbwertszeit(seiten);
   const k = Math.max(3, Math.round(t * (0.9 + 0.9 * next())));
@@ -70,14 +77,23 @@ function prognose(seed: number): Task {
         xEinheit: "Würfe",
         yEinheit: "übrige Würfel",
         letzterWert: true,
+        alleWerte: true,
       }),
     ],
     // die Lösung folgt den Punkten der Kurve (gleichbleibender Anteil, aus Start und Stand nach k Würfen); die wahre Erwartung gilt auch
-    richtig: rest * (rest / n0) ** (VORAUS / k),
+    richtig: Math.round(rest * (rest / n0) ** (VORAUS / k)),
     eingabe: "zahl",
     optionen: [],
     einheit: "Würfel",
-    daten: { n0, seiten, k, rest, davor, wahr: rest * bleibt(seiten) ** VORAUS },
+    daten: {
+      n0,
+      seiten,
+      k,
+      rest,
+      davor,
+      wahr: rest * bleibt(seiten) ** VORAUS,
+      letzter: rest * (rest / davor) ** VORAUS,
+    },
   };
 }
 
@@ -117,43 +133,65 @@ function ablesen(seed: number): Task {
 // ---------------------------------------------------------------------------------------------------------------
 // Vergleich: zwei Proben, welche hat die größere Halbwertszeit
 
-const VERGLEICH_FAELLE = ["gleich", "umgekehrt", "gleich", "umgekehrt", "normal"] as const;
-type VergleichFall = (typeof VERGLEICH_FAELLE)[number];
-
-/** [Start A, T A, Start B, T B]: so, dass die steilere Kurve am Anfang nicht die mit der kleineren Halbwertszeit ist. */
-const VERGLEICH: Record<VergleichFall, readonly (readonly [number, number, number, number])[]> = {
+/** Das Verhältnis der Halbwertszeiten, Probe B zu Probe A, als Antwort. */
+type Verhaeltnis = "drittel" | "halb" | "gleich" | "doppelt" | "dreifach";
+const VERHAELTNISSE: Verhaeltnis[] = ["drittel", "halb", "gleich", "doppelt", "dreifach"];
+const FAKTOR_V: Record<Verhaeltnis, number> = { drittel: 1 / 3, halb: 1 / 2, gleich: 1, doppelt: 2, dreifach: 3 };
+const TEXT_V: Record<Verhaeltnis, string> = {
+  drittel: "Die Halbwertszeit von B ist ein Drittel der von A.",
+  halb: "Die Halbwertszeit von B ist halb so groß wie die von A.",
+  gleich: "Die Halbwertszeit von B ist so groß wie die von A.",
+  doppelt: "Die Halbwertszeit von B ist doppelt so groß wie die von A.",
+  dreifach: "Die Halbwertszeit von B ist dreimal so groß wie die von A.",
+};
+/** [T A, T B] in ganzen Zeiteinheiten je Verhältnis. */
+const PAARE: Record<Verhaeltnis, readonly (readonly [number, number])[]> = {
+  drittel: [
+    [3, 1],
+    [6, 2],
+  ],
+  halb: [
+    [2, 1],
+    [4, 2],
+    [6, 3],
+  ],
   gleich: [
-    [200, 3, 60, 3],
-    [160, 2, 80, 2],
-    [240, 4, 100, 4],
-    [120, 3, 40, 3],
-    [180, 4, 60, 4],
-    [100, 2, 40, 2],
+    [2, 2],
+    [3, 3],
+    [4, 4],
   ],
-  umgekehrt: [
-    [200, 4, 80, 2],
-    [240, 5, 100, 3],
-    [160, 4, 60, 2],
-    [180, 5, 80, 3],
-    [200, 5, 60, 2],
-    [240, 4, 120, 3],
+  doppelt: [
+    [1, 2],
+    [2, 4],
+    [3, 6],
   ],
-  normal: [
-    [100, 2, 100, 4],
-    [120, 2, 120, 3],
-    [160, 3, 160, 5],
-    [80, 2, 80, 4],
+  dreifach: [
+    [1, 3],
+    [2, 6],
   ],
 };
+const STARTS = [60, 80, 100, 160, 200, 240] as const;
+
+/** Das Verhältnis, das zu einem Zahlenverhältnis am nächsten liegt (auf der Skala der Faktoren). */
+const naechstes = (faktor: number): Verhaeltnis =>
+  VERHAELTNISSE.reduce((a, b) =>
+    Math.abs(Math.log(FAKTOR_V[b] / faktor)) < Math.abs(Math.log(FAKTOR_V[a] / faktor)) ? b : a,
+  );
 
 function vergleich(seed: number): Task {
   const next = zufall(seed);
-  const fall = VERGLEICH_FAELLE[(seed - 1) % VERGLEICH_FAELLE.length] as VergleichFall;
-  const [a0, ta0, b0, tb0] = wahl(next, VERGLEICH[fall]);
-  const tauschen = next() < 0.5;
-  const [na, ta, nb, tb] = tauschen ? [b0, tb0, a0, ta0] : [a0, ta0, b0, tb0];
+  // die Verhältnisse wechseln mit der Nummer: jedes kommt gleich oft vor
+  const v = VERHAELTNISSE[(seed - 1) % VERHAELTNISSE.length] as Verhaeltnis;
+  const [ta, tb] = wahl(next, PAARE[v]);
+  // die Startwerte verschieden, und die größere Probe ist nicht immer die mit der größeren Halbwertszeit
+  const na = wahl(next, STARTS);
+  // deutlich verschieden: mindestens doppelt so groß
+  const nb = wahl(
+    next,
+    STARTS.filter((n) => n >= 2 * na || 2 * n <= na),
+  );
   const einheit = wahl(next, EINHEITEN);
-  const xMax = Math.ceil(3.6 * Math.max(ta, tb));
+  const xMax = Math.ceil(3.2 * Math.max(ta, tb));
   const mach = (name: string, n: number, t: number) =>
     kurve({
       name: `Probe ${name}`,
@@ -167,15 +205,11 @@ function vergleich(seed: number): Task {
   return {
     art: "vergleich",
     kurven: [mach("A", na, ta), mach("B", nb, tb)],
-    richtig: ta === tb ? "gleich" : ta > tb ? "A" : "B",
+    richtig: v,
     eingabe: "wahl",
-    optionen: [
-      { wert: "A", text: "Probe A hat die größere Halbwertszeit." },
-      { wert: "B", text: "Probe B hat die größere Halbwertszeit." },
-      { wert: "gleich", text: "Beide Proben haben dieselbe Halbwertszeit." },
-    ],
+    optionen: VERHAELTNISSE.map((w) => ({ wert: w, text: TEXT_V[w] })),
     einheit: "",
-    daten: { nA: na, tA: ta, nB: nb, tB: tb, einheit, fall },
+    daten: { nA: na, tA: ta, nB: nb, tB: tb, einheit },
   };
 }
 
@@ -245,7 +279,11 @@ export function check(task: Task, answer: Answer): boolean {
   if (typeof answer !== "number" || !Number.isFinite(answer)) return false;
   if (task.art === "ablesen") return Math.abs(answer - task.richtig) <= 0.35;
   if (task.art === "prognose")
-    return nahe(answer, task.richtig, 0.12, 2) || nahe(answer, Number(task.daten["wahr"]), 0.12, 2);
+    // der Anteil aus allen Würfen, der wahre Anteil und der Anteil des letzten Wurfs zählen
+    return (
+      ["wahr", "letzter"].some((k) => nahe(answer, Number(task.daten[k]), 0.12, 2)) ||
+      nahe(answer, task.richtig, 0.12, 2)
+    );
   return nahe(answer, task.richtig, 0.12, 2);
 }
 
@@ -262,22 +300,35 @@ export function wrong(task: Task): Answer {
  * zuletzt; die Hälfte ist die Zahl 50; die steilere Kurve zerfällt schneller und hat die kleinere Halbwertszeit; wer
  * das Kreuz auf die Kurve setzt, hat richtig abgelesen.
  */
-export function naiv(task: Task): Answer {
+export function naive(task: Task): Answer[] {
   const d = task.daten;
   switch (task.art) {
     case "prognose":
-      return Math.max(0, Number(d["rest"]) - VORAUS * (Number(d["davor"]) - Number(d["rest"])));
+      return [Math.max(0, Number(d["rest"]) - VORAUS * (Number(d["davor"]) - Number(d["rest"])))];
     case "ablesen":
-      return Math.log2(Number(d["n0"]) / 50) * Number(d["t"]);
+      return [Math.log2(Number(d["n0"]) / 50) * Number(d["t"])];
     case "vergleich": {
-      const sa = Number(d["nA"]) / Number(d["tA"]);
-      const sb = Number(d["nB"]) / Number(d["tB"]);
-      return sa > sb ? "B" : sa < sb ? "A" : "gleich";
+      const nA = Number(d["nA"]);
+      const nB = Number(d["nB"]);
+      const tA = Number(d["tA"]);
+      const tB = Number(d["tB"]);
+      // bis zur Zahl 50 abgelesen statt bis zur Hälfte des eigenen Startwerts
+      const bis50 = (n: number, t: number) => Math.max(0.1, t * Math.log2(n / 50));
+      return [
+        // „die größere Probe hält länger“: das Verhältnis der Startwerte
+        naechstes(nB / nA),
+        naechstes(bis50(nB, tB) / bis50(nA, tA)),
+        // „die steilere Kurve hat die kleinere Halbwertszeit“: Abfall am Anfang verglichen
+        naechstes(nA / tA / (nB / tB)),
+      ];
     }
     default:
-      return "richtig";
+      return ["richtig"];
   }
 }
+
+/** Die Antwort nach der ersten Alltagsregel. */
+export const naiv = (task: Task): Answer => naive(task)[0] as Answer;
 
 export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
@@ -292,11 +343,11 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         ? "Du hast bei der Zahl 50 abgelesen. Die Halbwertszeit ist die Zeit, in der der Startwert auf die Hälfte sinkt, und die Hälfte hängt vom Startwert ab."
         : "Such zuerst den Startwert an der senkrechten Achse und halbiere ihn. Lies dann an der Kurve ab, nach welcher Zeit dieser halbe Wert erreicht ist.";
     case "vergleich":
-      if (answer === "gleich")
-        return "Prüfe es für jede Probe einzeln: Halbiere ihren eigenen Startwert und lies ab, wie lange das dauert.";
-      return falsch
-        ? "Du hast nach der Steilheit der Kurve entschieden. Eine größere Probe fällt am Anfang steiler, auch bei gleicher Halbwertszeit. Entscheidend ist, wie lange die Halbierung dauert."
-        : "Halbiere für jede Probe ihren eigenen Startwert und lies ab, wie lange das dauert. Dann vergleiche die beiden Zeiten.";
+      if (answer === naive(task)[0] && answer !== naive(task)[2])
+        return "Du hast nach den Startwerten entschieden. Wie viele Kerne eine Probe hat, sagt nichts über ihre Halbwertszeit. Entscheidend ist, wie lange die Halbierung dauert.";
+      if (answer === naive(task)[2])
+        return "Du hast nach der Steilheit der Kurve entschieden. Eine größere Probe fällt am Anfang steiler, auch bei gleicher Halbwertszeit. Entscheidend ist, wie lange die Halbierung dauert.";
+      return "Halbiere für jede Probe ihren eigenen Startwert und lies ab, wie lange das dauert. Dann vergleiche die beiden Zeiten.";
     default:
       return answer === "richtig"
         ? "Prüfe, wo das Kreuz an der senkrechten Achse steht, und vergleiche das mit der Hälfte des Startwerts."
@@ -363,7 +414,7 @@ const ABOUT: Record<Art, { task: string; mistake: string }> = {
     mistake: "Bei der Zahl 50 statt bei der Hälfte des Startwerts abgelesen.",
   },
   vergleich: {
-    task: "Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, welche Probe die größere Halbwertszeit hat, oder „gleich“.",
+    task: "Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, wie groß die Halbwertszeit von Probe B im Vergleich zu der von A ist: ein Drittel, halb so groß, gleich, doppelt oder dreimal so groß.",
     mistake:
       "Nach der Steilheit entschieden: Die größere Probe fällt am Anfang steiler, ohne dass die Halbwertszeit kleiner ist.",
   },
@@ -383,3 +434,9 @@ export const about = {
     "Richtig ist, was die Rechnung aus Zerfall.ts ergibt: der Anteil der übrigen Würfel, die Zeit bis zur Hälfte des Startwerts, der Vergleich der Zeiten bis zur Hälfte, die Lage des Kreuzes.",
   mistakes: ARTEN.map((a) => ABOUT[a].mistake),
 };
+
+/** Die Meldung, wenn die Antwort fehlt oder keine Zahl ist. */
+export const unanswered = (props: Props, _lang: string): string =>
+  (["prognose", "ablesen"] as string[]).includes(props.art)
+    ? "Tippe eine Zahl mit Ziffern ein, zum Beispiel 12 oder 2,5."
+    : "Wähle eine der Antworten aus.";

@@ -3,7 +3,7 @@
 // Aufbau, nicht im Aufgabentext. Die Geräte zeigen Zeiger und Skala, keine Zahl.
 import { SCHIRMNAME, zaehlrate } from "./Zaehlen.ts";
 import type { Schirm, Strahlung } from "./Zaehlen.ts";
-import { nahe, wahl, zahl, zufall } from "./Zufall.ts";
+import { mische, nahe, wahl, zahl, zufall } from "./Zufall.ts";
 
 export type Art = "quelle" | "messreihe" | "netto" | "abstand";
 export const ARTEN: Art[] = ["quelle", "messreihe", "netto", "abstand"];
@@ -99,7 +99,7 @@ function messreihe(seed: number): Task {
 // Netto: die Zählrate der Quelle allein, mit der Nullrate gemessen
 
 const NULL_WERTE = [0.3, 0.4, 0.5] as const;
-const NETTO_WERTE = [0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2] as const;
+const NETTO_WERTE = [0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.2, 2.4] as const;
 
 function netto(seed: number): Task {
   const next = zufall(seed);
@@ -126,7 +126,11 @@ function netto(seed: number): Task {
 
 const D1 = [2, 3, 4] as const;
 const FAKTOR = [2, 3] as const;
-const NET1 = [1.2, 1.6, 2.0, 2.4, 2.8] as const;
+/** Die Zählrate der Quelle allein im ersten Abstand: am Messbereich 30 abzulesen. */
+const NET1 = [4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16] as const;
+
+/** Wie genau eine Vorhersage aus abgelesenen Zeigern sein muss: 0,15 oder 6 % (der Messbereich 30 ist grob). */
+const abstandNahe = (a: number, b: number): boolean => nahe(a, b, 0.06, 0.15);
 
 interface AbstandFall {
   d1: number;
@@ -135,7 +139,7 @@ interface AbstandFall {
   brutto1: number;
   antwort: number;
 }
-/** Alle Fälle, in denen die Alltagsregeln (halber Wert, Nullrate vergessen) deutlich danebenliegen. */
+/** Alle Fälle, in denen die Alltagsregeln (halber Wert, Nullrate mit geteilt) deutlich danebenliegen. */
 function abstandFaelle(): AbstandFall[] {
   const liste: AbstandFall[] = [];
   for (const d1 of D1)
@@ -143,17 +147,17 @@ function abstandFaelle(): AbstandFall[] {
       for (const nullrate of NULL_WERTE)
         for (const net of NET1) {
           const brutto1 = Math.round((nullrate + net) * 10) / 10;
-          if (brutto1 > 2.9) continue;
-          const antwort = Math.round((nullrate + net / f ** 2) * 100) / 100;
-          if (Math.abs(antwort - brutto1 / f) < 0.28 || Math.abs(antwort - net / f ** 2) < 0.28) continue;
+          const antwort = Math.round((nullrate + net / f ** 2) * 10) / 10;
+          if (abstandNahe(brutto1 / f, antwort) || abstandNahe(brutto1 / f ** 2, antwort)) continue;
           liste.push({ d1, d2: d1 * f, nullrate, brutto1, antwort });
         }
   return liste;
 }
-const ABSTAND_FAELLE = abstandFaelle();
+// fest gemischt: die Nummern 1 bis 67 sind lauter verschiedene Fälle
+const ABSTAND_FAELLE = mische(zufall(42), abstandFaelle());
 
 function abstand(seed: number): Task {
-  const f = wahl(zufall(seed), ABSTAND_FAELLE);
+  const f = ABSTAND_FAELLE[(seed - 1) % ABSTAND_FAELLE.length] as AbstandFall;
   return {
     art: "abstand",
     richtig: f.antwort,
@@ -163,7 +167,7 @@ function abstand(seed: number): Task {
     daten: { d1: f.d1, d2: f.d2, nullrate: f.nullrate, brutto1: f.brutto1 },
     anzeigen: [
       { titel: "ohne Quelle", wert: f.nullrate, bereich: 3 },
-      { titel: "mit Quelle im ersten Abstand", wert: f.brutto1, bereich: 3 },
+      { titel: "mit Quelle im ersten Abstand", wert: f.brutto1, bereich: 30 },
     ],
     staerke: 1,
     aufbau: { d1: f.d1, d2: f.d2 },
@@ -186,10 +190,11 @@ export function generate(seed: number, props?: Props): Task {
   }
 }
 
-/** Ob die Antwort richtig ist. Zahlen: innerhalb von 0,12 Impulsen je Sekunde (Ablesen am Zeiger). */
+/** Ob die Antwort richtig ist. Zahlen: innerhalb von 0,12 Impulsen je Sekunde (Ablesen am Zeiger), beim Abstand 0,15 oder 6 %. */
 export function check(task: Task, answer: Answer): boolean {
   if (typeof task.richtig === "string") return answer === task.richtig;
   if (typeof answer !== "number" || !Number.isFinite(answer)) return false;
+  if (task.art === "abstand") return abstandNahe(answer, task.richtig);
   return nahe(answer, task.richtig, 0, 0.12);
 }
 
@@ -201,21 +206,28 @@ export function wrong(task: Task): Answer {
 }
 
 /**
- * Die Antwort, die ein Mensch nach einer Alltagsregel gibt, ohne die Seite: Die gefährlichste Strahlung ist Gamma; die
- * Anzeige ist die Zählrate der Quelle; im doppelten Abstand ist es halb so viel.
+ * Die Antworten, die ein Mensch nach Alltagsregeln gibt, ohne die Seite. Die erste ist `naiv`.
+ * - quelle, messreihe: „die gefährlichste Strahlung ist Gamma“; „die bekannteste ist Alpha“.
+ * - netto: „die Anzeige mit Quelle ist die Zählrate der Quelle“; „der Unterschied geschätzt als halbe Anzeige“.
+ * - abstand: „doppelter Abstand, halber Wert“; „ein Viertel, aber die Nullrate mit geviertelt“.
  */
-export function naiv(task: Task): Answer {
+export function naive(task: Task): Answer[] {
   const d = task.daten;
   switch (task.art) {
     case "quelle":
     case "messreihe":
-      return "gamma";
+      return ["gamma", "alpha"];
     case "netto":
-      return Number(d["brutto"]);
-    default:
-      return Number(d["brutto1"]) / (Number(d["d2"]) / Number(d["d1"]));
+      return [Number(d["brutto"]), Math.round(Number(d["brutto"]) * 5) / 10];
+    default: {
+      const f = Number(d["d2"]) / Number(d["d1"]);
+      return [Number(d["brutto1"]) / f, Number(d["brutto1"]) / (f * f)];
+    }
   }
 }
+
+/** Die Antwort nach der ersten Alltagsregel. */
+export const naiv = (task: Task): Answer => naive(task)[0] as Answer;
 
 export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
   if (check(task, answer)) return undefined;
@@ -234,7 +246,7 @@ export function reason(task: Task, answer: Answer, _props?: Props, _lang?: strin
         ? "Das ist die Zählrate mit Quelle. Sie enthält die Nullrate, denn das Zählrohr zählt auch ohne Quelle. Lies erst die Messung ohne Quelle ab."
         : "Lies beide Zeiger ab und rechne mit der Nullrate: Das Zählrohr zeigt die Quelle und die Nullrate zusammen.";
     default:
-      return answer === naiv(task)
+      return abstandNahe(Number(answer), Number(naiv(task)))
         ? "Die Zählrate sinkt nicht gleichmäßig mit dem Abstand. Im doppelten Abstand verteilt sich die Strahlung auf die vierfache Fläche. Und die Nullrate bleibt gleich."
         : "Zieh zuerst die Nullrate ab. Rechne dann mit dem Abstand: Die Quelle allein sinkt mit dem Quadrat des Abstandsverhältnisses. Zähle am Ende die Nullrate wieder dazu.";
   }
@@ -306,3 +318,9 @@ export const about = {
     "Richtig ist, was die Rechnung aus Zaehlen.ts ergibt: welche Schirme die Strahlungsart aufhalten, die Zählrate ohne Nullrate, die Abnahme mit dem Quadrat des Abstands.",
   mistakes: ARTEN.map((a) => ABOUT[a].mistake),
 };
+
+/** Die Meldung, wenn die Antwort fehlt oder keine Zahl ist. */
+export const unanswered = (props: Props, _lang: string): string =>
+  (["netto", "abstand"] as string[]).includes(props.art)
+    ? "Tippe eine Zahl mit Ziffern ein, zum Beispiel 12 oder 2,5."
+    : "Wähle eine der Antworten aus.";

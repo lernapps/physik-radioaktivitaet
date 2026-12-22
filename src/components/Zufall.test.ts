@@ -17,6 +17,14 @@ test("zahl schreibt mit Komma und rundet", () => {
 test("lesen versteht Komma und Punkt, sonst NaN", () => {
   expect(lesen(" 2,5 ")).toBe(2.5);
   expect(Number.isNaN(lesen("abc"))).toBe(true);
+  expect(lesen("+6")).toBe(6);
+  expect(lesen("\u22122")).toBe(-2);
+  expect(lesen("6 e")).toBe(6);
+  expect(lesen("137 Neutronen")).toBe(137);
+  expect(lesen("1 000")).toBe(1000);
+  expect(lesen("2,5 Jahre")).toBe(2.5);
+  expect(Number.isNaN(lesen("1 2"))).toBe(true);
+  expect(Number.isNaN(lesen(""))).toBe(true);
 });
 
 test("nahe, wahl, andere und mische", () => {
