@@ -154,14 +154,88 @@ Nr. | u.name | u.anzeige | u.mikro | Lösung | F1 | F2
 
 ### Aufgabe kreuzfeuer-strahlen
 
-- Aufgabe: Ein Tumor soll vereinfacht 60 Einheiten Dosis erhalten. Das gesunde Gewebe auf dem Weg eines Strahls darf höchstens 8 Einheiten bekommen. Alle Strahlen sind gleich stark und kreuzen sich im Tumor. Wie viele Strahlen braucht man mindestens?
-- Antwortformat: eine Zahl eintippen (Strahlen)
-- Lösung: 8 Strahlen
-- Erklärung: Mit 8 Strahlen sind es im Tumor mindestens 60, auf dem Weg nur 8.
+- Aufgabe: „Ein Tumor wird mit {n1} gleich starken Strahlen bestrahlt, die sich im Tumor kreuzen. Das gesunde Gewebe auf dem Weg eines Strahls erhält dabei {e} Einheiten Dosis. Der Tumor soll nun dieselbe Dosis aus {n2} gleich starken Strahlen bekommen. Wie viele Einheiten erhält dann das gesunde Gewebe auf dem Weg eines Strahls?“
+- Antwortformat: eine Zahl eintippen (Einheiten)
+- Tipp der App: „Rechne zuerst aus, wie viel Dosis der Tumor bekommt. Verteile sie dann auf die neuen Strahlen.“
+- Lösungsweg:
+  - Im Tumor addieren sich die Anteile: {n1} mal {e} Einheiten.
+  - Diese Dosis verteilt sich auf {n2} Strahlen. Jeder Weg erhält {answer} Einheiten.
 - Typische Fehler und was die App sagt:
-  - 7: Mit 7 Strahlen erhält der Tumor höchstens 56 Einheiten. Das reicht nicht.
-  - 52: Du hast 8 von 60 abgezogen. Im Tumor addieren sich die Anteile der Strahlen.
-- Link: [../?via=tutor#kreuzfeuer-strahlen](../?via=tutor#kreuzfeuer-strahlen)
+  - F1: „Mit mehr Strahlen trägt jeder einzelne weniger. Überlege, wie sich die Dosis im Tumor auf die Strahlen verteilt.“
+  - F2: „Das ist die Dosis im Tumor, wo sich alle Strahlen addieren. Gefragt ist ein einzelner Weg.“
+- Link zu Nummer n: `../?kreuzfeuer-strahlen=n&via=tutor#kreuzfeuer-strahlen`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | n1 | e | n2 | Lösung | F1 | F2
+1 | 8 | 3 | 6 | 4 Einheiten | 2,25 | 24
+2 | 8 | 24 | 4 | 48 Einheiten | 12 | 192
+3 | 6 | 4 | 2 | 12 Einheiten | 1,333333 | 24
+4 | 3 | 24 | 4 | 18 Einheiten | 32 | 72
+5 | 3 | 19 | 2 | 28,5 Einheiten | 12,666667 | 57
+6 | 3 | 14 | 2 | 21 Einheiten | 9,333333 | 42
+7 | 2 | 12 | 5 | 4,8 Einheiten | 30 | 24
+8 | 6 | 20 | 4 | 30 Einheiten | 13,333333 | 120
+9 | 6 | 8 | 8 | 6 Einheiten | 10,666667 | 48
+10 | 2 | 24 | 4 | 12 Einheiten | 48 | 48
+11 | 2 | 3 | 3 | 2 Einheiten | 4,5 | 6
+12 | 6 | 6 | 3 | 12 Einheiten | 3 | 36
+13 | 4 | 22 | 2 | 44 Einheiten | 11 | 88
+14 | 3 | 13 | 5 | 7,8 Einheiten | 21,666667 | 39
+15 | 4 | 12 | 5 | 9,6 Einheiten | 15 | 48
+16 | 3 | 23 | 2 | 34,5 Einheiten | 15,333333 | 69
+17 | 2 | 9 | 3 | 6 Einheiten | 13,5 | 18
+18 | 10 | 15 | 2 | 75 Einheiten | 3 | 150
+19 | 4 | 10 | 8 | 5 Einheiten | 20 | 40
+20 | 8 | 15 | 4 | 30 Einheiten | 7,5 | 120
+21 | 5 | 20 | 4 | 25 Einheiten | 16 | 100
+22 | 10 | 11 | 4 | 27,5 Einheiten | 4,4 | 110
+23 | 10 | 3 | 6 | 5 Einheiten | 1,8 | 30
+24 | 10 | 11 | 2 | 55 Einheiten | 2,2 | 110
+25 | 4 | 3 | 8 | 1,5 Einheiten | 6 | 12
+26 | 4 | 10 | 2 | 20 Einheiten | 5 | 40
+27 | 6 | 14 | 5 | 16,8 Einheiten | 11,666667 | 84
+28 | 5 | 22 | 2 | 55 Einheiten | 8,8 | 110
+29 | 3 | 15 | 6 | 7,5 Einheiten | 30 | 45
+30 | 5 | 6 | 10 | 3 Einheiten | 12 | 30
+31 | 5 | 4 | 4 | 5 Einheiten | 3,2 | 20
+32 | 6 | 14 | 3 | 28 Einheiten | 7 | 84
+33 | 8 | 4 | 2 | 16 Einheiten | 1 | 32
+34 | 4 | 13 | 5 | 10,4 Einheiten | 16,25 | 52
+35 | 3 | 13 | 10 | 3,9 Einheiten | 43,333333 | 39
+36 | 5 | 24 | 3 | 40 Einheiten | 14,4 | 120
+37 | 8 | 18 | 4 | 36 Einheiten | 9 | 144
+38 | 8 | 6 | 10 | 4,8 Einheiten | 7,5 | 48
+39 | 6 | 3 | 3 | 6 Einheiten | 1,5 | 18
+40 | 2 | 21 | 6 | 7 Einheiten | 63 | 42
+41 | 8 | 11 | 10 | 8,8 Einheiten | 13,75 | 88
+42 | 10 | 21 | 2 | 105 Einheiten | 4,2 | 210
+43 | 6 | 20 | 8 | 15 Einheiten | 26,666667 | 120
+44 | 8 | 9 | 2 | 36 Einheiten | 2,25 | 72
+45 | 6 | 20 | 2 | 60 Einheiten | 6,666667 | 120
+46 | 2 | 19 | 5 | 7,6 Einheiten | 47,5 | 38
+47 | 6 | 6 | 4 | 9 Einheiten | 4 | 36
+48 | 5 | 20 | 2 | 50 Einheiten | 8 | 100
+49 | 3 | 21 | 2 | 31,5 Einheiten | 14 | 63
+50 | 8 | 23 | 2 | 92 Einheiten | 5,75 | 184
+51 | 8 | 6 | 4 | 12 Einheiten | 3 | 48
+52 | 5 | 8 | 4 | 10 Einheiten | 6,4 | 40
+53 | 8 | 21 | 3 | 56 Einheiten | 7,875 | 168
+54 | 4 | 14 | 10 | 5,6 Einheiten | 35 | 56
+55 | 8 | 18 | 5 | 28,8 Einheiten | 11,25 | 144
+56 | 3 | 4 | 8 | 1,5 Einheiten | 10,666667 | 12
+57 | 5 | 24 | 2 | 60 Einheiten | 9,6 | 120
+58 | 3 | 24 | 5 | 14,4 Einheiten | 40 | 72
+59 | 2 | 14 | 10 | 2,8 Einheiten | 70 | 28
+60 | 5 | 16 | 2 | 40 Einheiten | 6,4 | 80
+61 | 6 | 11 | 10 | 6,6 Einheiten | 18,333333 | 66
+62 | 4 | 7 | 5 | 5,6 Einheiten | 8,75 | 28
+63 | 3 | 19 | 5 | 11,4 Einheiten | 31,666667 | 57
+64 | 6 | 13 | 2 | 39 Einheiten | 4,333333 | 78
+65 | 6 | 4 | 4 | 6 Einheiten | 2,666667 | 24
+66 | 5 | 3 | 2 | 7,5 Einheiten | 1,2 | 15
+67 | 10 | 14 | 4 | 35 Einheiten | 5,6 | 140
+```
 
 ### Aufgabe roentgen-urteil
 
@@ -169,7 +243,7 @@ Nr. | u.name | u.anzeige | u.mikro | Lösung | F1 | F2
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Der Nutzen ist genannt, zum Beispiel ob das Bild die Behandlung ändert oder eine seltene schwere Ursache ausschließt. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
-  - P2 (Inhalt) Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung (etwa 33 Tage). Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
+  - P2 (Inhalt) Die Dosis ist eingeordnet, zum Beispiel in Tagen natürlicher Strahlung, mit der Rechnung dazu. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
   - P3 (Inhalt) Eine Alternative ohne ionisierende Strahlung ist genannt, mit ihrer Grenze (Wartezeit). Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
   - P4 (Inhalt) Das Alter ist bedacht, denn bei Kindern ist das Risiko bei gleicher Dosis größer. Quelle: [/strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen](../../../strahlenschutz/medizinische-nutzung/#erklaerung/abwaegen)
   - P5 (Form) Das Urteil steht in ganzen Sätzen mit einer Begründung (weil …).

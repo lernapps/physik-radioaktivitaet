@@ -49,11 +49,20 @@
 <p>Die Kernfusion beschreiben und mit der Kernspaltung vergleichen.</p>
 <h3>Kerne verschmelzen</h3>
 <p>Nach dieser Seite kannst du die Kernfusion beschreiben und mit der Kernspaltung vergleichen. Du kennst die Spaltung.</p>
-<p>Starte den Ablauf. Zwei kleine Kerne kommen zusammen. Beobachte, was nach dem Verschmelzen übrig bleibt.</p>
+<p>Starte den Ablauf und beobachte, was nach dem Verschmelzen übrig bleibt.</p>
 <p>Interaktiv: Ein Kern Deuterium (1 Proton, 1 Neutron) und ein Kern Tritium (1 Proton, 2 Neutronen) kommen zusammen. Sie verschmelzen zu einem Heliumkern mit 2 Protonen und 2 Neutronen. Ein Neutron fliegt weg.</p>
 <h3>Fusion und Spaltung im Vergleich</h3>
 <p>Bei der <strong>Kernfusion</strong> verschmelzen zwei leichte Kerne zu einem schwereren. Dabei wird Energie frei, wie bei der Spaltung. In der Sonne verschmelzen Wasserstoffkerne zu Helium, auf einem anderen Weg als im Bild. Die Kerne sind positiv geladen und stoßen sich ab. Nur bei sehr hoher Temperatur, in der Sonne etwa 15 Millionen Grad, und hohem Druck kommen sie sich nah genug.</p>
 <p>Auf der Erde ist das schwer zu erreichen. Heute liefert noch keine Fusionsanlage Strom, die Technik ist in der Forschung.</p>
+<p>Kerne für die Fusion:</p>
+<ul>
+<li>Kern | Protonen | Neutronen</li>
+<li>Deuterium | 1 | 1</li>
+<li>Tritium | 1 | 2</li>
+<li>Helium-3 | 2 | 1</li>
+<li>Lithium-6 | 3 | 3</li>
+</ul>
+<p>Ein Heliumkern hat immer 2 Protonen. Wie viele Neutronen er hat, folgt aus der Bilanz: Protonen und Neutronen bleiben erhalten, was frei wegfliegt, zählt nicht mehr zum Kern.</p>
 <p>Im Vergleich:</p>
 <ul>
 <li><strong>Spaltung:</strong> Ein schwerer Kern teilt sich. Brennstoff ist Uran. Es gibt eine Kettenreaktion und radioaktive Spaltprodukte.</li>
@@ -74,32 +83,92 @@
 </ul>
 <h3>Aufgabe fusion-bilanz</h3>
 <ul>
-<li>Aufgabe: „{r.links} verschmelzen. Es entstehen ein Heliumkern mit 2 Protonen und {r.frei}. {r.frage}“</li>
+<li>Aufgabe: „{r.links} verschmelzen. Es entstehen {r.rechts}. Das geschieht {m}-mal. {r.frage} Nutze die Tabelle „Kerne für die Fusion“ im Abschnitt „Fusion und Spaltung im Vergleich“.“</li>
 <li>Antwortformat: eine Zahl eintippen</li>
-<li>Tipp der App: „Zähle zuerst alle Neutronen vor der Fusion. Wie viele davon fliegen als freie Teilchen weg?“</li>
+<li>Tipp der App: „Schlage beide Teile in der Tabelle nach. Protonen und Neutronen bleiben erhalten, ein Heliumkern hat immer 2 Protonen.“</li>
 <li>Lösungsweg:<ul>
-<li>Zähle erst alles vor der Fusion. Die freien Teilchen gehören nicht zum Heliumkern.</li>
-<li>Im Heliumkern bleiben {answer}.</li>
+<li>Schlage nach, aus wie vielen Protonen und Neutronen die Teile vor der Fusion bestehen, und zähle zusammen.</li>
+<li>Was frei wegfliegt, gehört nicht zu den Heliumkernen. Nimm das Ergebnis einer Fusion {m}-mal: {answer}.</li>
 </ul>
 </li>
 <li>Typische Fehler und was die App sagt:<ul>
-<li>F1: „Du hast alle Teilchen der beiden Ausgangskerne dem Heliumkern zugerechnet. Die freien Teilchen fliegen weg und gehören nicht mehr dazu.“</li>
+<li>F1: „{r.fehler}“</li>
 </ul>
 </li>
 <li>Link zu Nummer n: <code>../?fusion-bilanz=n&amp;via=tutor#fusion-bilanz</code></li>
 <li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. <code>{answer}</code> ist die Lösung.</li>
 </ul>
-<pre><code>Nr. | r.links | r.frei | r.frage | Lösung | F1
-1 | Zwei Kerne Deuterium (je 1 Proton, 1 Neutron) | ein freies Neutron | Wie viele Neutronen hat der Heliumkern? | 1 | 2
-2 | Zwei Kerne Tritium (je 1 Proton, 2 Neutronen) | zwei freie Neutronen | Wie viele Neutronen hat der Heliumkern? | 2 | 4
-3 | Zwei Kerne Deuterium (je 1 Proton, 1 Neutron) | ein freies Neutron | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 3 | 4
-4 | Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) | ein freies Neutron | Wie viele Neutronen hat der Heliumkern? | 2 | 3
-5 | Zwei Kerne Tritium (je 1 Proton, 2 Neutronen) | zwei freie Neutronen | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 4 | 6
-6 | Deuterium (1 Proton, 1 Neutron) und Tritium (1 Proton, 2 Neutronen) | ein freies Neutron | Wie viele Teilchen, Protonen und Neutronen zusammen, hat der Heliumkern? | 4 | 5
+<pre><code>Nr. | r.links | r.rechts | m | r.frage | r.fehler | Lösung | F1
+1 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 24 | 32
+2 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 25 | 15
+3 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 30 | 20
+4 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 6 | 9
+5 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 32 | 24
+6 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 20 | 15
+7 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 9 | 6
+8 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 24 | 18
+9 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 12 | 15
+10 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 24 | 12
+11 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 40 | 24
+12 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 4 | 8
+13 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 16 | 24
+14 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 15 | 10
+15 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 8 | 16
+16 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 48 | 24
+17 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 8 | 12
+18 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 16 | 8
+19 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 10 | 15
+20 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 18 | 12
+21 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 12 | 18
+22 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 12 | 9
+23 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 32 | 40
+24 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 10 | 20
+25 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 24 | 30
+26 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 30 | 10
+27 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 12 | 8
+28 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 15 | 5
+29 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 20 | 30
+30 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 40 | 30
+31 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 6 | 3
+32 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 18 | 6
+33 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 5 | 10
+34 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 20 | 15
+35 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 30 | 40
+36 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 20 | 10
+37 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 30 | 15
+38 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 3 | 6
+39 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 20 | 12
+40 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 16 | 12
+41 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 12 | 9
+42 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 24 | 8
+43 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 30 | 18
+44 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 9 | 12
+45 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 40 | 30
+46 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 60 | 30
+47 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 15 | 20
+48 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 8 | 4
+49 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 16 | 12
+50 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 10 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 40 | 50
+51 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 12 | 16
+52 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 20 | 25
+53 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 15 | 9
+54 | Ein Kern Lithium-6 und ein Neutron | ein Heliumkern und ein Kern Tritium | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 32 | 24
+55 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 36 | 18
+56 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 16 | 20
+57 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Neutronen haben alle neuen Heliumkerne zusammen? | Du hast alle Neutronen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 6 | 12
+58 | Zwei Kerne Lithium-6 | drei gleiche Heliumkerne | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 18 | 9
+59 | Ein Kern Lithium-6 und ein Kern Tritium | zwei gleiche Heliumkerne und ein freies Neutron | 10 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 50 | 30
+60 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 5 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 10 | 5
+61 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 4 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 12 | 4
+62 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Teilchen, Protonen und Neutronen, haben alle neuen Heliumkerne zusammen? | Du hast alle Teilchen von vorher den Heliumkernen gegeben. Was frei wegfliegt, gehört nicht mehr dazu. | 18 | 24
+63 | Ein Kern Deuterium und ein Kern Tritium | ein Heliumkern und ein freies Neutron | 3 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 9 | 3
+64 | Ein Kern Lithium-6 und ein Kern Deuterium | zwei gleiche Heliumkerne | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 24 | 18
+65 | Ein Kern Tritium und ein Kern Helium-3 | ein Heliumkern und ein Kern Deuterium | 8 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 24 | 16
+66 | Zwei Kerne Deuterium | ein Heliumkern und ein freies Neutron | 6 | Wie viele Neutronen waren vor diesen Fusionen da? | Du hast je Fusion nur einen der beiden Teile gezählt. Schlage beide in der Tabelle nach. | 12 | 6
 </code></pre>
 <h3>Aufgabe warum-heiss</h3>
 <ul>
-<li>Aufgabe: Warum muss ein Stoff für die Fusion sehr heiß und dicht sein?</li>
+<li>Aufgabe: Warum muss ein Stoff für die Fusion sehr heiß sein und unter hohem Druck stehen?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
 <li>✗ Die Neutronen schmelzen erst bei sehr hoher Temperatur. – Neutronen schmelzen nicht, das ist nicht der Grund.</li>
@@ -114,17 +183,17 @@
 </ul>
 <h3>Aufgabe spaltung-oder-fusion</h3>
 <ul>
-<li>Aufgabe: Welche Aussagen gelten für die Kernfusion, nicht für die Kernspaltung? Wähle alle richtigen.</li>
+<li>Aufgabe: Welche Aussagen gelten für die Kernfusion mit Deuterium und Tritium, nicht für die Kernspaltung? Wähle alle richtigen.</li>
 <li>Antwortformat: alle richtigen Antworten wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Ein schwerer Kern wie Uran-235 wird von einem Neutron getroffen und teilt sich. – Das ist die Spaltung.</li>
-<li>✗ Es entstehen radioaktive Spaltprodukte, die lange strahlen. – Spaltprodukte gehören zur Spaltung.</li>
-<li>✓ Zwei leichte Kerne verschmelzen zu einem schwereren Kern. – Das ist der Kern der Fusion. Bei der Spaltung teilt sich ein schwerer Kern.</li>
-<li>✓ Es gibt keine Kettenreaktion, die sich selbst verstärkt. – Fusion läuft nur bei hoher Temperatur und hohem Druck. Fällt das weg, erlischt sie.</li>
+<li>✗ Freie Neutronen lösen weitere Reaktionen derselben Art aus. – Das ist die Kettenreaktion der Spaltung. Bei der Fusion lösen die freien Neutronen keine weitere Fusion aus.</li>
+<li>✓ Ein Teil des Brennstoffs wird aus Lithium hergestellt. – Tritium kommt in der Natur kaum vor. Man stellt es aus Lithium her.</li>
+<li>✗ Es entstehen überhaupt keine radioaktiven Stoffe. – Tritium ist schwach radioaktiv, und Neutronen machen Teile der Anlage radioaktiv.</li>
+<li>✓ Aus den Kernen des Brennstoffs entsteht Helium. – Bei der Fusion verschmelzen leichte Kerne zu Helium. Bei der Spaltung entstehen mittelschwere Kerne.</li>
 </ul>
 </li>
-<li>Lösung: Zwei leichte Kerne verschmelzen zu einem schwereren Kern.; Es gibt keine Kettenreaktion, die sich selbst verstärkt.</li>
-<li>Erklärung: Fusion verschmilzt leichte Kerne und hat keine Kettenreaktion. Spaltung teilt schwere Kerne.</li>
+<li>Lösung: Ein Teil des Brennstoffs wird aus Lithium hergestellt.; Aus den Kernen des Brennstoffs entsteht Helium.</li>
+<li>Erklärung: Fusion verschmilzt Deuterium und Tritium zu Helium; Tritium wird aus Lithium hergestellt. Eine Kettenreaktion gibt es nur bei der Spaltung, und radioaktive Stoffe entstehen bei beiden.</li>
 <li>Link: <a href="../?via=tutor#spaltung-oder-fusion">../?via=tutor#spaltung-oder-fusion</a></li>
 </ul>
 <h3>Aufgabe fusion-strom</h3>

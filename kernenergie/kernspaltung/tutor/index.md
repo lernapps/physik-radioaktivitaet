@@ -47,23 +47,25 @@ Die Kernspaltung beschreiben und erklären, wie ein Kernkraftwerk Energie gewinn
 
 Nach dieser Seite kannst du die Kernspaltung beschreiben und erklären, wie ein Kernkraftwerk Energie gewinnt. Du kennst den Kern aus Kugeln, den Zerfall und die Energieumwandlung.
 
-Starte den Ablauf. Ein Neutron fliegt auf einen großen Kern zu. Beobachte, was nach dem Treffer geschieht, und zähle die freien Neutronen. Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln, ein echter Uran-235-Kern hat 235.
+Starte den Ablauf und beobachte, was nach dem Treffer geschieht: Wie viele Kerne gibt es danach, und was fliegt frei davon?
 
 Interaktiv: Ein Neutron trifft einen großen Kern mit 24 Kugeln. Der Kern nimmt es auf, schwingt und teilt sich in zwei kleinere Kerne. Dabei werden drei Neutronen frei. Es sind vorher und nachher 25 Kugeln.
 
 ### Spaltung, Kettenreaktion und Kraftwerk
 
-Trifft ein Neutron einen Kern von **Uran-235**, nimmt der Kern es auf und spaltet sich in zwei kleinere Kerne. Dazu werden zwei oder drei Neutronen frei, und viel Energie. Ein Beispiel: Uran-235 und ein Neutron werden zu Barium-141, Krypton-92 und drei Neutronen. Protonen und Neutronen gehen dabei nicht verloren. Rechne das einfallende Neutron mit.
+Brennstoff ist Uran. Das meiste davon ist Uran-238, das sich kaum spalten lässt. Trifft ein Neutron einen Kern von **Uran-235**, nimmt der Kern es auf und spaltet sich in zwei kleinere Kerne. Dazu werden zwei oder drei Neutronen frei, und viel Energie. Ein Beispiel: Uran-235 und ein Neutron werden zu Barium-141, Krypton-92 und drei Neutronen. Protonen und Neutronen gehen dabei nicht verloren. Darum stimmen die Massenzahlen: 235 + 1 = 141 + 92 + 3. Rechne das einfallende Neutron immer mit.
 
-Die freien Neutronen können weitere Kerne spalten. So entsteht eine **Kettenreaktion**. Löst jede Spaltung mehr als eine weitere aus, wächst sie in jeder Generation und gerät außer Kontrolle.
+Die freien Neutronen können weitere Kerne spalten. So entsteht eine **Kettenreaktion**. Die Spaltungen, die die Neutronen einer Runde auslösen, heißen eine **Generation**. Löst jede Spaltung mehr als eine weitere aus, wächst die Zahl von Generation zu Generation. Löst sie weniger als eine aus, läuft die Kettenreaktion aus.
 
-Im Kernkraftwerk löst jede Spaltung im Mittel genau eine weitere aus. **Regelstäbe** nehmen überschüssige Neutronen auf, ein **Moderator** wie Wasser bremst sie, denn langsame Neutronen spalten Uran-235 besser. Die Energie wird als Wärme frei. Sie erhitzt Wasser zu Dampf, der Dampf treibt eine Turbine an, und ein Generator erzeugt Strom.
+Im **Dauerbetrieb** eines Kernkraftwerks löst jede Spaltung im Mittel genau eine weitere aus. Dabei werden im Mittel etwa 2,4 Neutronen frei. Viele davon fangen andere Kerne ein, vor allem Uran-238, oder sie verlassen den Reaktor. **Regelstäbe** nehmen weitere auf: Fährt man sie tiefer in den Reaktor, nehmen sie mehr auf, zieht man sie heraus, weniger. Die übrigen Neutronen spalten neue Kerne. Ein **Moderator** bremst die Neutronen, denn langsame Neutronen spalten Uran-235 besser. In den meisten Kernkraftwerken, auch in den früheren deutschen, ist das Wasser. Fehlt dort Wasser, bleiben die Neutronen schnell, und es gibt weniger Spaltungen.
+
+Die Energie wird als Wärme frei. Sie erhitzt Wasser zu Dampf. Der Dampf dreht eine Turbine: Aus Wärme wird Bewegungsenergie. Ein Generator macht daraus elektrische Energie.
 
 - **Kettenreaktion**: Die freien Neutronen einer Spaltung lösen weitere Spaltungen aus, Generation für Generation.
 
 **Merke: Merke**
 
-Im Reaktor soll die Zahl der Spaltungen weder wachsen noch sinken. Wächst sie, gerät die Reaktion außer Kontrolle.
+Im Dauerbetrieb bleibt die Zahl der Spaltungen gleich. Wächst sie, steigt die Leistung. Dann müssen die Regelstäbe gegensteuern, sonst gerät die Reaktion außer Kontrolle.
 
 ### Übung
 
@@ -79,101 +81,167 @@ Im Reaktor soll die Zahl der Spaltungen weder wachsen noch sinken. Wächst sie, 
 
 ### Aufgabe bilanz
 
-- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Drei Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron, mit Teilchenzahlen. Das Kind gibt eine fehlende Zahl an: freie Neutronen, Protonen oder Neutronen eines Kerns.
-- Aufgabe: „Ein Neutron spaltet einen Kern Uran-235. Die Kästen zeigen die Teilchen vorher und nachher. Welche Zahl fehlt? {angaben}“
+- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Vier Atomkerne als Kugelbild, ohne Hülle. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron von außen, in Kästen mit Massenzahlen. Das Kind gibt eine fehlende Zahl an: die Massenzahl des zweiten Bruchstücks, die Zahl der freien Neutronen oder die Neutronen des zweiten Kerns.
+- Aufgabe: „Die Kästen zeigen eine Spaltung von Uran-235. Welche Zahl gehört an die Stelle des Fragezeichens? {angaben}“
 - Antwortformat: Eine Auswahl oder eine ganze Zahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Regeln aus Kern.ts ergeben: Alpha nimmt zwei Protonen und zwei Neutronen mit, Beta macht ein Neutron zum Proton, Gamma ändert die Zahlen nicht; das Element hängt an der Protonenzahl; bei der Spaltung bleiben beide Sorten erhalten.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Alpha als „vier“ gelesen und von Protonen und Neutronen je vier abgezogen; beim Betazerfall angenommen, dass sich nichts ändert.
   - F2: Immer „Gamma“ gewählt, ohne die Zahlen zu vergleichen.
   - F3: Nach der Gesamtzahl der Kugeln im Kern entschieden, nicht nach der Zahl der Protonen.
-  - F4: Das einfallende Neutron nicht mitgezählt oder angenommen, dass für ein Neutron hinein eines heraus kommt.
+  - F4: Das einfallende Neutron nicht mitgezählt.
 - Link zu Nummer n: `../?bilanz=n&via=tutor#bilanz`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | angaben | Lösung | F4
-1 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-140, 54 Protonen, 86 Neutronen → Strontium-94, 38 Protonen, 56 Neutronen → freie Neutronen, ? (Spaltung). | 2 Neutronen | 1 Neutronen
-2 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Iod-138, 53 Protonen, 85 Neutronen → zweiter Kern, ? Protonen, 56 Neutronen → freie Neutronen, 3 (Spaltung). | 39 Protonen | 46 Protonen
-3 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Tellur-134, 52 Protonen, 82 Neutronen → zweiter Kern, 40 Protonen, ? Neutronen → freie Neutronen, 2 (Spaltung). | 60 Neutronen | 61 Neutronen
-4 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-143, 55 Protonen, 88 Neutronen → Rubidium-90, 37 Protonen, 53 Neutronen → freie Neutronen, ? (Spaltung). | 3 Neutronen | 1 Neutronen
-5 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-140, 55 Protonen, 85 Neutronen → zweiter Kern, ? Protonen, 56 Neutronen → freie Neutronen, 3 (Spaltung). | 37 Protonen | 46 Protonen
-6 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-144, 54 Protonen, 90 Neutronen → zweiter Kern, 38 Protonen, ? Neutronen → freie Neutronen, 2 (Spaltung). | 52 Neutronen | 53 Neutronen
-7 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-144, 56 Protonen, 88 Neutronen → Krypton-89, 36 Protonen, 53 Neutronen → freie Neutronen, ? (Spaltung). | 3 Neutronen | 1 Neutronen
-8 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-140, 55 Protonen, 85 Neutronen → Rubidium-93, 37 Protonen, 56 Neutronen → freie Neutronen, ? (Spaltung). | 3 Neutronen | 1 Neutronen
-9 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-144, 56 Protonen, 88 Neutronen → zweiter Kern, ? Protonen, 53 Neutronen → freie Neutronen, 3 (Spaltung). | 36 Protonen | 46 Protonen
-10 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-144, 56 Protonen, 88 Neutronen → zweiter Kern, 36 Protonen, ? Neutronen → freie Neutronen, 3 (Spaltung). | 53 Neutronen | 55 Neutronen
-11 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-141, 56 Protonen, 85 Neutronen → Krypton-92, 36 Protonen, 56 Neutronen → freie Neutronen, ? (Spaltung). | 3 Neutronen | 1 Neutronen
-12 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-140, 54 Protonen, 86 Neutronen → zweiter Kern, ? Protonen, 56 Neutronen → freie Neutronen, 2 (Spaltung). | 38 Protonen | 46 Protonen
-13 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-143, 55 Protonen, 88 Neutronen → zweiter Kern, ? Protonen, 53 Neutronen → freie Neutronen, 3 (Spaltung). | 37 Protonen | 46 Protonen
-14 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-143, 55 Protonen, 88 Neutronen → zweiter Kern, 37 Protonen, ? Neutronen → freie Neutronen, 3 (Spaltung). | 53 Neutronen | 55 Neutronen
-15 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-141, 56 Protonen, 85 Neutronen → zweiter Kern, 36 Protonen, ? Neutronen → freie Neutronen, 3 (Spaltung). | 56 Neutronen | 58 Neutronen
-16 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Iod-138, 53 Protonen, 85 Neutronen → zweiter Kern, 39 Protonen, ? Neutronen → freie Neutronen, 3 (Spaltung). | 56 Neutronen | 58 Neutronen
-17 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-144, 54 Protonen, 90 Neutronen → zweiter Kern, ? Protonen, 52 Neutronen → freie Neutronen, 2 (Spaltung). | 38 Protonen | 46 Protonen
-18 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Iod-138, 53 Protonen, 85 Neutronen → Yttrium-95, 39 Protonen, 56 Neutronen → freie Neutronen, ? (Spaltung). | 3 Neutronen | 1 Neutronen
-19 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Barium-141, 56 Protonen, 85 Neutronen → zweiter Kern, ? Protonen, 56 Neutronen → freie Neutronen, 3 (Spaltung). | 36 Protonen | 46 Protonen
-20 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-140, 54 Protonen, 86 Neutronen → zweiter Kern, 38 Protonen, ? Neutronen → freie Neutronen, 2 (Spaltung). | 56 Neutronen | 57 Neutronen
-21 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Tellur-134, 52 Protonen, 82 Neutronen → Zirconium-100, 40 Protonen, 60 Neutronen → freie Neutronen, ? (Spaltung). | 2 Neutronen | 1 Neutronen
-22 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Xenon-144, 54 Protonen, 90 Neutronen → Strontium-90, 38 Protonen, 52 Neutronen → freie Neutronen, ? (Spaltung). | 2 Neutronen | 1 Neutronen
-23 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Cäsium-140, 55 Protonen, 85 Neutronen → zweiter Kern, 37 Protonen, ? Neutronen → freie Neutronen, 3 (Spaltung). | 56 Neutronen | 58 Neutronen
-24 | Uran-235, 92 Protonen, 143 Neutronen, dazu 1 Neutron von außen → Tellur-134, 52 Protonen, 82 Neutronen → zweiter Kern, ? Protonen, 60 Neutronen → freie Neutronen, 2 (Spaltung). | 40 Protonen | 46 Protonen
+1 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-94, Massenzahl 94 → Xenon-139, Massenzahl 139 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+2 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-96, Massenzahl 96 → Xenon-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 137 | 136
+3 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Yttrium-95, Massenzahl 95 → Iod-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 138 | 137
+4 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Krypton-91, Massenzahl 91 → Barium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 142 | 141
+5 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Krypton-92, Massenzahl 92, 36 Protonen → Barium-141, Massenzahl 141, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 85 Neutronen | 84 Neutronen
+6 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Strontium-95, Massenzahl 95, 38 Protonen → Xenon-139, Massenzahl 139, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 85 Neutronen | 84 Neutronen
+7 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Rubidium-90, Massenzahl 90 → Cäsium-143, Massenzahl 143 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+8 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Xenon-137, Massenzahl 137, 54 Protonen → Strontium-96, Massenzahl 96, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 58 Neutronen | 57 Neutronen
+9 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Tellur-134, Massenzahl 134, 52 Protonen → Zirconium-100, Massenzahl 100, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 60 Neutronen | 59 Neutronen
+10 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Molybdän-102, Massenzahl 102 → Zinn-131, Massenzahl 131 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+11 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Antimon-133, Massenzahl 133, 51 Protonen → Niob-101, Massenzahl 101, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 60 Neutronen | 59 Neutronen
+12 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-140, Massenzahl 140 → Strontium-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 94 | 93
+13 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Zinn-132, Massenzahl 132 → Molybdän-101, Massenzahl 101 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+14 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Iod-138, Massenzahl 138 → Yttrium-95, Massenzahl 95 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+15 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Rubidium-93, Massenzahl 93 → Cäsium-140, Massenzahl 140 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+16 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-95, Massenzahl 95 → Xenon-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 139 | 138
+17 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Niob-101, Massenzahl 101 → Antimon-133, Massenzahl 133 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+18 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Yttrium-96, Massenzahl 96 → Iod-137, Massenzahl 137 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+19 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Krypton-94, Massenzahl 94 → Barium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 139 | 138
+20 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Tellur-134, Massenzahl 134 → Zirconium-100, Massenzahl 100 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+21 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Niob-101, Massenzahl 101 → Antimon-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 133 | 132
+22 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Rubidium-92, Massenzahl 92 → Cäsium-141, Massenzahl 141 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+23 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-90, Massenzahl 90 → Xenon-144, Massenzahl 144 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+24 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Cäsium-143, Massenzahl 143 → Rubidium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 90 | 89
+25 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Yttrium-95, Massenzahl 95 → Iod-138, Massenzahl 138 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+26 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Molybdän-101, Massenzahl 101 → Zinn-132, Massenzahl 132 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+27 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Iod-137, Massenzahl 137 → Yttrium-96, Massenzahl 96 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+28 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Strontium-92, Massenzahl 92, 38 Protonen → Xenon-142, Massenzahl 142, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 88 Neutronen | 87 Neutronen
+29 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Cäsium-137, Massenzahl 137 → Rubidium-96, Massenzahl 96 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+30 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-94, Massenzahl 94 → Xenon-140, Massenzahl 140 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+31 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Molybdän-101, Massenzahl 101 → Zinn-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 132 | 131
+32 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Strontium-94, Massenzahl 94, 38 Protonen → Xenon-139, Massenzahl 139, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 85 Neutronen | 84 Neutronen
+33 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Cäsium-141, Massenzahl 141, 55 Protonen → Rubidium-92, Massenzahl 92, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 55 Neutronen | 54 Neutronen
+34 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Yttrium-97, Massenzahl 97 → Iod-137, Massenzahl 137 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+35 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-144, Massenzahl 144 → Strontium-90, Massenzahl 90 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+36 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Krypton-91, Massenzahl 91 → Barium-142, Massenzahl 142 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+37 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Brom-88, Massenzahl 88 → Lanthan-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 145 | 144
+38 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Tellur-134, Massenzahl 134 → Zirconium-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 100 | 99
+39 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Iod-138, Massenzahl 138 → Yttrium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 95 | 94
+40 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-137, Massenzahl 137 → Strontium-96, Massenzahl 96 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+41 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Rubidium-90, Massenzahl 90 → Cäsium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 143 | 142
+42 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Barium-142, Massenzahl 142 → Krypton-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 91 | 90
+43 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Zirconium-99, Massenzahl 99, 40 Protonen → Tellur-135, Massenzahl 135, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 83 Neutronen | 82 Neutronen
+44 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-142, Massenzahl 142 → Strontium-92, Massenzahl 92 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+45 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Iod-137, Massenzahl 137 → Yttrium-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 97 | 96
+46 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Strontium-94, Massenzahl 94 → Xenon-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 140 | 139
+47 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Molybdän-101, Massenzahl 101, 42 Protonen → Zinn-132, Massenzahl 132, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 82 Neutronen | 81 Neutronen
+48 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Lanthan-145, Massenzahl 145, 57 Protonen → Brom-88, Massenzahl 88, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 53 Neutronen | 52 Neutronen
+49 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Rubidium-92, Massenzahl 92, 37 Protonen → Cäsium-141, Massenzahl 141, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 86 Neutronen | 85 Neutronen
+50 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Zinn-132, Massenzahl 132 → Molybdän-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 101 | 100
+51 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Barium-142, Massenzahl 142 → Krypton-91, Massenzahl 91 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+52 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Zinn-131, Massenzahl 131 → Molybdän-102, Massenzahl 102 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+53 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Barium-141, Massenzahl 141, 56 Protonen → Krypton-92, Massenzahl 92, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 56 Neutronen | 55 Neutronen
+54 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Lanthan-145, Massenzahl 145 → Brom-88, Massenzahl 88 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+55 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-140, Massenzahl 140 → Strontium-94, Massenzahl 94 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+56 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Strontium-94, Massenzahl 94, 38 Protonen → Xenon-140, Massenzahl 140, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 86 Neutronen | 85 Neutronen
+57 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Barium-141, Massenzahl 141 → Krypton-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 92 | 91
+58 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Zirconium-99, Massenzahl 99 → Tellur-135, Massenzahl 135 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+59 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Xenon-144, Massenzahl 144, 54 Protonen → Strontium-90, Massenzahl 90, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 52 Neutronen | 51 Neutronen
+60 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Tellur-135, Massenzahl 135 → Zirconium-?, Massenzahl ? → freie Neutronen, Anzahl: 2 (Spaltung). | 99 | 98
+61 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Cäsium-137, Massenzahl 137 → Rubidium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 96 | 95
+62 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Krypton-92, Massenzahl 92 → Barium-141, Massenzahl 141 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+63 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Brom-87, Massenzahl 87, 35 Protonen → Lanthan-147, Massenzahl 147, ? Neutronen → freie Neutronen, Anzahl: 2 (Spaltung). | 90 Neutronen | 89 Neutronen
+64 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-139, Massenzahl 139 → Strontium-94, Massenzahl 94 → freie Neutronen, Anzahl: ? (Spaltung). | 3 Neutronen | 2 Neutronen
+65 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Xenon-139, Massenzahl 139 → Strontium-95, Massenzahl 95 → freie Neutronen, Anzahl: ? (Spaltung). | 2 Neutronen | 1 Neutronen
+66 | Uran-235, Massenzahl 235, 92 Protonen, dazu 1 Neutron von außen → Krypton-91, Massenzahl 91, 36 Protonen → Barium-142, Massenzahl 142, ? Neutronen → freie Neutronen, Anzahl: 3 (Spaltung). | 86 Neutronen | 85 Neutronen
+67 | Uran-235, Massenzahl 235, dazu 1 Neutron von außen → Rubidium-92, Massenzahl 92 → Cäsium-?, Massenzahl ? → freie Neutronen, Anzahl: 3 (Spaltung). | 141 | 140
 ```
 
 ### Aufgabe kettenreaktion
 
-- Aufgabe: „In der ersten Generation einer Kettenreaktion gibt es eine Spaltung. Jede Spaltung löst im Mittel {k} weitere aus. Wie viele Spaltungen gibt es in der {g}. Generation?“
-- Antwortformat: eine Zahl eintippen
-- Tipp der App: „Schreibe Generation für Generation auf, wie viele Spaltungen es gibt.“
+- Aufgabe: „Ein Reaktor soll im Dauerbetrieb laufen. In einer Generation gibt es {N} Spaltungen. Jede setzt im Mittel 2,4 Neutronen frei. Je Spaltung gehen davon im Mittel {v} Neutronen verloren: Andere Kerne fangen sie ein, oder sie verlassen den Reaktor. Wie viele Neutronen müssen die Regelstäbe in dieser Generation aufnehmen? Rechne vereinfacht: Jedes Neutron, das weder verloren geht noch in einen Regelstab gerät, spaltet einen Kern.“
+- Antwortformat: eine Zahl eintippen (Neutronen)
+- Tipp der App: „Rechne zuerst aus, wie viele Neutronen frei werden. Verteile sie dann auf drei Wege.“
 - Lösungsweg:
-  - Generation 1 hat 1 Spaltung. Jede Spaltung löst {k} aus: In jeder Generation mal {k}.
-  - In Generation {g} wurde {g} minus 1 Mal mit {k} malgenommen. Das ergibt {answer} Spaltungen.
+  - Frei werden 2,4 mal {N} Neutronen. Im Dauerbetrieb spalten {N} davon die nächste Generation.
+  - {v} mal {N} gehen verloren. Den Rest, {answer} Neutronen, nehmen die Regelstäbe auf.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast die Zahl der Spaltungen mit der Generation malgenommen. Die Zahl wächst mit jeder Generation um den Faktor, nicht um denselben Betrag.“
-  - F2: „Du hast je Generation denselben Betrag dazugezählt. Jede Spaltung löst aber neue aus, die Zahl wird jedes Mal mit k malgenommen.“
-  - F3: „Das ist eine Generation zu weit. In Generation 1 gibt es eine Spaltung, in Generation 2 sind es k.“
+  - F1: „Du hast den Regelstäben alle übrigen Neutronen gegeben. Dann gäbe es keine weitere Spaltung. Im Dauerbetrieb braucht jede Spaltung der nächsten Generation ein Neutron.“
+  - F2: „Du hast die Neutronen vergessen, die andere Kerne einfangen oder die den Reaktor verlassen. Auch sie spalten nichts.“
 - Link zu Nummer n: `../?kettenreaktion=n&via=tutor#kettenreaktion`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | k | g | Lösung | F1 | F2 | F3
-1 | 3 | 5 | 81 | 15 | 12 | 243
-2 | 2 | 7 | 64 | 14 | 12 | 128
-3 | 3 | 6 | 243 | 18 | 15 | 729
-4 | 2 | 5 | 16 | 10 | 8 | 32
-5 | 3 | 7 | 729 | 21 | 18 | 2187
-6 | 2 | 6 | 32 | 12 | 10 | 64
+Nr. | N | v | Lösung | F1 | F2
+1 | 4000 | 1,15 | 1000 Neutronen | 5000 | 5600
+2 | 2000 | 1,3 | 200 Neutronen | 2200 | 2800
+3 | 1500 | 1,3 | 150 Neutronen | 1650 | 2100
+4 | 2500 | 1,25 | 375 Neutronen | 2875 | 3500
+5 | 1500 | 1,15 | 375 Neutronen | 1875 | 2100
+6 | 3000 | 1,2 | 600 Neutronen | 3600 | 4200
+7 | 3000 | 1,3 | 300 Neutronen | 3300 | 4200
+8 | 2000 | 1,2 | 400 Neutronen | 2400 | 2800
+9 | 1500 | 1,2 | 300 Neutronen | 1800 | 2100
+10 | 1000 | 1,15 | 250 Neutronen | 1250 | 1400
+11 | 1000 | 1,25 | 150 Neutronen | 1150 | 1400
+12 | 3000 | 1,15 | 750 Neutronen | 3750 | 4200
+13 | 4000 | 1,35 | 200 Neutronen | 4200 | 5600
+14 | 2500 | 1,2 | 500 Neutronen | 3000 | 3500
+15 | 1000 | 1,3 | 100 Neutronen | 1100 | 1400
+16 | 3000 | 1,25 | 450 Neutronen | 3450 | 4200
+17 | 3000 | 1,35 | 150 Neutronen | 3150 | 4200
+18 | 2500 | 1,3 | 250 Neutronen | 2750 | 3500
+19 | 2500 | 1,35 | 125 Neutronen | 2625 | 3500
+20 | 1500 | 1,25 | 225 Neutronen | 1725 | 2100
+21 | 4000 | 1,25 | 600 Neutronen | 4600 | 5600
+22 | 2500 | 1,15 | 625 Neutronen | 3125 | 3500
+23 | 1000 | 1,2 | 200 Neutronen | 1200 | 1400
+24 | 2000 | 1,35 | 100 Neutronen | 2100 | 2800
+25 | 2000 | 1,15 | 500 Neutronen | 2500 | 2800
+26 | 1000 | 1,35 | 50 Neutronen | 1050 | 1400
+27 | 2000 | 1,25 | 300 Neutronen | 2300 | 2800
+28 | 1500 | 1,35 | 75 Neutronen | 1575 | 2100
+29 | 4000 | 1,3 | 400 Neutronen | 4400 | 5600
+30 | 4000 | 1,2 | 800 Neutronen | 4800 | 5600
 ```
 
 ### Aufgabe dauerbetrieb
 
-- Aufgabe: Jonas sagt: Ein Reaktor liefert nur Strom, wenn jede Spaltung mehr als eine weitere auslöst, sonst läuft nichts. Was stimmt?
+- Aufgabe: In der Tabelle stehen die Spaltungen in drei Reaktoren, Generation für Generation. Welcher läuft im Dauerbetrieb, und was muss man bei Reaktor A mit den Regelstäben tun?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jonas hat recht, nur dann bleibt die Kettenreaktion am Laufen. – Bei mehr als einer Folgespaltung wächst die Reaktion von Generation zu Generation. Das wäre nicht mehr steuerbar.
-  - ✓ Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus. – Dann bleibt die Leistung gleich. Regelstäbe halten das ein.
-  - ✗ Es genügt, wenn jede zweite Spaltung eine weitere auslöst. – Dann sinkt die Zahl der Spaltungen mit jeder Generation, und die Reaktion läuft aus.
-  - ✗ Im Reaktor löst keine Spaltung eine weitere aus, die Neutronen kommen von außen. – Ohne Folgespaltungen gäbe es keine Kettenreaktion. Die Neutronen kommen aus den Spaltungen selbst.
-- Lösung: Im Dauerbetrieb löst jede Spaltung im Mittel genau eine weitere aus.
-- Erklärung: Im Reaktor bleibt die Kettenreaktion stabil, wenn jede Spaltung im Mittel genau eine weitere auslöst.
+  - ✗ Reaktor B läuft im Dauerbetrieb, bei A zieht man die Regelstäbe weiter heraus. – In Reaktor B sinkt die Zahl der Spaltungen. Herausgezogene Regelstäbe nehmen weniger Neutronen auf.
+  - ✗ Reaktor C läuft im Dauerbetrieb, bei A zieht man die Regelstäbe weiter heraus. – Herausgezogene Regelstäbe nehmen weniger Neutronen auf. Dann wüchse Reaktor A noch schneller.
+  - ✓ Reaktor C läuft im Dauerbetrieb, bei A fährt man die Regelstäbe tiefer hinein. – In Reaktor C bleibt die Zahl gleich. Tiefere Regelstäbe nehmen in A mehr Neutronen auf, sein Wachstum hört auf.
+  - ✗ Reaktor B läuft im Dauerbetrieb, bei A fährt man die Regelstäbe tiefer hinein. – In Reaktor B sinkt die Zahl der Spaltungen in jeder Generation. Die Kettenreaktion läuft aus.
+- Lösung: Reaktor C läuft im Dauerbetrieb, bei A fährt man die Regelstäbe tiefer hinein.
+- Erklärung: Im Dauerbetrieb bleibt die Zahl der Spaltungen gleich, jede Spaltung löst im Mittel genau eine weitere aus. Wächst sie, nehmen tiefer eingefahrene Regelstäbe mehr Neutronen auf.
 - Link: [../?via=tutor#dauerbetrieb](../?via=tutor#dauerbetrieb)
 
 ### Aufgabe bauteile
 
-- Aufgabe: Ordne jedem Teil des Kernkraftwerks seine Aufgabe zu.
+- Aufgabe: Was geschieht, wenn ein Teil des Kernkraftwerks ausfällt? Ordne jedem Teil die Folge zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Regelstäbe – Aufnahme von Neutronen; Moderator – Abbremsen der Neutronen; Dampfturbine – Antrieb durch Dampf; Generator – Umwandlung von Bewegung in Strom
-- Erklärung: Regelstäbe und Moderator steuern die Kettenreaktion. Turbine und Generator machen aus der Wärme Strom.
+- Lösung: Regelstäbe – zu viele Neutronen; Moderator – zu schnelle Neutronen; Dampfturbine – Dampf ohne Drehung; Generator – Drehung ohne Strom
+- Erklärung: Regelstäbe nehmen Neutronen auf, der Moderator bremst sie für mehr Spaltungen. Die Turbine wird vom Dampf gedreht, der Generator macht aus der Drehung Strom.
 - Link: [../?via=tutor#bauteile](../?via=tutor#bauteile)
 
 ### Aufgabe regelstaebe
 
-- Aufgabe: Im Reaktor wird die Leistung zu hoch. Wie senkt man sie?
+- Aufgabe: In einem Kernkraftwerk bremst Wasser die Neutronen. Das Wasser kühlt ab und wird dichter, die Regelstäbe bleiben, wo sie sind. Was geschieht mit der Zahl der Spaltungen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Man zieht die Regelstäbe heraus, dann kühlt es ab. – Ohne Regelstäbe bleiben mehr Neutronen übrig, die Leistung steigt.
-  - ✗ Man bremst die Neutronen stärker, damit sie sich nicht mehr treffen. – Langsame Neutronen spalten Uran-235 besser. Das Bremsen erhöht die Spaltungen.
-  - ✓ Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf. – Weniger Neutronen lösen weniger Spaltungen aus, die Leistung sinkt.
-  - ✗ Man wartet, die Kettenreaktion hört von selbst auf. – Eine Kettenreaktion mit Folgespaltungen hört nicht von selbst auf. Man muss die Neutronen aufnehmen.
-- Lösung: Man fährt die Regelstäbe tiefer ein, sie nehmen mehr Neutronen auf.
-- Erklärung: Regelstäbe nehmen Neutronen auf. Je tiefer sie sitzen, desto weniger Spaltungen folgen.
+  - ✗ Es gibt weniger Spaltungen, denn kaltes Wasser kühlt das Uran zu stark. – Kühlen allein ändert die Zahl der Spaltungen kaum. Es kommt darauf an, wie schnell die Neutronen sind.
+  - ✗ Es gibt weniger Spaltungen, denn langsame Neutronen treffen schwächer. – Bei Uran-235 ist es umgekehrt. Langsame Neutronen werden leichter aufgenommen.
+  - ✗ Es bleibt gleich, denn das Wasser kühlt nur und bremst nichts. – Das Wasser kühlt und bremst zugleich. Es ist hier auch der Moderator.
+  - ✓ Es gibt mehr Spaltungen, denn mehr Neutronen werden gebremst. – Dichteres Wasser bremst mehr Neutronen. Langsame Neutronen spalten Uran-235 besser.
+- Lösung: Es gibt mehr Spaltungen, denn mehr Neutronen werden gebremst.
+- Erklärung: Das Wasser ist der Moderator. Mehr Wasser im selben Raum bremst mehr Neutronen, die Kettenreaktion wird stärker. Dann müssen die Regelstäbe gegensteuern. Das gilt für Kraftwerke, die Wasser zum Bremsen nutzen.
 - Link: [../?via=tutor#regelstaebe](../?via=tutor#regelstaebe)

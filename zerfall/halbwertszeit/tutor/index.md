@@ -61,7 +61,7 @@ Danach halbiert sich der Rest wieder. Nach zwei Halbwertszeiten ist ein Viertel 
 
 So liest du die Halbwertszeit ab: Suche auf der senkrechten Achse die Hälfte des **Startwerts**. Das ist nicht immer die Zahl 50. Geh waagerecht zur Kurve und von dort senkrecht nach unten zur Zeitachse.
 
-Halbwertszeiten einiger Nuklide, gerundet (Quellen unter der Tabelle):
+Halbwertszeiten einiger Nuklide (Atomsorten), gerundet (Quellen unter der Tabelle):
 - Nuklid | Halbwertszeit
 - Technetium-99m (Medizin) | etwa 6 Stunden
 - Iod-131 (Medizin) | etwa 8 Tage
@@ -80,7 +80,7 @@ Ein **Nuklid** ist eine Atomsorte mit bestimmter Protonen- und Neutronenzahl. Da
 
 **Merke: Merke**
 
-Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Sekunde zerfallen oder erst nach tausend Halbwertszeiten. Die Würfel sind ein Modell des Zufalls, keine Messung.
+Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Sekunde zerfallen oder erst nach zehn Halbwertszeiten. Die Würfel sind ein Modell des Zufalls, keine Messung.
 
 ### Übung
 
@@ -100,7 +100,7 @@ Die Halbwertszeit gilt für viele Kerne. Ein einzelner Kern kann nach einer Seku
 
 ### Aufgabe halbwertszeit-ablesen
 
-- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, welche Probe die größere Halbwertszeit hat, oder „gleich“. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
+- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, wie groß die Halbwertszeit von Probe B im Vergleich zu der von A ist: ein Drittel, halb so groß, gleich, doppelt oder dreimal so groß. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
 - Aufgabe: „Die Kurve zeigt, wie eine Probe zerfällt. Lies die Halbwertszeit ab. Gib sie als Zahl in der Einheit der Zeitachse an. {angaben}“
 - Antwortformat: Eine Zahl oder eine Auswahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Rechnung aus Zerfall.ts ergibt: der Anteil der übrigen Würfel, die Zeit bis zur Hälfte des Startwerts, der Vergleich der Zeiten bis zur Hälfte, die Lage des Kreuzes.
@@ -191,14 +191,14 @@ Nr. | angaben | Lösung | F2
 - Erklärung: Nach jeder Halbwertszeit wird der Rest halbiert. Nach zwei Halbwertszeiten ist ein Viertel übrig.
 - Typische Fehler und was die App sagt:
   - 0: Die zweite Halbwertszeit halbiert den Rest, nicht den Start. Von der Hälfte bleibt wieder die Hälfte.
-  - 50: Die Hälfte war schon nach einer Halbwertszeit da. Nach der zweiten wird dieser Rest noch einmal halbiert.
+  - 50: Das ist der Rest nach einer Halbwertszeit. Überlege, was in der zweiten Halbwertszeit mit diesem Rest geschieht.
   - 33: Zähle die Halbierungen, nicht die Hälften. Zwei Halbierungen geben ein Viertel.
 - Link: [../?via=tutor#nach-zwei-halbwertszeiten](../?via=tutor#nach-zwei-halbwertszeiten)
 
 ### Aufgabe proben-vergleichen
 
-- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, welche Probe die größere Halbwertszeit hat, oder „gleich“. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
-- Aufgabe: „Zwei Proben zerfallen. Welche hat die größere Halbwertszeit? {angaben}“
+- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, wie groß die Halbwertszeit von Probe B im Vergleich zu der von A ist: ein Drittel, halb so groß, gleich, doppelt oder dreimal so groß. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
+- Aufgabe: „Zwei Proben zerfallen. Wie groß ist die Halbwertszeit von Probe B im Vergleich zu der von Probe A? {angaben}“
 - Antwortformat: Eine Zahl oder eine Auswahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Rechnung aus Zerfall.ts ergibt: der Anteil der übrigen Würfel, die Zeit bis zur Hälfte des Startwerts, der Vergleich der Zeiten bis zur Hälfte, die Lage des Kreuzes.
 - Typische Fehler (die Meldung der App passt zu einem davon):
@@ -211,73 +211,73 @@ Nr. | angaben | Lösung | F2
 
 ```
 Nr. | angaben | Lösung | F3
-1 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-2 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-3 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-4 | Probe A startet bei 120 Kernen, Probe B bei 240; die Zeit steht in Tage. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-5 | Probe A startet bei 120 Kernen, Probe B bei 120; die Zeit steht in Tage. | Probe A hat die größere Halbwertszeit. | –
-6 | Probe A startet bei 40 Kernen, Probe B bei 120; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-7 | Probe A startet bei 80 Kernen, Probe B bei 180; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-8 | Probe A startet bei 180 Kernen, Probe B bei 60; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-9 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Jahre. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-10 | Probe A startet bei 120 Kernen, Probe B bei 120; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | –
-11 | Probe A startet bei 120 Kernen, Probe B bei 40; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-12 | Probe A startet bei 180 Kernen, Probe B bei 80; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-13 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-14 | Probe A startet bei 160 Kernen, Probe B bei 160; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | –
-15 | Probe A startet bei 40 Kernen, Probe B bei 100; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-16 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-17 | Probe A startet bei 180 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-18 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-19 | Probe A startet bei 80 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | –
-20 | Probe A startet bei 100 Kernen, Probe B bei 40; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-21 | Probe A startet bei 180 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-22 | Probe A startet bei 40 Kernen, Probe B bei 100; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-23 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Minuten. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-24 | Probe A startet bei 40 Kernen, Probe B bei 100; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-25 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-26 | Probe A startet bei 80 Kernen, Probe B bei 180; die Zeit steht in Tage. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-27 | Probe A startet bei 80 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Probe A hat die größere Halbwertszeit. | –
-28 | Probe A startet bei 60 Kernen, Probe B bei 180; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-29 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-30 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-31 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-32 | Probe A startet bei 60 Kernen, Probe B bei 160; die Zeit steht in Stunden. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-33 | Probe A startet bei 180 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-34 | Probe A startet bei 80 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Probe B hat die größere Halbwertszeit. | –
-35 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-36 | Probe A startet bei 240 Kernen, Probe B bei 120; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-37 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-38 | Probe A startet bei 160 Kernen, Probe B bei 160; die Zeit steht in Tage. | Probe B hat die größere Halbwertszeit. | –
-39 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-40 | Probe A startet bei 180 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-41 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-42 | Probe A startet bei 100 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | –
-43 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-44 | Probe A startet bei 200 Kernen, Probe B bei 60; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-45 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-46 | Probe A startet bei 160 Kernen, Probe B bei 160; die Zeit steht in Stunden. | Probe A hat die größere Halbwertszeit. | –
-47 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-48 | Probe A startet bei 80 Kernen, Probe B bei 180; die Zeit steht in Stunden. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-49 | Probe A startet bei 120 Kernen, Probe B bei 40; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-50 | Probe A startet bei 60 Kernen, Probe B bei 180; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-51 | Probe A startet bei 60 Kernen, Probe B bei 180; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-52 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-53 | Probe A startet bei 120 Kernen, Probe B bei 120; die Zeit steht in Minuten. | Probe B hat die größere Halbwertszeit. | –
-54 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-55 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Minuten. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-56 | Probe A startet bei 120 Kernen, Probe B bei 120; die Zeit steht in Jahre. | Probe A hat die größere Halbwertszeit. | –
-57 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-58 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Tage. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-59 | Probe A startet bei 40 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-60 | Probe A startet bei 240 Kernen, Probe B bei 120; die Zeit steht in Tage. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-61 | Probe A startet bei 100 Kernen, Probe B bei 100; die Zeit steht in Jahre. | Probe B hat die größere Halbwertszeit. | –
-62 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Probe B hat die größere Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-63 | Probe A startet bei 40 Kernen, Probe B bei 120; die Zeit steht in Tage. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-64 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Jahre. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-65 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Stunden. | Beide Proben haben dieselbe Halbwertszeit. | Probe A hat die größere Halbwertszeit.
-66 | Probe A startet bei 120 Kernen, Probe B bei 40; die Zeit steht in Minuten. | Beide Proben haben dieselbe Halbwertszeit. | Probe B hat die größere Halbwertszeit.
-67 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Tage. | Probe A hat die größere Halbwertszeit. | Probe B hat die größere Halbwertszeit.
+1 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Minuten. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+2 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Die Halbwertszeit von B ist halb so groß wie die von A. | –
+3 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Tage. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+4 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Jahre. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | –
+5 | Probe A startet bei 60 Kernen, Probe B bei 160; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | –
+6 | Probe A startet bei 60 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+7 | Probe A startet bei 80 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+8 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+9 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+10 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+11 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Stunden. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+12 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Die Halbwertszeit von B ist halb so groß wie die von A. | –
+13 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+14 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Stunden. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+15 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Jahre. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+16 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+17 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Minuten. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+18 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Tage. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+19 | Probe A startet bei 240 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+20 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+21 | Probe A startet bei 240 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | –
+22 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Tage. | Die Halbwertszeit von B ist halb so groß wie die von A. | –
+23 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Tage. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+24 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+25 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+26 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Minuten. | Die Halbwertszeit von B ist halb so groß wie die von A. | –
+27 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+28 | Probe A startet bei 60 Kernen, Probe B bei 160; die Zeit steht in Tage. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+29 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+30 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Jahre. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+31 | Probe A startet bei 60 Kernen, Probe B bei 240; die Zeit steht in Minuten. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+32 | Probe A startet bei 240 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+33 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | –
+34 | Probe A startet bei 60 Kernen, Probe B bei 160; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+35 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Tage. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+36 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+37 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Minuten. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | –
+38 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+39 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Stunden. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+40 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Die Halbwertszeit von B ist halb so groß wie die von A. | –
+41 | Probe A startet bei 240 Kernen, Probe B bei 60; die Zeit steht in Minuten. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+42 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+43 | Probe A startet bei 240 Kernen, Probe B bei 60; die Zeit steht in Jahre. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+44 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Die Halbwertszeit von B ist ein Drittel der von A. | –
+45 | Probe A startet bei 160 Kernen, Probe B bei 60; die Zeit steht in Stunden. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+46 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+47 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Jahre. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+48 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Stunden. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+49 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | –
+50 | Probe A startet bei 200 Kernen, Probe B bei 80; die Zeit steht in Stunden. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+51 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Tage. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+52 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | –
+53 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+54 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Minuten. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+55 | Probe A startet bei 240 Kernen, Probe B bei 60; die Zeit steht in Tage. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist ein Drittel der von A.
+56 | Probe A startet bei 80 Kernen, Probe B bei 160; die Zeit steht in Jahre. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | –
+57 | Probe A startet bei 160 Kernen, Probe B bei 80; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+58 | Probe A startet bei 80 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+59 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+60 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+61 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Stunden. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | –
+62 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Die Halbwertszeit von B ist ein Drittel der von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+63 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Jahre. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+64 | Probe A startet bei 240 Kernen, Probe B bei 100; die Zeit steht in Minuten. | Die Halbwertszeit von B ist so groß wie die von A. | Die Halbwertszeit von B ist halb so groß wie die von A.
+65 | Probe A startet bei 60 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist doppelt so groß wie die von A. | Die Halbwertszeit von B ist dreimal so groß wie die von A.
+66 | Probe A startet bei 100 Kernen, Probe B bei 240; die Zeit steht in Tage. | Die Halbwertszeit von B ist dreimal so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
+67 | Probe A startet bei 100 Kernen, Probe B bei 200; die Zeit steht in Stunden. | Die Halbwertszeit von B ist halb so groß wie die von A. | Die Halbwertszeit von B ist doppelt so groß wie die von A.
 ```
 
 ### Aufgabe groessere-probe
@@ -295,7 +295,7 @@ Nr. | angaben | Lösung | F3
 
 ### Aufgabe ablesung-pruefen
 
-- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, welche Probe die größere Halbwertszeit hat, oder „gleich“. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
+- Was zu tun ist: Eine Kurve zeigt, wie viele von mehreren Würfeln nach jedem Wurf übrig sind. Das Kind sagt voraus, wie viele nach drei weiteren Würfen übrig sind. Oder: Eine glatte Zerfallskurve mit Achsen. Das Kind liest die Halbwertszeit ab. Der Startwert ist nicht 100. Oder: Zwei Zerfallskurven mit verschiedenen Startwerten. Das Kind wählt, wie groß die Halbwertszeit von Probe B im Vergleich zu der von A ist: ein Drittel, halb so groß, gleich, doppelt oder dreimal so groß. Oder: Eine Zerfallskurve mit einem Kreuz, an dem jemand die Halbwertszeit abgelesen hat. Das Kind wählt, was an der Ablesung stimmt oder falsch ist.
 - Aufgabe: „Lara liest die Halbwertszeit an dem Kreuz ab. Welche Aussage über ihre Ablesung stimmt? {angaben}“
 - Antwortformat: Eine Zahl oder eine Auswahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Rechnung aus Zerfall.ts ergibt: der Anteil der übrigen Würfel, die Zeit bis zur Hälfte des Startwerts, der Vergleich der Zeiten bis zur Hälfte, die Lage des Kreuzes.
@@ -391,7 +391,7 @@ Nr. | angaben | Lösung | F4
 - Aufgabe: Zwei Proben haben gleich viele Kerne, eine aus Technetium-99m und eine aus Cäsium-137. Welche sendet am Anfang mehr Strahlung aus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten. – Wie lange es strahlt, sagt nichts über die Strahlung je Sekunde. Cäsium-137 zerfällt viel langsamer.
+  - ✗ Cäsium-137, denn es strahlt viele Jahre lang und damit am meisten. – Wie lange ein Stoff strahlt, ist nicht dasselbe wie seine Strahlung je Sekunde. Vergleiche die Halbwertszeiten in der Tabelle.
   - ✗ Beide gleich stark, denn beide Proben haben gleich viele Kerne. – Gleich viele Kerne heißt nicht gleich viele Zerfälle je Sekunde.
   - ✓ Technetium-99m, denn es zerfällt schneller und hat mehr Zerfälle. – Die Hälfte ist schon nach Stunden zerfallen. Darum sind es je Sekunde viel mehr Zerfälle.
   - ✗ Das hängt davon ab, wie alt die beiden Proben jeweils sind. – Die Zahl der Kerne ist gleich. Dann entscheidet die Halbwertszeit.

@@ -45,7 +45,7 @@ Alpha-, Beta- und Gammastrahlung unterscheiden: mit dem Kernmodell.
 
 ### Was verlässt den Kern?
 
-Nach dieser Seite kannst du Alpha-, Beta- und Gammastrahlung unterscheiden. Du kennst den Kern aus Kugeln und das Zählrohr. Bei jedem Zerfall ändert sich der Kern, oder er gibt Energie ab. Starte jeden Ablauf und beobachte: Was verlässt den Kern, und wie viele Protonen und Neutronen bleiben? Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln.
+Nach dieser Seite kannst du Alpha-, Beta- und Gammastrahlung unterscheiden. Du kennst den Kern aus Kugeln und das Zählrohr. Bei jedem Zerfall ändert sich der Kern, oder er gibt Energie ab. Starte jeden Ablauf und beobachte: Was verlässt den Kern, und wie viele Protonen und Neutronen bleiben? Das Bild ist vereinfacht: Der Kern hat nur 24 Kugeln, und er ist ausgedacht. Ein echter Kern zerfällt nur auf eine bestimmte Art, nicht auf alle drei.
 
 #### Alpha
 
@@ -85,7 +85,7 @@ Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ei
 
 ### Aufgabe tochterkern
 
-- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Drei Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron, mit Teilchenzahlen. Das Kind gibt eine fehlende Zahl an: freie Neutronen, Protonen oder Neutronen eines Kerns.
+- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Vier Atomkerne als Kugelbild, ohne Hülle. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron von außen, in Kästen mit Massenzahlen. Das Kind gibt eine fehlende Zahl an: die Massenzahl des zweiten Bruchstücks, die Zahl der freien Neutronen oder die Neutronen des zweiten Kerns.
 - Aufgabe: „Ein Kern zerfällt, die Zerfallsart steht am Pfeil. Welcher Kern entsteht? {angaben}“
 - Antwortformat: Eine Auswahl oder eine ganze Zahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Regeln aus Kern.ts ergeben: Alpha nimmt zwei Protonen und zwei Neutronen mit, Beta macht ein Neutron zum Proton, Gamma ändert die Zahlen nicht; das Element hängt an der Protonenzahl; bei der Spaltung bleiben beide Sorten erhalten.
@@ -93,7 +93,7 @@ Das Kugelmodell zeigt beim Betazerfall nur das Ergebnis: ein Neutron weniger, ei
   - F1: Alpha als „vier“ gelesen und von Protonen und Neutronen je vier abgezogen; beim Betazerfall angenommen, dass sich nichts ändert.
   - F2: Immer „Gamma“ gewählt, ohne die Zahlen zu vergleichen.
   - F3: Nach der Gesamtzahl der Kugeln im Kern entschieden, nicht nach der Zahl der Protonen.
-  - F4: Das einfallende Neutron nicht mitgezählt oder angenommen, dass für ein Neutron hinein eines heraus kommt.
+  - F4: Das einfallende Neutron nicht mitgezählt.
 - Link zu Nummer n: `../?tochterkern=n&via=tutor#tochterkern`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -170,7 +170,7 @@ Nr. | angaben | Lösung | F1
 
 ### Aufgabe art-erkennen
 
-- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Drei Atome als Kugelbild. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron, mit Teilchenzahlen. Das Kind gibt eine fehlende Zahl an: freie Neutronen, Protonen oder Neutronen eines Kerns.
+- Was zu tun ist: Ein Kern mit seinen Teilchenzahlen und eine Zerfallsart auf dem Pfeil. Das Kind wählt die Zahlen von Protonen und Neutronen des Tochterkerns. Oder: Ein Kern vorher und nachher mit Teilchenzahlen. Das Kind wählt Alpha-, Beta-, Gamma-Zerfall oder keinen der drei. Oder: Vier Atomkerne als Kugelbild, ohne Hülle. Das Kind wählt, welche zwei zum selben Element gehören. Oder: Eine Spaltung von Uran-235 mit einem Neutron von außen, in Kästen mit Massenzahlen. Das Kind gibt eine fehlende Zahl an: die Massenzahl des zweiten Bruchstücks, die Zahl der freien Neutronen oder die Neutronen des zweiten Kerns.
 - Aufgabe: „Ein Kern hat sich verändert. Die Teilchenzahlen stehen vorher und nachher in den Kästen. Welcher Zerfall war es? {angaben}“
 - Antwortformat: Eine Auswahl oder eine ganze Zahl; danach „Prüfen“.
 - Was als richtig zählt: Richtig ist, was die Regeln aus Kern.ts ergeben: Alpha nimmt zwei Protonen und zwei Neutronen mit, Beta macht ein Neutron zum Proton, Gamma ändert die Zahlen nicht; das Element hängt an der Protonenzahl; bei der Spaltung bleiben beide Sorten erhalten.
@@ -178,7 +178,7 @@ Nr. | angaben | Lösung | F1
   - F1: Alpha als „vier“ gelesen und von Protonen und Neutronen je vier abgezogen; beim Betazerfall angenommen, dass sich nichts ändert.
   - F2: Immer „Gamma“ gewählt, ohne die Zahlen zu vergleichen.
   - F3: Nach der Gesamtzahl der Kugeln im Kern entschieden, nicht nach der Zahl der Protonen.
-  - F4: Das einfallende Neutron nicht mitgezählt oder angenommen, dass für ein Neutron hinein eines heraus kommt.
+  - F4: Das einfallende Neutron nicht mitgezählt.
 - Link zu Nummer n: `../?art-erkennen=n&via=tutor#art-erkennen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -268,7 +268,7 @@ Nr. | angaben | Lösung | F2
 
 ### Aufgabe beta-grenze
 
-- Aufgabe: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Was zeigt das Modell dabei nicht?
+- Aufgabe: Beim Betazerfall zeigt das Kugelmodell ein Neutron, das zum Proton wird, und ein Elektron, das den Kern verlässt. Welche richtige Aussage über den Betazerfall zeigt das Modell dabei nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Dass der Kern ein ganzes Neutron verliert, das als Teilchen herausfliegt. – Das Neutron fliegt nicht heraus. Es wird im Kern zu einem Proton.

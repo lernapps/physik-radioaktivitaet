@@ -61,11 +61,11 @@ Was welche Strahlung aufhält (vereinfacht):
 
 Gammastrahlung wird nie ganz aufgehalten. Jede Schicht schwächt sie nur. Röntgenstrahlung verhält sich ähnlich. Darum nimmt man für beides Blei oder dicken Beton.
 
-Mit den Schirmen kannst du die Strahlungsart einer unbekannten Probe herausfinden. Die Probe aus Beta und Gamma erkennst du daran, dass hinter Aluminium noch etwas ankommt, hinter Blei aber kaum noch. Die Werte im Versuch sind gerundet und vereinfacht. Echte Werte hängen von der Quelle und vom Zählrohr ab.
+Mit den Schirmen kannst du die Strahlungsart einer unbekannten Probe herausfinden. Die Probe aus Beta und Gamma erkennst du daran, dass Aluminium die Zählrate deutlich senkt, aber nicht bis zur Nullrate. Bei reiner Gammastrahlung ändert Aluminium kaum etwas. Die Werte im Versuch sind gerundet und vereinfacht. Echte Werte hängen von der Quelle und vom Zählrohr ab.
 
 **Merke: Merke**
 
-Alpha stoppt Papier, Beta stoppt Aluminium, Gamma schwächt Blei. Je durchdringender die Strahlung, desto dicker der Schirm.
+Papier stoppt Alpha, Aluminium stoppt Beta, Blei schwächt Gamma. Je durchdringender die Strahlung, desto dicker der Schirm.
 
 ### Übung
 

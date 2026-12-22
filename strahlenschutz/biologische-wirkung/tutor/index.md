@@ -102,10 +102,10 @@ Ein Blatt Papier stoppt Alphastrahlung, von außen ist sie harmlos. Im Körper g
 
 ### Aufgabe strahlung-art
 
-- Aufgabe: Ordne jeder Lage zu, was geschieht.
+- Aufgabe: Ordne jeder Lage zu, was geschieht. Achte darauf, wo der radioaktive Stoff ist, nicht wie nah er dir ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Gamma-Quelle liegt im Schrank, du stehst davor. – Bestrahlung von außen; Radioaktiver Staub liegt auf deiner Jacke. – Kontamination; Ein Alpha-Strahler ist in deinen Magen gelangt. – Aufnahme in den Körper
-- Erklärung: Bei der Bestrahlung bleibt die Quelle draußen. Bei der Kontamination liegt sie auf der Oberfläche. Bei der Aufnahme sitzt sie im Körper.
+- Lösung: Eine Gamma-Quelle steckt verschlossen in deiner Jackentasche. – Bestrahlung von außen; Nach einem Unfall liegt radioaktiver Staub auf deinen Schuhen. – Kontamination; Du atmest im Keller Luft mit dem Gas Radon ein. – Aufnahme in den Körper
+- Erklärung: Bei der Bestrahlung bleibt der Stoff in seiner Hülle draußen, auch wenn er nah ist. Bei der Kontamination liegt der Stoff selbst auf einer Oberfläche. Bei der Aufnahme gelangt er in den Körper, beim Radon mit der Atemluft.
 - Link: [../?via=tutor#strahlung-art](../?via=tutor#strahlung-art)
 
 ### Aufgabe alpha-innen-aussen
@@ -211,7 +211,7 @@ Nr. | P | r | t | Lösung | F1 | F2 | F3
 
 - Aufgabe: „Ordne diese Dosen von der kleinsten zur größten.“
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Tipp der App: „Rechne alle Dosen in µSv um.“
+- Tipp der App: „Rechne alle Dosen in µSv um: 1 mSv sind 1 000 µSv.“
 - Lösungsweg:
   - Rechne um: 1 mSv sind 1000 µSv.
   - Von klein nach groß: {answer}.

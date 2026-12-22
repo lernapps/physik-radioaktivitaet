@@ -55,7 +55,7 @@ Stoffe in radioaktiven Abfällen, Halbwertszeit in Jahren (gerundet):
 - Cäsium-137 | 30 Jahre
 - Americium-241 | 430 Jahre
 - Plutonium-239 | 24 000 Jahre
-- Technetium-99 | 210 000 Jahre
+- Technetium-99 (nicht das Technetium-99m der Medizin) | 210 000 Jahre
 
 ### Warum so lange?
 
@@ -85,67 +85,66 @@ Ob Kernenergie sinnvoll ist, beantwortet die Physik nicht allein. Du brauchst Kr
 
 ### Aufgabe abklingzeit
 
-- Aufgabe: „{s.name} hat eine Halbwertszeit von {s.t} Jahren. Nach wie vielen Jahren ist seine Aktivität auf {b.text} gesunken? Schreibe die Zahl ohne Punkte und Leerzeichen.“
+- Aufgabe: „Von einem Stoff aus einem Abfall ist nach {f.jahre} Jahren nur noch {f.text} der Aktivität übrig. Wie groß ist seine Halbwertszeit? Schreibe die Zahl ohne Punkte.“
 - Antwortformat: eine Zahl eintippen (Jahre)
-- Tipp der App: „Halbiere Schritt für Schritt, bis der Bruchteil erreicht ist, und zähle die Schritte.“
+- Tipp der App: „Wie oft wurde die Aktivität halbiert, bis {f.text} übrig ist?“
 - Lösungsweg:
-  - Von 1 auf {b.text} sind es {b.n} Halbierungen.
-  - Jede dauert {s.t} Jahre: {b.n} mal {s.t} Jahre sind {answer} Jahre.
+  - Bis {f.text} wurde {f.n}-mal halbiert.
+  - {f.jahre} Jahre geteilt durch {f.n} sind {answer} Jahre. So eine Halbwertszeit hat {f.name} in der Tabelle.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast die Halbwertszeit mit dem Nenner malgenommen. Jede Halbwertszeit halbiert nur einmal. Zähle, wie oft man halbieren muss.“
-  - F2: „Du hast einmal zu oft halbiert. Zähle die Halbierungen bis zum gesuchten Bruchteil nach.“
-  - F3: „Das ist nur eine Halbwertszeit. Es bleibt dann erst die Hälfte übrig.“
+  - F1: „Du hast die Zeit durch den Nenner geteilt. Jede Halbwertszeit halbiert aber nur einmal. Zähle, wie oft halbiert wurde.“
+  - F2: „Bis {f.text} wurde mehr als einmal halbiert. Zähle die Halbierungen und teile die Zeit durch ihre Zahl.“
 - Link zu Nummer n: `../?abklingzeit=n&via=tutor#abklingzeit`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
 ```
-Nr. | s.name | s.t | b.text | b.n | Lösung | F1 | F2 | F3
-1 | Americium-241 | 430 | ein Zweiunddreißigstel | 5 | 2150 Jahre | 13 760 | 2580 | 430
-2 | Technetium-99 | 210 000 | ein Zweiunddreißigstel | 5 | 1 050 000 Jahre | 6 720 000 | 1 260 000 | 210 000
-3 | Americium-241 | 430 | ein Sechzehntel | 4 | 1720 Jahre | 6880 | 2150 | 430
-4 | Cäsium-137 | 30 | ein Achtel | 3 | 90 Jahre | 240 | 120 | 30
-5 | Plutonium-239 | 24 000 | ein Sechzehntel | 4 | 96 000 Jahre | 384 000 | 120 000 | 24 000
-6 | Strontium-90 | 29 | ein Zweiunddreißigstel | 5 | 145 Jahre | 928 | 174 | 29
-7 | Plutonium-239 | 24 000 | ein Achtel | 3 | 72 000 Jahre | 192 000 | 96 000 | 24 000
-8 | Americium-241 | 430 | ein Vierundsechzigstel | 6 | 2580 Jahre | 27 520 | 3010 | 430
-9 | Strontium-90 | 29 | ein Vierundsechzigstel | 6 | 174 Jahre | 1856 | 203 | 29
-10 | Technetium-99 | 210 000 | ein Sechzehntel | 4 | 840 000 Jahre | 3 360 000 | 1 050 000 | 210 000
-11 | Americium-241 | 430 | ein Achtel | 3 | 1290 Jahre | 3440 | 1720 | 430
-12 | Cäsium-137 | 30 | ein Zweiunddreißigstel | 5 | 150 Jahre | 960 | 180 | 30
-13 | Strontium-90 | 29 | ein Sechzehntel | 4 | 116 Jahre | 464 | 145 | 29
-14 | Plutonium-239 | 24 000 | ein Vierundsechzigstel | 6 | 144 000 Jahre | 1 536 000 | 168 000 | 24 000
-15 | Technetium-99 | 210 000 | ein Vierundsechzigstel | 6 | 1 260 000 Jahre | 13 440 000 | 1 470 000 | 210 000
-16 | Cäsium-137 | 30 | ein Vierundsechzigstel | 6 | 180 Jahre | 1920 | 210 | 30
-17 | Strontium-90 | 29 | ein Achtel | 3 | 87 Jahre | 232 | 116 | 29
-18 | Cäsium-137 | 30 | ein Sechzehntel | 4 | 120 Jahre | 480 | 150 | 30
-19 | Plutonium-239 | 24 000 | ein Zweiunddreißigstel | 5 | 120 000 Jahre | 768 000 | 144 000 | 24 000
-20 | Technetium-99 | 210 000 | ein Achtel | 3 | 630 000 Jahre | 1 680 000 | 840 000 | 210 000
+Nr. | f.jahre | f.text | f.n | f.name | Lösung | F1 | F2
+1 | 1720 | ein Sechzehntel | 4 | Americium-241 | 430 Jahre | 107,5 | 860
+2 | 630 000 | ein Achtel | 3 | Technetium-99 | 210 000 Jahre | 78 750 | 315 000
+3 | 180 | ein Vierundsechzigstel | 6 | Cäsium-137 | 30 Jahre | 2,8125 | 90
+4 | 72 000 | ein Achtel | 3 | Plutonium-239 | 24 000 Jahre | 9000 | 36 000
+5 | 116 | ein Sechzehntel | 4 | Strontium-90 | 29 Jahre | 7,25 | 58
+6 | 150 | ein Zweiunddreißigstel | 5 | Cäsium-137 | 30 Jahre | 4,6875 | 75
+7 | 144 000 | ein Vierundsechzigstel | 6 | Plutonium-239 | 24 000 Jahre | 2250 | 72 000
+8 | 2150 | ein Zweiunddreißigstel | 5 | Americium-241 | 430 Jahre | 67,1875 | 1075
+9 | 145 | ein Zweiunddreißigstel | 5 | Strontium-90 | 29 Jahre | 4,53125 | 72,5
+10 | 1 260 000 | ein Vierundsechzigstel | 6 | Technetium-99 | 210 000 Jahre | 19 687,5 | 630 000
+11 | 2580 | ein Vierundsechzigstel | 6 | Americium-241 | 430 Jahre | 40,3125 | 1290
+12 | 1 050 000 | ein Zweiunddreißigstel | 5 | Technetium-99 | 210 000 Jahre | 32 812,5 | 525 000
+13 | 96 000 | ein Sechzehntel | 4 | Plutonium-239 | 24 000 Jahre | 6000 | 48 000
+14 | 120 000 | ein Zweiunddreißigstel | 5 | Plutonium-239 | 24 000 Jahre | 3750 | 60 000
+15 | 1290 | ein Achtel | 3 | Americium-241 | 430 Jahre | 161,25 | 645
+16 | 174 | ein Vierundsechzigstel | 6 | Strontium-90 | 29 Jahre | 2,71875 | 87
+17 | 120 | ein Sechzehntel | 4 | Cäsium-137 | 30 Jahre | 7,5 | 60
+18 | 90 | ein Achtel | 3 | Cäsium-137 | 30 Jahre | 11,25 | 45
+19 | 87 | ein Achtel | 3 | Strontium-90 | 29 Jahre | 10,875 | 43,5
+20 | 840 000 | ein Sechzehntel | 4 | Technetium-99 | 210 000 Jahre | 52 500 | 420 000
 ```
 
 ### Aufgabe lenas-fehler
 
-- Aufgabe: Lena rechnet: Cäsium-137 hat eine Halbwertszeit von 30 Jahren. Nach 60 Jahren ist es also vollständig zerfallen. Was stimmt nicht?
+- Aufgabe: Lena hat für eine Probe Strontium-90 aufgeschrieben, wie viel von der Aktivität nach einer Zeit noch übrig ist. Die Halbwertszeit hat sie aus der Tabelle. In welcher Zeile steht der erste Fehler?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach 60 Jahren ist noch die Hälfte übrig, denn die Zeit zählt nicht doppelt. – Nach 30 Jahren ist die Hälfte übrig. Zähle, wie oft in 60 Jahren halbiert wird.
-  - ✗ Nach 60 Jahren ist schon nichts mehr da, aber die Halbwertszeit ist falsch angegeben. – Die Angabe stimmt. Prüfe, was nach 60 Jahren noch da ist.
-  - ✓ Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig. – Jede Halbwertszeit halbiert nur. Nach zwei Halbierungen bleibt ein Viertel.
-  - ✗ Lena hat recht, nach zwei Halbwertszeiten ist alles zerfallen. – Eine Probe wird mit der Zeit kleiner, ohne je ganz zu verschwinden.
-- Lösung: Nach 60 Jahren, zwei Halbwertszeiten, ist noch ein Viertel übrig.
-- Erklärung: Nach zwei Halbwertszeiten ist noch ein Viertel übrig.
+  - ✗ In der Zeile mit 58 Jahren. – 58 Jahre sind zwei Halbwertszeiten.
+  - ✗ In der Zeile mit 29 Jahren. – 29 Jahre sind eine Halbwertszeit von Strontium-90.
+  - ✓ In der Zeile mit 87 Jahren. – Von einem Viertel bleibt nach einer weiteren Halbwertszeit wieder die Hälfte. Lena hat im Nenner nur 2 dazugezählt.
+  - ✗ In der Zeile mit 116 Jahren. – Zähle die Halbwertszeiten bis dahin.
+- Lösung: In der Zeile mit 87 Jahren.
+- Erklärung: Jede Halbwertszeit halbiert den Rest, der Nenner verdoppelt sich.
 - Link: [../?via=tutor#lenas-fehler](../?via=tutor#lenas-fehler)
 
 ### Aufgabe nach-1000-jahren
 
-- Aufgabe: Nach 1 000 Jahren will man wissen, welcher Stoff der Tabelle noch fast so stark strahlt wie am Anfang. Welcher ist es?
+- Aufgabe: Von welchem Stoff aus der Tabelle „Stoffe in radioaktiven Abfällen“ ist nach 1 000 Jahren noch etwa ein Fünftel der Aktivität übrig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Cäsium-137 – Seine Halbwertszeit ist 30 Jahre. In 1 000 Jahren wird mehr als 30 Mal halbiert, dann ist praktisch nichts mehr da.
-  - ✓ Plutonium-239 – Seine Halbwertszeit ist 24 000 Jahre. Bis dahin ist wenig zerfallen.
-  - ✗ Strontium-90 – Seine Halbwertszeit ist 29 Jahre. Nach 1 000 Jahren ist davon fast nichts übrig.
-  - ✗ Americium-241 – Seine Halbwertszeit ist 430 Jahre. Nach 1 000 Jahren ist es mehr als zweimal halbiert, ein Fünftel ist noch übrig.
-- Lösung: Plutonium-239
-- Erklärung: Je länger die Halbwertszeit, desto weniger zerfällt.
+  - ✗ Von Cäsium-137 – In 1 000 Jahren wird Cäsium-137 mehr als 30 Mal halbiert. Dann ist praktisch nichts mehr da.
+  - ✗ Von Plutonium-239 – Bei Plutonium-239 sind 1 000 Jahre nur ein kleiner Teil einer Halbwertszeit. Es ist fast alles noch da.
+  - ✗ Von Strontium-90 – In 1 000 Jahren wird Strontium-90 mehr als 30 Mal halbiert. Davon ist fast nichts übrig.
+  - ✓ Von Americium-241 – 1 000 Jahre sind gut zwei Halbwertszeiten. Nach zwei Halbierungen ist ein Viertel übrig, danach etwas weniger.
+- Lösung: Von Americium-241
+- Erklärung: Etwas mehr als zwei Halbierungen ergeben etwa ein Fünftel.
 - Link: [../?via=tutor#nach-1000-jahren](../?via=tutor#nach-1000-jahren)
 
 ### Aufgabe offene-fragen

@@ -57,12 +57,12 @@ Manche Kerne sind **instabil**: Sie halten nicht für immer zusammen. Sie wandel
 
 Radioaktivität kommt überall in der Natur vor.
 
-Natürliche radioaktive Quellen:
+Natürliche Strahlungsquellen:
 - Quelle | Woher sie kommt
 - Radon | Edelgas, entsteht aus Uran im Boden und sammelt sich in Kellern.
 - Gestein | Zum Beispiel Granit enthält Uran und Thorium.
 - Kalium-40 | Etwa eines von 10 000 Kaliumatomen, in Nahrung und im Körper.
-- Höhenstrahlung | Teilchen aus dem Weltraum, in großer Höhe stärker.
+- Höhenstrahlung | Teilchen aus dem Weltraum, in großer Höhe stärker. Sie kommt nicht aus instabilen Kernen auf der Erde.
 
 Den größten Anteil liefert Radon in Wohnräumen, etwa die Hälfte (1,1 von 2,1 Millisievert im Mittel). Auch dein Körper strahlt schwach, wegen des Kaliums in ihm.
 
@@ -70,7 +70,7 @@ Im Mittel sind wir in Deutschland natürlicher Strahlung von etwa 2,1 Millisieve
 
 **Merke: Merke**
 
-Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung kommt aus dem Kern.
+Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung kommt aus dem Kern. Wer oder was nur bestrahlt wird, wird dadurch nicht radioaktiv.
 
 ### Übung
 
@@ -84,15 +84,15 @@ Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung 
 
 ### Aufgabe was-im-kern
 
-- Aufgabe: Eine Probe sendet radioaktive Strahlung aus. Was geschieht dabei in der Probe?
+- Aufgabe: Äpfel werden manchmal mit Gammastrahlung bestrahlt, damit Keime absterben. Ist ein solcher Apfel danach radioaktiv?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Elektronen der Hülle verlieren Energie und senden Licht aus. – Das wäre Licht aus der Hülle. Radioaktive Strahlung kommt aus dem Kern.
-  - ✓ Instabile Kerne wandeln sich um und senden dabei Strahlung aus. – So entsteht radioaktive Strahlung. Sie kommt aus dem Kern.
-  - ✗ Der Stoff verbrennt langsam und gibt dabei Wärme und Rauch ab. – Verbrennen ist eine chemische Reaktion der Hüllen. Radioaktivität ändert den Kern.
-  - ✗ Die Atome stoßen sich ab und fliegen als Staub auseinander. – Das Zerfallen der Probe in Stücke ist kein Zerfall der Kerne. Die Strahlung kommt aus einzelnen Kernen.
-- Lösung: Instabile Kerne wandeln sich um und senden dabei Strahlung aus.
-- Erklärung: Radioaktive Strahlung entsteht, wenn sich ein instabiler Kern umwandelt.
+  - ✗ Ja, er hat Strahlung aufgenommen und gibt sie langsam wieder ab. – Strahlung wird nicht gespeichert wie Wasser in einem Schwamm. Radioaktiv ist ein Stoff nur, wenn seine Kerne instabil sind.
+  - ✗ Ja, aber nur so lange, bis man ihn gründlich abgewaschen hat. – Abwaschen hilft gegen radioaktiven Staub auf der Schale. Bei einer Bestrahlung von außen bleibt kein Stoff zurück.
+  - ✗ Nein, die Strahlung geht durch ihn hindurch und wirkt gar nicht. – Die Strahlung wirkt: Sie tötet die Keime. Das macht die Kerne im Apfel aber nicht instabil.
+  - ✓ Nein, seine Kerne bleiben stabil, er sendet nichts aus. – Strahlung kommt aus instabilen Kernen. Die Kerne im Apfel ändern sich durch die Bestrahlung nicht.
+- Lösung: Nein, seine Kerne bleiben stabil, er sendet nichts aus.
+- Erklärung: Wer oder was bestrahlt wird, strahlt danach nicht selbst.
 - Link: [../?via=tutor#was-im-kern](../?via=tutor#was-im-kern)
 
 ### Aufgabe natuerliche-quellen
@@ -115,7 +115,7 @@ Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Höhenstrahlung aus dem Weltraum – Sie trägt bei, aber weniger als die Quelle in den Wohnräumen.
-  - ✗ Das Gestein im Boden unter dem Haus – Das Gestein trägt bei. Das größere Stück kommt vom Gas, das aus ihm in die Räume dringt.
+  - ✗ Das Gestein im Boden unter dem Haus – Das Gestein trägt bei, aber nicht am meisten. Lies nach, welche Quelle etwa die Hälfte ausmacht.
   - ✓ Das Radon in den Wohnräumen – Radon macht etwa die Hälfte aus. Es entsteht im Boden und sammelt sich in Räumen.
   - ✗ Das Kalium in Essen und Trinken – Es trägt bei, aber nur einen kleinen Teil.
 - Lösung: Das Radon in den Wohnräumen
@@ -124,12 +124,12 @@ Radioaktiv ist ein Stoff, dessen Kerne sich von selbst umwandeln. Die Strahlung 
 
 ### Aufgabe kalium-anteil
 
-- Aufgabe: Kalium steckt in Nahrung und im Körper. Etwa wie viele von 10 000 Kaliumatomen sind das radioaktive Kalium-40?
-- Antwortformat: eine Zahl eintippen (Atome)
-- Lösung: 1 Atome
-- Erklärung: Etwa eines von 10 000 Kaliumatomen ist Kalium-40. Darum strahlt eine Banane nur sehr schwach.
+- Aufgabe: Der Körper eines Jugendlichen enthält etwa 140 g Kalium. Etwa wie viel davon ist das radioaktive Kalium-40? Gib es in Milligramm an (1 g sind 1 000 mg).
+- Antwortformat: eine Zahl eintippen (mg)
+- Lösung: 14 mg (erlaubte Abweichung: 1 mg)
+- Erklärung: Etwa eines von 10 000 Kaliumatomen ist Kalium-40. 140 g geteilt durch 10 000 sind 0,014 g, also etwa 14 mg. Darum strahlt der Körper nur schwach.
 - Typische Fehler und was die App sagt:
-  - 10000: Das wären alle. Nur ein sehr kleiner Teil der Kaliumatome ist radioaktiv, sonst wäre jede Banane eine starke Quelle.
-  - 1000: Das wäre jedes zehnte Atom. Es ist viel seltener.
-  - 100: Das wäre jedes hundertste Atom. Es ist viel seltener.
+  - 140: Du hast einen Anteil von eins zu tausend genommen. Schau in der Tabelle nach, wie selten Kalium-40 ist.
+  - 1.4: Prüfe die Umrechnung von Gramm in Milligramm noch einmal.
+  - 14000: Das ist fast so viel wie das ganze Kalium. Nur ein sehr kleiner Teil ist Kalium-40.
 - Link: [../?via=tutor#kalium-anteil](../?via=tutor#kalium-anteil)

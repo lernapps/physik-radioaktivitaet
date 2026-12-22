@@ -47,7 +47,7 @@ Mit der Halbwertszeit berechnen, wie viel einer Probe nach einer gegebenen Zeit 
 
 Nach dieser Seite kannst du berechnen, wie viel einer Probe nach einer gegebenen Zeit übrig ist. Du weißt schon: Nach jeder Halbwertszeit halbiert sich der Rest.
 
-Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq. Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
+Die Tabelle zeigt eine Probe Iod-131 mit der Aktivität 800 Bq, also 800 Zerfällen je Sekunde (Becquerel). Die Halbwertszeit ist 8 Tage. Bei jeder Zeile gilt: Die Zahl ist die Hälfte der Zahl der Zeile darüber. Die Zeit wächst jedes Mal um eine Halbwertszeit.
 
 Eine Probe Iod-131, Halbwertszeit 8 Tage:
 - Zeit | Halbierungen | Aktivität
@@ -67,13 +67,13 @@ $N = \frac{N_0}{2^n}$
 
 **Beispiel: Beispiel**
 
-Eine Probe Cobalt-60 hat die Aktivität 2000 Bq. Die Halbwertszeit ist etwa 5 Jahre. Nach 15 Jahren sind es $n = 15 : 5 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
+Eine Probe Strontium-90 hat die Aktivität 2000 Bq. Die Halbwertszeit ist 29 Jahre. Nach 87 Jahren sind es $n = 87 : 29 = 3$ Halbierungen. Die Aktivität sinkt von 2000 auf 1000, auf 500 und auf 250 Bq.
 
 Das gilt für die Zahl der Kerne und für die Aktivität. Nach zehn Halbierungen ist weniger als ein Tausendstel übrig, denn zehnmal durch 2 teilen heißt durch 1024 teilen. Die Seite rechnet nur mit ganzen Vielfachen der Halbwertszeit.
 
 **Merke: Merke**
 
-Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal dieselbe Zahl ab. Das Zählrohr zeigt auch bei abgeklungener Quelle noch die Nullrate.
+Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal dieselbe Zahl ab. Das Zählrohr zeigt die Zählrate der Quelle und die Nullrate zusammen. Nur der Teil der Quelle wird halbiert, die Nullrate bleibt: Aus 8 Impulsen je Sekunde der Quelle und 0,4 Nullrate werden nach einer Halbwertszeit 4 und 0,4, das Rohr zeigt 4,4.
 
 ### Übung
 
@@ -93,7 +93,7 @@ Du halbierst $n$-mal. Du teilst nicht durch $n$ und ziehst nicht jedes Mal diese
 - Antwortformat: eine Zahl eintippen (Bq)
 - Tipp der App: „Wie oft passt die Halbwertszeit in die Zeit? So oft halbierst du.“
 - Lösungsweg:
-  - Die Halbwertszeit passt {r.n}-mal in {r.t}, es sind {r.n} Halbierungen.
+  - In {r.t} vergeht die Halbwertszeit {r.n}-mal: Es sind {r.n} Halbierungen.
   - {A} Bq, {r.n}-mal durch 2 geteilt, ergeben {answer} Bq.
 - Typische Fehler und was die App sagt:
   - F1: „Du hast durch das Doppelte der Zahl der Halbierungen geteilt. Halbiere n-mal nacheinander, das ist Teilen durch 2 hoch n.“
@@ -170,7 +170,7 @@ Nr. | r.name | A | r.hwz | r.t | r.n | Lösung | F1 | F2 | F3
   - Die Quelle allein: {Z} Impulse je Sekunde, {r.n} Halbierungen in {r.t}.
   - {Z} durch 2, {r.n}-mal nacheinander, plus die Nullrate {nr} ergibt {answer} Impulse je Sekunde.
 - Typische Fehler und was die App sagt:
-  - F1: „Du hast die Nullrate vergessen. Das Zählrohr zählt auch ohne Quelle, und diese Impulse kommen dazu.“
+  - F1: „Du hast nur an die Quelle gedacht. Überlege, was das Zählrohr ohne Quelle zeigt und ob das mit der Zeit weniger wird.“
   - F2: „Du hast die Nullrate mit halbiert. Die Nullrate hängt nicht an der Probe und bleibt gleich.“
 - Link zu Nummer n: `../?zaehlrate-mit-nullrate=n&via=tutor#zaehlrate-mit-nullrate`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
